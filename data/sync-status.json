@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T06:53:42.688Z",
+  "generatedAt": "2026-11-29T07:14:50.798Z",
   "summary": {
-    "totalItems": 68,
-    "aiRelatedCount": 37,
+    "totalItems": 72,
+    "aiRelatedCount": 31,
     "byFirm": {
       "Morgan Stanley": 26,
-      "Blackstone": 12,
-      "J.P. Morgan": 27,
-      "BlackRock": 3
+      "J.P. Morgan": 26,
+      "BlackRock": 1,
+      "Blackstone": 19
     },
     "byAiLayer": {
       "Datacenters": 14,
-      "Chip Development": 12,
+      "Chip Development": 13,
       "Compute": 12,
       "Power": 11
     }
@@ -26,6 +26,7 @@
       "officialPageUrl": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/notes-on-the-week-ahead/",
       "status": "ok",
       "itemCount": 25,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -36,7 +37,8 @@
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "officialPageUrl": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "status": "ok",
-      "itemCount": 2,
+      "itemCount": 1,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -48,6 +50,7 @@
       "officialPageUrl": "https://www.morganstanley.com/ideas/thoughts-on-the-market",
       "status": "ok",
       "itemCount": 25,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -59,6 +62,7 @@
       "officialPageUrl": "https://www.morganstanley.com/ideas",
       "status": "ok",
       "itemCount": 1,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -69,7 +73,8 @@
       "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
       "officialPageUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
       "status": "ok",
-      "itemCount": 3,
+      "itemCount": 1,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -81,6 +86,7 @@
       "officialPageUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
       "status": "empty",
       "itemCount": 0,
+      "filteredOut": 0,
       "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
     },
     {
@@ -91,19 +97,21 @@
       "url": "https://feed.podbean.com/insideblackstone/feed.xml",
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "ok",
-      "itemCount": 12,
+      "itemCount": 4,
+      "filteredOut": 8,
       "error": null
     },
     {
       "id": "blackstone-sec-edgar",
       "firm": "Blackstone",
       "series": "SEC Filings (BX 8-K)",
-      "type": "rss",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393818&type=8-K&dateb=&owner=exclude&count=15&output=atom",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001393818.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001393818",
-      "status": "error",
-      "itemCount": 0,
-      "error": "HTTP 400 Bad Request"
+      "status": "ok",
+      "itemCount": 15,
+      "filteredOut": 0,
+      "error": null
     },
     {
       "id": "blackstone-insights-html",
@@ -114,6 +122,7 @@
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "error",
       "itemCount": 0,
+      "filteredOut": 0,
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -125,6 +134,7 @@
       "officialPageUrl": "https://www.blackstone.com/news/press/",
       "status": "error",
       "itemCount": 0,
+      "filteredOut": 0,
       "error": "HTTP 403 Forbidden"
     }
   ]

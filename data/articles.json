@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T06:53:42.688Z",
+  "generatedAt": "2026-11-29T07:14:50.798Z",
   "summary": {
-    "totalItems": 68,
-    "aiRelatedCount": 37,
+    "totalItems": 72,
+    "aiRelatedCount": 31,
     "byFirm": {
       "Morgan Stanley": 26,
-      "Blackstone": 12,
-      "J.P. Morgan": 27,
-      "BlackRock": 3
+      "J.P. Morgan": 26,
+      "BlackRock": 1,
+      "Blackstone": 19
     },
     "byAiLayer": {
       "Datacenters": 14,
-      "Chip Development": 12,
+      "Chip Development": 13,
       "Compute": 12,
       "Power": 11
     }
@@ -26,6 +26,7 @@
       "officialPageUrl": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/notes-on-the-week-ahead/",
       "status": "ok",
       "itemCount": 25,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -36,7 +37,8 @@
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "officialPageUrl": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "status": "ok",
-      "itemCount": 2,
+      "itemCount": 1,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -48,6 +50,7 @@
       "officialPageUrl": "https://www.morganstanley.com/ideas/thoughts-on-the-market",
       "status": "ok",
       "itemCount": 25,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -59,6 +62,7 @@
       "officialPageUrl": "https://www.morganstanley.com/ideas",
       "status": "ok",
       "itemCount": 1,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -69,7 +73,8 @@
       "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
       "officialPageUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
       "status": "ok",
-      "itemCount": 3,
+      "itemCount": 1,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -81,6 +86,7 @@
       "officialPageUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
       "status": "empty",
       "itemCount": 0,
+      "filteredOut": 0,
       "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
     },
     {
@@ -91,19 +97,21 @@
       "url": "https://feed.podbean.com/insideblackstone/feed.xml",
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "ok",
-      "itemCount": 12,
+      "itemCount": 4,
+      "filteredOut": 8,
       "error": null
     },
     {
       "id": "blackstone-sec-edgar",
       "firm": "Blackstone",
       "series": "SEC Filings (BX 8-K)",
-      "type": "rss",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393818&type=8-K&dateb=&owner=exclude&count=15&output=atom",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001393818.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001393818",
-      "status": "error",
-      "itemCount": 0,
-      "error": "HTTP 400 Bad Request"
+      "status": "ok",
+      "itemCount": 15,
+      "filteredOut": 0,
+      "error": null
     },
     {
       "id": "blackstone-insights-html",
@@ -114,6 +122,7 @@
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "error",
       "itemCount": 0,
+      "filteredOut": 0,
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -125,12 +134,14 @@
       "officialPageUrl": "https://www.blackstone.com/news/press/",
       "status": "error",
       "itemCount": 0,
+      "filteredOut": 0,
       "error": "HTTP 403 Forbidden"
     }
   ],
   "items": [
     {
       "id": "morgan-stanley-74e20894d761",
+      "contentHash": "1b35f5abb5fb08387890b20ab0955a57c80bb287e9b2a0af79d9bf19a4e1e04e",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -140,11 +151,13 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/02f379f9-fe31-4af5-98d3-d7f518771ac8.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-28T14:00:00.000Z",
       "summary": "Morgan Stanley Wealth Management's “What Should I Do With My Money?” is back with a new season tackling more advanced topics like founder liquidity and accessing private markets. In this excerpt, client Gus and his longtime advisor Erik explain how they used an exchange fund to diversify his family's concentrated stock position while deferring taxes, and wh…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "morgan-stanley-8d3219efa910",
+      "contentHash": "1026a4ef092e739151e39d8f952de4a192c516ac847059dc6bfdafbd520c4d42",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -154,11 +167,13 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/7e3702e4-ee03-4a43-8d08-6bf2ef808d31.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-27T15:00:00.000Z",
       "summary": "This Thanksgiving weekend, our Global Head of Fixed Income Research Andrew Sheets talks about the origins of the holiday, what investors should be grateful for and the outlook for the year ahead.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
       "id": "morgan-stanley-8bc2206dbe1d",
+      "contentHash": "e6fa0c9e8dafb6534d57e44f36bafe153910525b9cf6d046caa8118b4515378e",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -168,11 +183,13 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/3b687409-929b-4a27-b7c5-3a5498fea37f.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-25T21:00:00.000Z",
       "summary": "Our Head of U.S. Thematic Research Michelle Weaver discusses how inflation and AI are affecting consumer spending this holiday season.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
       "id": "morgan-stanley-f1f9eb91882d",
+      "contentHash": "7b73510acf3c456211ceb8bb73659193427f1dafcce9937fbeed16c3a943d100",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -182,25 +199,13 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/cf460830-1748-462c-afdb-ec76c52751dc.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-24T21:00:00.000Z",
       "summary": "When stocks fall, investors often turn to government bonds. Our Global Head of Macro Strategy Matthew Hornbach looks at whether the market's favorite hedge has lost its appeal.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
-      "id": "blackstone-b876c5a9b53c",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "NFL Commissioner Roger Goodell on the Business of Football, Franchise Valuations, and What's Next",
-      "url": "https://insideblackstone.podbean.com/e/rogergoodell/",
-      "publishedAt": "2026-11-24T07:00:00.000Z",
-      "summary": "The NFL accounted for 83 of the 100 most-watched US broadcasts last year. The business is led by 20-year veteran commissioner Roger Goodell, who started as an administrative intern in 1982 and has grown its annual revenue from about $6 billion to more than $23 billion. In this conversation, he discusses media deals, franchise valuations, global expansion, a…",
-      "aiLayers": [],
-      "isAiRelated": false
-    },
-    {
       "id": "morgan-stanley-0f27ddeb8005",
+      "contentHash": "95c7ab07257fe063243e39bc9ce8ab1eca87ae35713a5806fd339fb2d897a11c",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -210,6 +215,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/95396c5c-dac9-4205-895b-bb966af09d3a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-23T22:00:00.000Z",
       "summary": "Our Chief China Equity Strategist Laura Wang is joined by Tim Hsiao, Head of Greater China Auto and Mobility Research, and Sheng Zhong, Head of China Industrial Research, to discuss how the country’s supply chain, manufacturing scale and real-world data could accelerate AI adoption in cars and robots.",
+      "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
         "Compute",
@@ -219,6 +225,7 @@
     },
     {
       "id": "j-p-morgan-fa990d6cc715",
+      "contentHash": "bba89f387f8c17c9b37ac7098c69f3d6a42a71c6145b2afbb8ea4823da5afa41",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -228,11 +235,31 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-correction-and-investing/",
       "publishedAt": "2026-11-23T10:19:18.000Z",
       "summary": "Last week was an ugly one for U.S. stocks, with the S&P500 falling 8.6%. Since the market peak on October 6th, the S&P has fallen by 11.6%, its biggest decline since the “Liberation Day” selloff of April 2025. By convention, a decline in a stock market index of 10% or more constitutes a “correction” while a decline of 20% or more is defined as a “bear marke…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
+      "id": "blackrock-6c9742736742",
+      "contentHash": "d8f8ddba0ec73978b9103f746ddab5c70aba0de2fcc6a2294c3776fef214ad0e",
+      "firm": "BlackRock",
+      "firmType": "Asset Manager",
+      "series": "Weekly Commentary",
+      "sourceId": "blackrock-weekly-html",
+      "contentType": "briefing",
+      "title": "Inflation: beyond the Mideast energy shock",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
+      "publishedAt": "2026-11-22T18:30:00.000Z",
+      "summary": "We see headline inflation cooling in 2027, even as markets price in more Fed hikes than we expect. We favor short- and medium-term U.S. Treasuries. The Nasdaq plunged 10% into bear market territory last week as solid Nvidia earnings and Anthropic’s record IPO failed to lift AI sentiment.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "morgan-stanley-b8493f2e3cc0",
+      "contentHash": "8f239928b3263ef0e820d5a08f2a9a256cdb27fe02c07a4b3c31f8888a1de6df",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -242,6 +269,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/1abb0c85-003d-420b-a243-f8f444b1bb1b.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-20T21:30:00.000Z",
       "summary": "Live from Morgan Stanley's Asia Pacific Summit in Singapore, our China Equity Strategist Laura Wang joins Chief China Economist Robin Xing to explore how physical AI could rewire China's factories and what it takes for that investment to translate into stronger profits and higher incomes.",
+      "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
         "Compute"
@@ -250,6 +278,7 @@
     },
     {
       "id": "morgan-stanley-5e19e002c3d7",
+      "contentHash": "a527e9ceed998724a90979b0121139d8af8b26a9805629cb2d4a8de5ada8c3c3",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -259,6 +288,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/473b5727-f23e-42c2-b56a-a7afd73cfff7.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-19T21:30:00.000Z",
       "summary": "Recorded at Morgan Stanley's European Tech, Media and Telecom Conference in Barcelona, our analysts discuss data center rollout, Europe's push for sovereign AI, the rise of agentic AI and the race for power efficiency. The episode features Paul Walsh, Head of European Research, Emmett Kelly, Head of European Telco and Data Centers, and Lee Simpson, Head of…",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
@@ -269,6 +299,7 @@
     },
     {
       "id": "morgan-stanley-97717106add2",
+      "contentHash": "c3a7f9cb8101167b9571a7f303df97c2de25e5a71acb621e338798689900fa42",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -278,6 +309,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/c83da58e-a83c-4009-8837-8c00ed73be63.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-18T21:30:00.000Z",
       "summary": "Our CIO and Chief U.S. Equity Strategist Mike Wilson shares his 2027 outlook and how the current correction isn't breaking the bull market, it's resetting it.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development"
@@ -286,6 +318,7 @@
     },
     {
       "id": "morgan-stanley-d6b92e7d8fb4",
+      "contentHash": "670f7edccb98d3fcac7c6411d720335176b3f11b985b4e7ce41a949e054d6538",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -295,6 +328,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/db574c85-3e31-41ba-929b-fc476b29affc.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-17T21:30:00.000Z",
       "summary": "In Part Two of their Outlook conversation, Global Chief Economist Seth Carpenter and Global Cross-Asset Strategist Serena Tang discuss the 2027 investment outlook, including where the call could be wrong and how the U.S. midterm elections factor in.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Compute",
@@ -303,21 +337,8 @@
       "isAiRelated": true
     },
     {
-      "id": "blackstone-efa92b192096",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "FIGS CEO Trina Spear on Scrubs, The Power of Customer Obsession, and the Jobs AI Can't Replace",
-      "url": "https://insideblackstone.podbean.com/e/trinaspear/",
-      "publishedAt": "2026-11-17T07:00:00.000Z",
-      "summary": "Trina Spear left Blackstone in 2013 to build a brand that started by selling scrubs out of the back of a car. Today, FIGS has 3.2 million customers, and she believes they are central to the future of work. The FIGS co-founder and CEO shares how a finance background helped her build a profitable company and how putting customers first won over fans as loyal…",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "morgan-stanley-67f9ac580dcc",
+      "contentHash": "9afd6981d93c8184c143f8fd26d3b93364b99d3a211e4d07ca6dfea0c35fb31b",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -327,6 +348,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/693d1ab6-a2e4-4d8d-baca-2979fc4a564e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-16T21:30:00.000Z",
       "summary": "In part one of our 2027 global macro outlook, Global Chief Economist Seth Carpenter joins Serena Tang to discuss how AI-driven investment is sustaining growth despite higher oil prices.",
+      "summarySource": "rss",
       "aiLayers": [
         "Compute"
       ],
@@ -334,6 +356,7 @@
     },
     {
       "id": "j-p-morgan-399ddec50c99",
+      "contentHash": "531bad0638641706d5a6b7eaae1e09f2edfa4cdbbc4c2fa4154b3b6332005a16",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -343,11 +366,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-technology-threat/",
       "publishedAt": "2026-11-16T12:03:56.000Z",
       "summary": "I am not a technophobe. I grew up enthralled by the science fiction of Star Trek and the science reality of Apollo 11. I am equally fascinated by the inner workings of the cell and the outer workings of the universe. And, although I wear an analog watch, run without earbuds, write with a fountain pen and read books made of paper rather than pixels, I do so,…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "morgan-stanley-7d6d2bc125ad",
+      "contentHash": "452575da92aac97ac67703c7d170f7571916e0a27f7a7bac0a84dfadc0fcb6e8",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -357,6 +382,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/191f68de-4e3a-4c20-839d-fc837cd685dd.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-13T23:00:00.000Z",
       "summary": "The U.S. midterm results could lead to policy changes that worsen the power bottleneck for U.S. data centers. Meanwhile, the outlook for AI chips remains bullish. Our specialists discuss potential challenges and opportunities in the AI buildout.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
@@ -367,6 +393,7 @@
     },
     {
       "id": "morgan-stanley-7c844490a68e",
+      "contentHash": "1557ce5ed224c870f39d122a04224c6d5eb9e44f76c1cf4ddb3e813918907262",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -376,6 +403,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/1325bc72-8ba1-4485-a3ae-15569cd66748.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-12T22:30:00.000Z",
       "summary": "Our Asia Energy analyst Mayank Maheshwari discusses how AI, new factories and cooling systems are boosting electricity demand in Asia and reshaping local power structure.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
@@ -386,6 +414,7 @@
     },
     {
       "id": "morgan-stanley-aff543e31bd2",
+      "contentHash": "593dd85c4868d6788c1302062437689e9b4f973dd6a2e538aaf5b393f13acdb9",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -395,6 +424,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/a7997b49-7eee-4cd7-b00d-2ef97fd1ddcb.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-11T21:00:00.000Z",
       "summary": "Concerns over electricity bills and water use are turning into political action. Our Head of Public Policy Research Ariana Salvatore breaks down what the midterms mean for the data center pipeline, hyperscaler CapEx and investors.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Compute",
@@ -404,6 +434,7 @@
     },
     {
       "id": "morgan-stanley-947753257c91",
+      "contentHash": "49e41c030798f84b6da4395029cb5eee636a72b13a4739ed4b27674d9f73113a",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -413,6 +444,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/9af2bf20-f31b-4f1b-bd26-aedc8f50cc1a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-10T21:30:00.000Z",
       "summary": "What do the midterm elections mean for the U.S. economic outlook? Arunima Sinha, from our U.S. and Global Economics teams, examines the potential implications for policy, legislation and the broader economic landscape.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
@@ -421,21 +453,8 @@
       "isAiRelated": true
     },
     {
-      "id": "blackstone-953eaeb80c85",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Ari Emanuel on the Future of Entertainment in the Age of AI",
-      "url": "https://insideblackstone.podbean.com/e/ariemanuel/",
-      "publishedAt": "2026-11-10T07:00:00.000Z",
-      "summary": "Legendary Hollywood agent Ari Emanuel makes about 300 calls a day, to people like Mark Wahlberg, Jonah Hill, and Martin Scorsese. The real-life inspiration for Ari Gold on HBO’s hit series Entourage built his career as an agent to some of Hollywood's biggest names, but he was also early to investing in the experiences people show up in person for. He shares…",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "morgan-stanley-bc498e146faf",
+      "contentHash": "7e810fef5baeb21ba53b0fd7a448f6e26a8aeade52f2f7708021faff3928248b",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -445,6 +464,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/f40d0c3e-a5db-4121-878d-8d9f55cb0d70.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-09T21:30:00.000Z",
       "summary": "Our CIO and Chief U.S. Equity Strategist Mike Wilson examines signs that the current market correction could be nearing an end.",
+      "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
         "Compute"
@@ -453,6 +473,7 @@
     },
     {
       "id": "morgan-stanley-e7fbf9213587",
+      "contentHash": "f08cebcec5defd3f6b620619e62f7f599ddc8c9fdfe52b176da180132eb7d0e2",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -462,11 +483,29 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/f0f42523-75f5-4cec-850b-edabb858af1c.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-06T21:00:00.000Z",
       "summary": "For investors, the U.S. election was only one part of a much bigger equation. Our Global Head of Fixed Income Andrew Sheets discusses the balance of risks after the midterm results.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
+      "id": "blackstone-524cf1aba83d",
+      "contentHash": "540e8abfd722f2e9cd8bbe97288324156faeb2c25653acd006cce2b626644d1d",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526451802/d179995d10q.htm",
+      "publishedAt": "2026-11-06T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-11-06. Accession: 0001193125-26-451802.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
       "id": "morgan-stanley-ecbe48b8ec29",
+      "contentHash": "879ef552b41a76cf3d52f9efa657b42b561bd7fc07b588cf841169943c5a8396",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -476,6 +515,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/912b89bf-0f61-42ec-9c1f-795a79f9a3a5.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-05T22:30:00.000Z",
       "summary": "The AI investment boom is reshaping capital markets, creating opportunities and raising questions about leverage and risk. Vishy Tirupattur and Dan Toscano discuss what this means for the credit cycle and the broader financial system.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
@@ -485,6 +525,7 @@
     },
     {
       "id": "morgan-stanley-04ba32087333",
+      "contentHash": "50002083001c49dffbac6961edfa249d6c500d3beab99eb8de845d755f683d93",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -494,6 +535,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/79af7a77-df9c-4949-b8d6-785c2c196020.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-04T18:30:00.000Z",
       "summary": "Democrats delivered a stronger-than-expected performance in the midterms. Our Head of Public Policy Research Ariana Salvatore examines what the results could mean for Washington’s policy priorities, the balance of political power and the investment landscape.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
       ],
@@ -501,6 +543,7 @@
     },
     {
       "id": "morgan-stanley-f3ec3edf7e94",
+      "contentHash": "072f142a0fd480b809bc974ffd9d54a612c14606c08a3c84828ecc428fdef160",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -510,6 +553,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/74531d9d-3663-4b7c-9265-2a005629d4ae.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-03T22:30:00.000Z",
       "summary": "Our analysts Andrew Percoco and David Arcaro break down how AI’s surging energy demand could reshape the way we produce, store and use power.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Power"
@@ -518,6 +562,7 @@
     },
     {
       "id": "blackstone-ed3ca8852c77",
+      "contentHash": "39e234cd45b636463d4264e412c30fb0604b269a8c8c82874a9374bee9ccebe7",
       "firm": "Blackstone",
       "firmType": "Private Equity",
       "series": "Inside Blackstone",
@@ -527,11 +572,13 @@
       "url": "https://insideblackstone.podbean.com/e/ericglyman/",
       "publishedAt": "2026-11-03T07:00:00.000Z",
       "summary": "More than 85,000 companies use Ramp to manage their business spend, giving it a unique view into where corporate dollars are actually going. Co-founder and co-CEO Eric Glyman shares what that data reveals about AI, including where AI spending is taking off and why the companies using it most are hiring more, not less. He also explains why he bets on \"spiky\"…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
       "id": "morgan-stanley-b1a9a51397b7",
+      "contentHash": "d9bff38213ca492e51c84b5266aa2369d4de29160662bd0a05dc51e45428c437",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -541,11 +588,13 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/9e5a1379-1905-4e6e-b5a0-6518ac2ae6b8.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-02T22:00:00.000Z",
       "summary": "Stephen Grambling explains how changes in booking habits could redirect billions in travel industry spending.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
       "id": "j-p-morgan-e7fc50461fd9",
+      "contentHash": "e7516d4dd86dd50493a43d11dc391bd8857b2a3c4a09be464f034589e01f8b08",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -555,11 +604,29 @@
       "url": "https://notesontheweekahead.podbean.com/e/an-information-rich-week/",
       "publishedAt": "2026-11-02T10:31:17.000Z",
       "summary": "This article, while nominally titled “Notes on the Week Ahead”, usually detours almost immediately into other issues. However, since we’ve entered what Chairman Warsh describes as an “information-rich” period, it is worth taking a look at just what markets are likely to learn from the data and events of the next few days.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-7119800ce05d",
+      "contentHash": "b1852f1bf331e2a0fdb6522b262b8188e566998b7878ca970443c3ed8a249100",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526443854/d377521d8k.htm",
+      "publishedAt": "2026-11-02T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-11-02. Accession: 0001193125-26-443854.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "morgan-stanley-1f4d461efcda",
+      "contentHash": "1b292d3a9a1de873c3836944fdd7bc0b5623c26c7126b6890f3b2539f982fb09",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -569,6 +636,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/259e778c-617f-4d78-97a4-116651eb513b.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-10-30T20:00:00.000Z",
       "summary": "It appears that credit investors have gotten most of what they’ve wished for over the last decade. Our Global Head of Fixed Income Research Andrew Sheets considers whether there could be unintended consequences.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Power"
@@ -577,6 +645,7 @@
     },
     {
       "id": "morgan-stanley-be80dbc216ef",
+      "contentHash": "8774f0109033a106d870df405328c9b2df8bb98dac5285cfe0484de76c76b271",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -586,6 +655,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/a1d9d29a-a423-4891-847d-5334c306b074.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-10-29T21:00:00.000Z",
       "summary": "Our Head of Digital Asset Strategy Amy Oldenburg joins Global Digital Asset Strategist Felix Stratmann discuss how tokenization, regulation, and the convergence of traditional and digital finance could reshape global markets.",
+      "summarySource": "rss",
       "aiLayers": [
         "Power"
       ],
@@ -593,6 +663,7 @@
     },
     {
       "id": "morgan-stanley-7b98685f8ed9",
+      "contentHash": "ef1a3f391c52d0a22cb51901d4d40203a31883363180960e099162e9566d5adf",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -602,6 +673,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/9f4cecdb-d47a-4594-b018-81c87222c2e0.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-10-28T22:00:00.000Z",
       "summary": "With Election Day a week away, our Head of U.S. Public Policy Research Ariana Salvatore and Wealth Management's Monica Guerra explain why the aftermath of the midterms may matter more to markets than who wins.",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Compute",
@@ -611,6 +683,7 @@
     },
     {
       "id": "morgan-stanley-8a61f91c630e",
+      "contentHash": "abc1d2c013fdd008fddd1c2c4cf846871b786ac614d536d07dcd53c13199da59",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -620,25 +693,45 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/b6cba5bb-e3b5-4c57-bcd4-809c60ca9d8e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-10-27T21:00:00.000Z",
       "summary": "Our Global Head of Macro Strategy Matthew Hornbach and Chief U.S. Economist Michael Gapen look at what could speed up tightening, what’s next for Treasury yields, and how the Fed can skip a hike now while signaling that more are coming.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
-      "id": "blackstone-5e0d1af00663",
+      "id": "blackstone-6d0299cd5a66",
+      "contentHash": "7f32a94acacd8e1bba8308413491797a81870109313b71a995b15102baa15603",
       "firm": "Blackstone",
       "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Axios Co-Founders Jim VandeHei and Mike Allen on the 2026 Midterms, AI, and Simplifying Your Life",
-      "url": "https://insideblackstone.podbean.com/e/axios/",
-      "publishedAt": "2026-10-27T06:00:00.000Z",
-      "summary": "Axios co-founders Jim VandeHei and Mike Allen share their take on the 2026 midterm elections, the future of news and AI in the workplace. They also discuss how they built one of the most influential media companies of the last decade and lessons from their new book, Simplify: Do 50% More with 50% Less. Check out Jon Gray's Market Views on YouTube for his qu…",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526434438/d124611d8k.htm",
+      "publishedAt": "2026-10-27T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-27. Accession: 0001193125-26-434438.",
+      "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-dbfcbd715764",
+      "contentHash": "c613b8d86ac09f7d06f894a0bb3c0d5c6363e1e1fe738cda7f207f80517d838b",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526432970/d142119d8k.htm",
+      "publishedAt": "2026-10-27T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-27. Accession: 0001193125-26-432970.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false
     },
     {
       "id": "morgan-stanley-3ad63e096706",
+      "contentHash": "1e5befc6280ae4efedd9af17ff6324552790e9ed1dba262ab91d17173493e1c9",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Thoughts on the Market",
@@ -648,6 +741,7 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/8099c51e-bf9c-4688-9a98-d9877fb49b12.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-10-26T20:30:00.000Z",
       "summary": "Is the end of the correction in sight? Our CIO and Chief U.S. Equity Strategist Mike Wilson looks at what could bring this pullback to an end.",
+      "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
       ],
@@ -655,6 +749,7 @@
     },
     {
       "id": "j-p-morgan-aaa914045bcd",
+      "contentHash": "14b4ed1bd5033414795a39de5e2be2d3f294a020358a600406674a560a2d77b6",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -664,25 +759,45 @@
       "url": "https://notesontheweekahead.podbean.com/e/haunted-housing-the-outlook-for-residential-real-estate/",
       "publishedAt": "2026-10-26T12:06:14.000Z",
       "summary": "The housing market is haunted. It’s haunted by the legacy of too-easy monetary policy for well over a decade which allowed prices to vault higher in the post-pandemic boom. It’s haunted by tariffs and immigration policies that are simultaneously raising the cost of home-building and limiting population growth and, thus, the demand for new housing. And it’s…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackstone-3a5564c19129",
+      "id": "blackstone-b8087492e191",
+      "contentHash": "a2c12ca9d0f64ffbb33875ab5815559a276fcfa1dc06c25dffa267934f82161d",
       "firm": "Blackstone",
       "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Moderna’s Dr. Stephen Hoge on AI and the Future of Healthcare",
-      "url": "https://insideblackstone.podbean.com/e/drstephenhoge/",
-      "publishedAt": "2026-10-20T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with Moderna President Dr. Stephen Hoge. He explains how mRNA works and how an algorithm helped Moderna design its COVID vaccine in about an hour. He also shares where AI is accelerating drug discovery and where the real-world limits remain. He walks through how Moderna makes an individualized cancer t…",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526428297/d160590d8k.htm",
+      "publishedAt": "2026-10-22T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-22. Accession: 0001193125-26-428297.",
+      "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-4749d9e46def",
+      "contentHash": "90b3723242b766d342738fdc6ca8e921b7ee1cc8c212704e063316e5c27c8c7b",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526422888/d59966d8k.htm",
+      "publishedAt": "2026-10-15T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-15. Accession: 0001193125-26-422888.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false
     },
     {
       "id": "blackstone-2aceb66051f5",
+      "contentHash": "dbf9fbda519f37d6ce00c158d790eeb0ae876e005d9b28ff8c8b5fa94bee5558",
       "firm": "Blackstone",
       "firmType": "Private Equity",
       "series": "Inside Blackstone",
@@ -692,6 +807,7 @@
       "url": "https://insideblackstone.podbean.com/e/softbank-ceo-masayoshi-son-superintelligence-ai-investing-and-the-future-of-robotics/",
       "publishedAt": "2026-10-13T06:00:00.000Z",
       "summary": "On Inside Blackstone, host Christine Anderson sits down with SoftBank founder and CEO Masayoshi “Masa” Son. He explains why he believes AI will soon be 10,000 times smarter than people, and why he thinks that’s good news. He also shares why slowing down AI development is the wrong answer and why SoftBank invests across chips, data centers, and robotics. And…",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development"
@@ -700,6 +816,7 @@
     },
     {
       "id": "j-p-morgan-0f425094bd5a",
+      "contentHash": "1d0cb26a3bea9abb59f548d2f964571ddc62d831f040e0aef0044e8e2b47a934",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -709,25 +826,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/a-season-of-moderation-in-the-year-of-boom-and-doom/",
       "publishedAt": "2026-10-12T11:28:55.000Z",
       "summary": "This has been a year of distinct seasons for financial markets. The first quarter was dominated by the joint U.S./Israeli attack on Iran and its aftermath. The second was about booming tech earnings. The third quarter saw a sharp rise in long-term interest rates due, in part, to new leadership at the Federal Reserve. In the fourth quarter, the focus will be…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackstone-d76a1cb06095",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "The RealReal CEO Rati Sahi Levesque: Resale, Robots, and the New Luxury Consumer",
-      "url": "https://insideblackstone.podbean.com/e/ratisahilevesque/",
-      "publishedAt": "2026-10-06T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with The RealReal CEO Rati Sahi Levesque on why most young shoppers now check the resale price before they buy anything new, how robots and AI authentication changed the economics of selling one-of-a-kind items, what agentic shopping means for e-commerce, and what her data says about the health of toda…",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "blackstone-b89a4e002aac",
+      "contentHash": "c317b52d5d5882e1b8eba21dada61d401ed71596f5c271c073d2a2f436102cbd",
       "firm": "Blackstone",
       "firmType": "Private Equity",
       "series": "Inside Blackstone",
@@ -737,6 +842,7 @@
       "url": "https://insideblackstone.podbean.com/e/ericschmidt/",
       "publishedAt": "2026-09-29T06:00:00.000Z",
       "summary": "On Inside Blackstone, host Christine Anderson sits down with Relativity Space CEO & former Google CEO Eric Schmidt on the AI data center build-out, what he thinks about Silicon Valley’s timeline for superintelligence, what it takes to be an AI-native CEO, and explains why deep reasoning should be the #1 thing that young people study today. From Blackstone,…",
+      "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development"
@@ -745,6 +851,7 @@
     },
     {
       "id": "blackstone-b8f953c58fdf",
+      "contentHash": "8b047775d11d86cdfac6b6bffa689ecb156b7c01a30cc93925844613d447c879",
       "firm": "Blackstone",
       "firmType": "Private Equity",
       "series": "Inside Blackstone",
@@ -754,13 +861,31 @@
       "url": "https://insideblackstone.podbean.com/e/johnwaldron/",
       "publishedAt": "2026-09-22T06:00:00.000Z",
       "summary": "On Inside Blackstone, host Christine Anderson sits down with Goldman Sachs President and COO John Waldron on the year AI productivity shows up in the numbers, financing the compute build-out, and what an apprenticeship culture looks like when machines handle the “toil.” From Blackstone, the world’s largest alternative asset manager. More from Inside Blackst…",
+      "summarySource": "rss",
       "aiLayers": [
         "Compute"
       ],
       "isAiRelated": true
     },
     {
+      "id": "blackstone-6004c57b7ff7",
+      "contentHash": "05f0eaa68f3e665de108b23eb5e4d1df3fd1029e74755afe93a14625f871e88a",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526398100/d92415d8k.htm",
+      "publishedAt": "2026-09-22T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-09-22. Accession: 0001193125-26-398100.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
       "id": "j-p-morgan-f20e0b9851af",
+      "contentHash": "1e75f2c82aa47bad6acc57d3534f588944017e6b22d360f0a76e2e4742c47373",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -770,25 +895,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-pce-cpi-gap-and-the-outlook-for-further-fed-tightening/",
       "publishedAt": "2026-09-21T12:23:06.000Z",
       "summary": "On balance, I don’t believe that the Federal Reserve should have raised interest rates last week. However, I must confess that there was one reference in Chairman Warsh’s press conference that left me distinctly uneasy. He noted that year-over-year inflation rates, as measured by the core personal consumption expenditure (PCE) deflator and the core consumer…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackstone-905e94f9497e",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "WHOOP Founder Will Ahmed: The Body as Data, Sleep Science & the Future of Healthcare",
-      "url": "https://insideblackstone.podbean.com/e/whoop-founder-will-ahmed-the-body-as-data-sleep-science-the-future-of-healthcare/",
-      "publishedAt": "2026-09-15T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with WHOOP founder and CEO Will Ahmed on building a screenless wearable against Apple and Fitbit, why sleep is the closest thing we have to a magic pill, the impacts of AI on healthspan, and why data, not algorithms, decides the future of healthcare. From Blackstone, the world’s largest alternative ass…",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "j-p-morgan-bddc4d66bba6",
+      "contentHash": "21813cc908ae101c005f33752d454857cd87c59952fbf6e12880dca6291084d0",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -798,11 +911,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-fed-paints-itself-into-a-rate-hiking-corner/",
       "publishedAt": "2026-09-14T14:40:16.000Z",
       "summary": "In the Broadway musical, Fiddler on the Roof, Tevye, the well-meaning patriarch of a poor family, has to make some tough choices in a complicated time. Tevye, (who always reminded me of my father-in-law, Bill), has trouble deciding and three times during the play the music comes to a halt as he wanders through a long soliloquy of “on the other hand’s”. The…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-6619d1f2d82a",
+      "contentHash": "c22eb6d9fdf1695923da5de5bc25214abc2cf282269b83ad2bc313463eb81a4f",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -812,25 +927,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-new-new-normal/",
       "publishedAt": "2026-09-08T12:05:53.000Z",
       "summary": "The era of low growth, low inflation and super-low interest rates that followed the Great Financial Crisis was christened by Mohamed El-Erian as “The New Normal”. While this episode largely came to an end with the post-pandemic growth and inflation surge, real interest rates had generally remained below the levels that prevailed in the decades before the fi…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackstone-713d330224c1",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Introducing Inside Blackstone",
-      "url": "https://insideblackstone.podbean.com/e/introducing-inside-blackstone/",
-      "publishedAt": "2026-09-05T14:32:35.000Z",
-      "summary": "The headlines tell you what happened. Inside Blackstone helps you see what may be coming next. Host Christine Anderson brings you inside our walls to share the signals we're seeing across our portfolio—trends in business, technology, and AI—and our conversations with the people shaping the future. Think of it as your weekly fix on what’s moving financial ma…",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "j-p-morgan-a3fb302660bf",
+      "contentHash": "b084e561858d85673c2cf9c9ccec4cf8be8e020242b47dd2a4ef996783b34d32",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -840,11 +943,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/notwa-083126/",
       "publishedAt": "2026-08-31T13:28:59.000Z",
       "summary": "In a generally upbeat Jackson Hole speech on Friday, Fed Chairman Kevin Warsh asserted that “labor markets are consistent with full employment”. Given that the current unemployment rate, at 4.1%, is the lowest it’s been in 18 months and is also lower than it has been 88% of the time over the past 50 years, it is hard to argue with the Chairman’s assessment.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-12d6c29fbb8e",
+      "contentHash": "4ed83b9213831ed4fd23857b1c2e82d1b6ed923adfe8061053390eefa36bd57d",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -854,11 +959,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-road-to-40-trillion/",
       "publishedAt": "2026-08-25T13:07:21.000Z",
       "summary": "Money was tight in our early married years. We bought a house we couldn’t afford, purchased a car we couldn’t afford and had all the expenses attendant on the raising of two young boys. However, as we wandered the local mall gazing at all the other things we couldn’t afford, we were always willing to stop into Godiva to get chocolate squares. Godiva was, of…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-2fa5807b0690",
+      "contentHash": "388f70af3156153ad087e515dd5330993e6684e5ec280aceb6fbfe62cbedc557",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -868,11 +975,29 @@
       "url": "https://notesontheweekahead.podbean.com/e/notwa-081026/",
       "publishedAt": "2026-08-10T09:31:08.000Z",
       "summary": "The summer of 2026 has been dominated by the AI boom. Some fear that AI is advancing too quickly for thoughtful regulation. Others worry that end-user revenues will lag too far behind massive capital spending and fast-growing debt. From an economic perspective, AI is pure momentum, generating huge profit gains, adding to investment spending, boosting upper-…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
+      "id": "blackstone-0e4fdc0f156f",
+      "contentHash": "4339fba6a2a8ee16adfaeae4475274909f216fe6a24383a2d757a1155a04546b",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526340208/d158269d10q.htm",
+      "publishedAt": "2026-08-07T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-08-07. Accession: 0001193125-26-340208.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
       "id": "j-p-morgan-657d62189c10",
+      "contentHash": "c9b3d78526d51ad07c1b4caada0537379c6adb15d0602678e6889b709f05a7d3",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -882,11 +1007,29 @@
       "url": "https://notesontheweekahead.podbean.com/e/notwa-0727/",
       "publishedAt": "2026-07-27T10:01:32.000Z",
       "summary": "No one liked the defendant. That much was clear. But when the jury retired to consider their verdict, they hardly knew where to start. The case was so confusing and the judge’s instructions hardly seemed adequate. “Perhaps”, suggested the foreman, “we should start with a list of questions…”",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-9dfa8ae56c4f",
+      "contentHash": "cce0f303c10f59fa26df389f3e5b296fad50847c9eccc43e1c208319781dda71",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526313250/d153439d8k.htm",
+      "publishedAt": "2026-07-23T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-07-23. Accession: 0001193125-26-313250.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-5f6dc2ad8f92",
+      "contentHash": "1366b81a0779eb382a35df3e99a8c2655dfe3d50e3a0a2df9a9926c613f76a16",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -896,11 +1039,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/notwa-audio-0720/",
       "publishedAt": "2026-07-20T09:52:17.000Z",
       "summary": "The earnings season has started with a blast. As of Friday morning, 49 of the S&P500 companies had reported second-quarter earnings, with 85% beating expectations and the index on track for a blockbuster 23% year-over-year gain for the quarter. According to FactSet, analysts now expect S&P500 operating earnings to reach $340.74 for 2026 as a whole, up 24% f…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-01af40baa035",
+      "contentHash": "b548063bb6275911e73bc26af96f69931fe84b01f97c6c1af30b3d3a220132fd",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -910,11 +1055,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/notwa-713/",
       "publishedAt": "2026-07-13T04:24:58.000Z",
       "summary": "Alan Greenspan, who served as Fed Chairman for almost 20 years, died last month at the age of 100. He was a talented and faithful public servant who guided U.S. monetary policy through the stock market crash of 1987, the boom years of the 1990s and the dot-com bubble. He was thoughtful and witty in his public comments. However, he seemed to regard a lack of…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-1f0f23d00246",
+      "contentHash": "78ac3d311eb5d1c2aca4ae54259df4536d1ad27921533c1f8f536065f77122d0",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -924,11 +1071,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/consumer-sentiment-and-the-stock-market/",
       "publishedAt": "2026-07-06T11:38:24.000Z",
       "summary": "Despite very average economic performance, consumer sentiment remains at extraordinarily low levels. While there are many interesting aspects to this phenomenon, one is of particular relevance to investors. As we show on page 32 of the Guide to the Markets, peaks and troughs in consumer sentiment have, for many years, been powerful contra-indicators of stoc…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-1c1b39318c13",
+      "contentHash": "dc8b6fba1df9348d3c2a695e6da919fb60fb2f88a0ca81d43583f04dd957c461",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -938,11 +1087,29 @@
       "url": "https://notesontheweekahead.podbean.com/e/notwa-29-th-june/",
       "publishedAt": "2026-06-29T09:17:48.000Z",
       "summary": "In the pantheon of running injuries, there is a well-established hierarchy. A recreational runner, finishing any marathon, or exerting themselves at half that distance, can expect to come down with delayed onset muscle soreness, otherwise known as DOMS. Starting from barely a twinge at the finish line, the pain rises in intensity over the next few days, wit…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-e75f2cfd3c69",
+      "contentHash": "63da8072802a14d60034e409693d9bc980ca7811a40167f6f4c4aabf6451db98",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526279498/d122067d8k.htm",
+      "publishedAt": "2026-06-23T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-06-23. Accession: 0001193125-26-279498.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-1cc187cb0e2d",
+      "contentHash": "7060f008ec5a98cd5ebbf15a257827c659b71ff43bf9676e5ad26b5e63e4b6f7",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -952,11 +1119,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-mou-and-warsh-a-changing-macro-landscape/",
       "publishedAt": "2026-06-22T12:43:57.000Z",
       "summary": "Last week, as a frothy stock market continued to zigzag across a high plateau, two events occurred with significant implications for the macroeconomic outlook. First, the President signed a Memorandum of Understanding with Iran, potentially bringing the Iran war to a close. Second, Kevin Warsh presided over his first meeting as Fed Chairman, resulting in a…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-90201a028b07",
+      "contentHash": "4f099e600fc3f72cbc5846097f05faea7001d87c69ab3e15c637d3f56b2d26fc",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -966,11 +1135,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-inflation-outlook-and-fed-policy-under-new-leadership/",
       "publishedAt": "2026-06-15T10:56:04.000Z",
       "summary": "Last Wednesday’s CPI report, while not a surprise, still showed a year-over-year inflation rate of 4.2% - higher than in any month since April, 2023. For investors, this raises a number of questions. First, is this the peak for U.S. inflation and, if it is, how fast will inflation fall from here? Second, are we looking at the right inflation rate, anyway, g…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-4f86b24abe1a",
+      "contentHash": "6a7995ef87a42ecc9d4984d6584787bb099fc8d962ac93d44d1562e3e6d4b5d0",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -980,11 +1151,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/investing-in-a-divergent-economy/",
       "publishedAt": "2026-06-01T11:42:09.000Z",
       "summary": "Two weeks ago, Sari and I took a vacation - an extended road trip down the East Coast as far as Charleston and then inland back to New York through the Appalachians. On a long driving stretch on the way back, we stopped at a Jersey Mike’s just off the highway for some much needed nourishment. As we were waiting to pay, a talkative man, in the height of good…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-c6553e87f47f",
+      "contentHash": "98a1829a41fd302ba28fe518e865395b76eb72ce063d42c72253eb83e8e8cb7b",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -994,11 +1167,29 @@
       "url": "https://notesontheweekahead.podbean.com/e/five-scenarios-for-the-federal-debt/",
       "publishedAt": "2026-05-25T14:41:42.000Z",
       "summary": "The Financial Accounts of the United States is a quarterly Federal Reserve publication containing a great many large numbers but very little commentary, presumably because the authors feel the numbers speak for themselves. And the numbers do speak rather loudly.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-d8e88296e65d",
+      "contentHash": "0b1d56ada2eb85afd096e04901aa4005fa8718df11ac889a4150032dd504dcfa",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526214609/d60424d10q.htm",
+      "publishedAt": "2026-05-08T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-05-08. Accession: 0001193125-26-214609.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-d270cd0c3218",
+      "contentHash": "54744a3efa15aa8060c87e807418efe1848787c9228bacb73c832bced06c923b",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -1008,11 +1199,29 @@
       "url": "https://notesontheweekahead.podbean.com/e/quarter-days-and-the-economic-outlook/",
       "publishedAt": "2026-05-04T12:42:40.000Z",
       "summary": "In 19th century English novels, so-called “quarter days” often provided a chronological backdrop to the plot. A relic of medieval times, the quarter days were Lady Day (March 25th), Midsummer Day (June 24th), Michaelmas (September 29th) and Christmas Day (December 25th). These were the dates upon which rents were paid, leases expired and employment contract…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false
+    },
+    {
+      "id": "blackstone-ca8c77eb1cea",
+      "contentHash": "41386e53b97965ab59ebe5755de58dd53b4f6260045e6e69d119f668ec8fa309",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526171788/d60443d8k.htm",
+      "publishedAt": "2026-04-23T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-04-23. Accession: 0001193125-26-171788.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-579620d75f6d",
+      "contentHash": "a7301abb3d9705a5bbbad36708852fac4512573e32a1518e740b59b35537ca32",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -1022,11 +1231,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/ai-inflation-and-interest-rates/",
       "publishedAt": "2026-04-20T12:16:05.000Z",
       "summary": "On Tuesday, the Senate Banking Committee will hold hearings to consider the nomination of Kevin Warsh to be the next Fed chair. His confirmation will likely be delayed until the Justice Department’s investigation into Jerome Powell is fully resolved. Despite this, Mr. Warsh’s answers to the committee’s questions could shed light on the future direction of m…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true
     },
     {
       "id": "j-p-morgan-d0f13cb80b2a",
+      "contentHash": "23f91dfc4a414e059c5b361944ff8aea27564386e3ec4f7667a800ab3293e1bc",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -1036,11 +1247,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-latest-news-and-the-economic-outlook/",
       "publishedAt": "2026-04-13T14:53:05.000Z",
       "summary": "Evening newspapers, like vinyl records and rotary phones, are fading relics, all victims of the smartphones into which humanity is gradually burying its consciousness. But once, they were a vibrant part of daily life. Growing up in Dublin in the 1970s and 1980s, there were two evening papers, the Evening Herald and the Evening Press. Sold at every street co…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-e627377fe0ed",
+      "contentHash": "876814ac709e85be0304beef49cc0e1eff6acbc3f2eec16ff59a1ed01e6098ef",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -1050,11 +1263,13 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-receding-tariff-tide/",
       "publishedAt": "2026-03-30T13:30:54.000Z",
       "summary": "A year ago this week, the President announced what he described as “reciprocal tariffs” on goods imported from all major U.S. trading partners. These tariffs, which were much broader and higher than expected, led to an immediate and sharp decline in stock prices.",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-d6c7e7252290",
+      "contentHash": "e16bc17abea59a1ba5a1d4c7b6416ca11157e4fab809905cdeabd490c8a70708",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Notes on the Week Ahead",
@@ -1064,53 +1279,61 @@
       "url": "https://notesontheweekahead.podbean.com/e/the-investment-implications-of-shrinking-the-fed-s-balance-sheet/",
       "publishedAt": "2026-03-24T14:04:08.000Z",
       "summary": "In a speech last April, Fed Chair Nominee, Kevin Warsh, lamented the mission creep of the Federal Reserve as well as the Fed’s expanded balance sheet. Many academics agree with Warsh – the Fed has often tried to address problems that are not within its remit and with tools not suited to their purpose. Some of these endeavors have inflated the balance sheet…",
+      "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackrock-6c9742736742",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "series": "Weekly Commentary",
-      "sourceId": "blackrock-weekly-html",
-      "contentType": "briefing",
-      "title": "Inflation: beyond the Mideast energy shock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
-      "publishedAt": null,
-      "summary": "Stay tuned for insights on hot topics and latest trends in the financial market via the Weekly commentary by the BlackRock Investment Institute.",
+      "id": "blackstone-4af5c87f2eca",
+      "contentHash": "3e5617141054d69504c7c12e1c0986c27741c4dfa43358e18d78c78c0f02f888",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526121857/d320450d8k.htm",
+      "publishedAt": "2026-03-24T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-03-24. Accession: 0001193125-26-121857.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackrock-6c9994eda476",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "series": "Weekly Commentary",
-      "sourceId": "blackrock-weekly-html",
-      "contentType": "briefing",
-      "title": "Weekly market Commentary",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-      "publishedAt": null,
-      "summary": "",
+      "id": "blackstone-e21e448eb9b0",
+      "contentHash": "51cb57f7b5adc98b507551a14e9fa8ddf448cde84e3b8f1398e047b9bcb99357",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 10-K — 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+      "publishedAt": "2026-02-27T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-K) filed by Blackstone Inc. on 2026-02-27. Accession: 0001193125-26-082531.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
-      "id": "blackrock-be49b61986bd",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "series": "Weekly Commentary",
-      "sourceId": "blackrock-weekly-html",
-      "contentType": "briefing",
-      "title": "Global investment outlook",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
-      "publishedAt": null,
-      "summary": "",
+      "id": "blackstone-3341c75302d1",
+      "contentHash": "102e2ca7df5a08dae0ca0acddd24c6fb591d361bf71355c2b9f087975ea62802",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526028145/d92648d8k.htm",
+      "publishedAt": "2026-01-29T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-01-29. Accession: 0001193125-26-028145.",
+      "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
+      "contentHash": "7b3154a569590c0edd7db63ecedcc28f98f3764655377a4ee5915f3050c5abab",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "series": "Weekly Market Recap",
@@ -1120,25 +1343,13 @@
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "publishedAt": null,
       "summary": "Browse our Weekly Market Recap for a summary of the latest U.S. stock market headlines and insights, including an update on the S&P 500 returns.",
-      "aiLayers": [],
-      "isAiRelated": false
-    },
-    {
-      "id": "j-p-morgan-cfe4f9e57df1",
-      "firm": "J.P. Morgan",
-      "firmType": "Asset Manager",
-      "series": "Weekly Market Recap",
-      "sourceId": "jpm-weekly-recap-html",
-      "contentType": "briefing",
-      "title": "Quarterly Economic & Market Update",
-      "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/economic-and-market-update/",
-      "publishedAt": null,
-      "summary": "",
+      "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": false
     },
     {
       "id": "morgan-stanley-626f67bba153",
+      "contentHash": "d752906e83e0b3ca1b79a5c252217313b0e06e95d10305bee27b1ffecf5b2c02",
       "firm": "Morgan Stanley",
       "firmType": "Investment Bank",
       "series": "Morgan Stanley Ideas",
@@ -1148,6 +1359,7 @@
       "url": "https://www.morganstanley.com/ideas/what-should-I-do-with-my-money-podcast",
       "publishedAt": null,
       "summary": "",
+      "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": false
     }

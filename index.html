@@ -1000,6 +1000,10 @@
                   ? `<span class="tag ai">AI Macro</span>`
                   : "";
               const typeTag = `<span class="tag">${escapeHtml(item.contentType || "report")}</span>`;
+              const geminiTag =
+                item.summarySource === "gemini"
+                  ? `<span class="tag">AI Takeaway</span>`
+                  : "";
 
               return `
                 <li class="ledger-item">
@@ -1015,6 +1019,7 @@
                     ${item.summary ? `<p class="item-summary">${escapeHtml(item.summary)}</p>` : ""}
                     <div class="item-tags">
                       ${typeTag}
+                      ${geminiTag}
                       ${layerTags}
                       ${aiTag}
                     </div>

@@ -6,6 +6,7 @@
   "description": "Zero-cost tracker for official BlackRock, J.P. Morgan, Morgan Stanley, and Blackstone research and AI infrastructure investments.",
   "scripts": {
     "sync": "node scripts/sync.mjs",
+    "sync:ai": "node scripts/sync.mjs --summarize",
     "preview": "npx serve ."
   },
   "dependencies": {

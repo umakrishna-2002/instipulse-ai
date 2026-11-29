@@ -10,13 +10,45 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT_DIR, "data");
 const OUTPUT_FILE = path.join(DATA_DIR, "articles.json");
 const STATUS_FILE = path.join(DATA_DIR, "sync-status.json");
+const CACHE_FILE = path.join(DATA_DIR, "summary-cache.json");
+const ENV_FILE = path.join(ROOT_DIR, ".env");
 
 const FETCH_TIMEOUT_MS = 15000;
 const MAX_ITEMS_PER_SOURCE = 25;
+const ENABLE_SUMMARIZE = process.argv.includes("--summarize");
 
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
-const SEC_USER_AGENT = "InstitutionalResearchTracker/1.0 (contact@institutional-research.org)";
+const SEC_USER_AGENT =
+  "InstitutionalResearchTracker/1.0 (contact@institutional-research.org)";
+
+/**
+ * Minimal zero-dependency .env loader (does not overwrite existing env vars).
+ */
+async function loadDotEnv() {
+  try {
+    const raw = await fs.readFile(ENV_FILE, "utf8");
+    for (const line of raw.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+      const eq = trimmed.indexOf("=");
+      if (eq === -1) continue;
+      const key = trimmed.slice(0, eq).trim();
+      let val = trimmed.slice(eq + 1).trim();
+      if (
+        (val.startsWith('"') && val.endsWith('"')) ||
+        (val.startsWith("'") && val.endsWith("'"))
+      ) {
+        val = val.slice(1, -1);
+      }
+      if (key && !(key in process.env)) {
+        process.env[key] = val;
+      }
+    }
+  } catch {
+    // .env is optional
+  }
+}
 
 /**
  * Official-only source registry (BlackRock, J.P. Morgan, Morgan Stanley, Blackstone).
@@ -92,6 +124,7 @@ const SOURCES = [
     type: "rss",
     url: "https://feed.podbean.com/insideblackstone/feed.xml",
     officialPageUrl: "https://www.blackstone.com/insights/",
+    filterRelevant: isRelevantBlackstoneEpisode,
   },
   {
     id: "blackstone-sec-edgar",
@@ -102,8 +135,7 @@ const SOURCES = [
     type: "sec_json",
     userAgent: SEC_USER_AGENT,
     url: "https://data.sec.gov/submissions/CIK0001393818.json",
-    officialPageUrl:
-      "https://www.sec.gov/edgar/browse/?CIK=0001393818",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001393818",
   },
   {
     id: "blackstone-insights-html",
@@ -199,6 +231,33 @@ const GENERAL_AI_PATTERNS = [
   /\banthropic\b/i,
 ];
 
+/**
+ * Filter out non-market / non-AI lifestyle, sports, and trailer episodes
+ * from Blackstone's Inside Blackstone podcast.
+ */
+function isRelevantBlackstoneEpisode(item, classification) {
+  const title = item.title || "";
+  const combined = `${title} ${item.summary || ""}`;
+
+  // Exclude podcast trailers and clearly off-topic lifestyle/sports/entertainment episodes
+  if (/^introducing\b/i.test(title)) return false;
+  if (
+    /\b(nfl|football|scrubs|entertainment|resale|luxury consumer|sleep science|simplifying your life|midterms)\b/i.test(
+      title
+    )
+  ) {
+    return false;
+  }
+
+  // Always keep if it touches any of the 4 AI infrastructure layers
+  if (classification.aiLayers.length > 0) return true;
+
+  // Otherwise require explicit market / investing / finance / AI-investing relevance
+  return /\b(private equity|investing|investment|capital|markets?|macro|credit|real estate|infrastructure|energy|power|superintelligence|token spend|goldman sachs|economy|economic|interest rates?|inflation|ai adoption)\b/i.test(
+    combined
+  );
+}
+
 function classifyText(title, fullText) {
   const combined = `${title || ""} ${fullText || ""}`;
   const aiLayers = [];
@@ -231,7 +290,6 @@ function stripHtml(raw) {
 function stripBoilerplate(text, sourceId) {
   let cleaned = text;
   if (sourceId === "ms-thoughts-rss") {
-    // Strip Morgan Stanley's trailing CTA and transcript block from display summary
     cleaned = cleaned
       .replace(/\s*Read more insights from Morgan Stanley\.?\s*/gi, " ")
       .replace(/\s*-{3,}\s*Transcript\s*-{3,}[\s\S]*$/i, "")
@@ -270,6 +328,13 @@ function makeId(firm, url, title) {
     .digest("hex")
     .slice(0, 12);
   return `${firm.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${hash}`;
+}
+
+function makeContentHash(title, text) {
+  return crypto
+    .createHash("sha256")
+    .update(`${title || ""}|${text || ""}`)
+    .digest("hex");
 }
 
 async function fetchWithTimeout(url, customUserAgent) {
@@ -338,6 +403,34 @@ function extractJsonLdItems($, baseUrl) {
 }
 
 /**
+ * Extract substantive editorial body paragraphs, skipping legal/cookie/nav boilerplate.
+ */
+function extractBodyParagraphs($, rootSelector = "main, article, body") {
+  const boilerplateRe =
+    /(cookie|accept all|manage preferences|privacy policy|terms of use|all rights reserved|past performance|not a guarantee|for institutional investors|for financial professionals|stay tuned for insights|subscribe to|sign up for|javascript is disabled|©\s*20\d\d|blackrock, inc\.|member finra|this material is provided)/i;
+
+  const paragraphs = [];
+  const seen = new Set();
+
+  $(rootSelector)
+    .find("p")
+    .each((_, el) => {
+      // Skip paragraphs inside nav, header, footer, or modals
+      if ($(el).closest("nav, header, footer, [role='dialog'], .modal").length) {
+        return;
+      }
+      const text = stripHtml($(el).text());
+      if (text.length < 70) return;
+      if (boilerplateRe.test(text)) return;
+      if (seen.has(text)) return;
+      seen.add(text);
+      paragraphs.push(text);
+    });
+
+  return paragraphs;
+}
+
+/**
  * Source-specific HTML parsers
  */
 function parseBlackRockWeekly(html, source) {
@@ -347,51 +440,46 @@ function parseBlackRockWeekly(html, source) {
   const pageTitle =
     cleanText($("h1").first().text(), 220) ||
     cleanText($('meta[property="og:title"]').attr("content"), 220);
-  const metaDesc = cleanText(
+
+  // Extract actual editorial body paragraphs instead of generic meta description
+  const bodyParagraphs = extractBodyParagraphs($, "main, article, body");
+  const fallbackMeta = cleanText(
     $('meta[name="description"]').attr("content") ||
       $('meta[property="og:description"]').attr("content"),
     360
   );
-  const bodySnippet = stripHtml($("main").text()).slice(0, 4000);
-  const pubDate = toIsoDate(
+
+  const summary =
+    bodyParagraphs.length > 0
+      ? cleanText(bodyParagraphs.slice(0, 2).join(" "), 420)
+      : fallbackMeta;
+  const fullText =
+    bodyParagraphs.length > 0
+      ? bodyParagraphs.slice(0, 12).join(" ")
+      : fallbackMeta;
+
+  // Try to extract publication date from meta tags, <time>, or visible date line
+  let pubDate = toIsoDate(
     $('meta[property="article:published_time"]').attr("content") ||
       $("time").first().attr("datetime") ||
       $("time").first().text()
   );
+  if (!pubDate) {
+    const dateMatch = stripHtml($("main").text() || $("body").text()).match(
+      /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},\s+20\d\d\b/
+    );
+    if (dateMatch) pubDate = toIsoDate(dateMatch[0]);
+  }
 
   if (pageTitle && pageTitle.length > 8) {
     items.push({
       title: pageTitle,
       url: source.url,
       publishedAt: pubDate,
-      summary: metaDesc,
-      fullText: `${metaDesc} ${bodySnippet}`,
+      summary,
+      fullText,
     });
   }
-
-  for (const ld of extractJsonLdItems($, source.url)) {
-    items.push(ld);
-  }
-
-  $("a[href*='/blackrock-investment-institute/']").each((_, el) => {
-    const href = $(el).attr("href");
-    const url = resolveUrl(href, source.url);
-    const text = cleanText($(el).text(), 180);
-    if (
-      url &&
-      text.length >= 22 &&
-      /publications|weekly-commentary|outlook/i.test(url) &&
-      !/download|subscribe|read more|view all/i.test(text)
-    ) {
-      items.push({
-        title: text,
-        url,
-        publishedAt: null,
-        summary: "",
-        fullText: text,
-      });
-    }
-  });
 
   return items;
 }
@@ -438,13 +526,21 @@ function parseJpmWeeklyRecap(html, source) {
   const title =
     cleanText($("h1").first().text(), 200) ||
     cleanText($('meta[property="og:title"]').attr("content"), 200);
-  const desc = cleanText(
+  const bodyParagraphs = extractBodyParagraphs($, "main, article, body");
+  const fallbackDesc = cleanText(
     $('meta[name="description"]').attr("content") ||
-      $('meta[property="og:description"]').attr("content") ||
-      $("main p").first().text(),
+      $('meta[property="og:description"]').attr("content"),
     360
   );
-  const bodySnippet = stripHtml($("main").text()).slice(0, 4000);
+  const summary =
+    bodyParagraphs.length > 0
+      ? cleanText(bodyParagraphs.slice(0, 2).join(" "), 380)
+      : fallbackDesc;
+  const fullText =
+    bodyParagraphs.length > 0
+      ? bodyParagraphs.slice(0, 10).join(" ")
+      : fallbackDesc;
+
   const dateText =
     $("time").first().attr("datetime") ||
     $("time, [class*='date']").first().text();
@@ -454,35 +550,14 @@ function parseJpmWeeklyRecap(html, source) {
       title,
       url: source.url,
       publishedAt: toIsoDate(dateText),
-      summary: desc,
-      fullText: `${desc} ${bodySnippet}`,
+      summary,
+      fullText,
     });
   }
 
   for (const ld of extractJsonLdItems($, source.url)) {
     items.push(ld);
   }
-
-  $("a[href*='market-insights']").each((_, el) => {
-    const url = resolveUrl($(el).attr("href"), source.url);
-    const text = cleanText($(el).text(), 180);
-    if (
-      url &&
-      text.length >= 22 &&
-      /weekly-market-recap|notes-on-the-week-ahead|market-bulletin|guide-to-the-markets/i.test(
-        url
-      ) &&
-      !/read more|view all|download/i.test(text)
-    ) {
-      items.push({
-        title: text,
-        url,
-        publishedAt: null,
-        summary: "",
-        fullText: text,
-      });
-    }
-  });
 
   return items;
 }
@@ -609,12 +684,14 @@ async function fetchRssSource(source, rssParser) {
       const title = cleanText(entry.title, 220);
       const url = entry.link || entry.enclosure?.url || source.officialPageUrl;
 
-      // Full text used for deterministic AI-layer classification BEFORE trimming
       const fullText = stripHtml(
-        entry.content || entry["content:encoded"] || entry.contentSnippet || entry.summary || ""
+        entry.content ||
+          entry["content:encoded"] ||
+          entry.contentSnippet ||
+          entry.summary ||
+          ""
       );
 
-      // Clean summary for UI display (with Morgan Stanley transcript boilerplate stripped)
       const cleanedForDisplay = stripBoilerplate(
         stripHtml(entry.contentSnippet || entry.summary || entry.content || ""),
         source.id
@@ -656,9 +733,10 @@ async function fetchSecJsonSource(source) {
 
     const accessionNoDash = accession.replace(/-/g, "");
     const url = `https://www.sec.gov/Archives/edgar/data/${cikNumeric}/${accessionNoDash}/${primaryDoc}`;
-    const itemLabel = Array.isArray(itemsCode) && itemsCode.length > 0
-      ? `Items ${itemsCode.join(", ")}`
-      : desc || "Current Report";
+    const itemLabel =
+      Array.isArray(itemsCode) && itemsCode.length > 0
+        ? `Items ${itemsCode.join(", ")}`
+        : desc || "Current Report";
     const title = `Blackstone Inc. (BX) Form ${form} — ${itemLabel}`;
     const summary = `Official SEC EDGAR filing (${form}) filed by Blackstone Inc. on ${filingDate}. Accession: ${accession}.`;
 
@@ -673,10 +751,69 @@ async function fetchSecJsonSource(source) {
   return items;
 }
 
+/**
+ * Summary cache & optional Gemini 4 Hydrogen summarizer
+ */
+async function loadSummaryCache() {
+  try {
+    const raw = await fs.readFile(CACHE_FILE, "utf8");
+    return JSON.parse(raw);
+  } catch {
+    return {};
+  }
+}
+
+async function summarizeWithGemini(item, fullText, apiKey, model) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+    model
+  )}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+  const prompt = [
+    "You are an institutional financial research editor.",
+    "Write a crisp, factual 2-sentence takeaway (max 50 words total, plain text, no bullet points, no markdown).",
+    "Focus on the core market, macro, private equity, or AI infrastructure (datacenters, chips, compute, power) implication.",
+    "",
+    `Firm: ${item.firm} (${item.series})`,
+    `Title: ${item.title}`,
+    `Source Text: ${(fullText || item.summary || "").slice(0, 3500)}`,
+  ].join("\n");
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      signal: controller.signal,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.2,
+          maxOutputTokens: 140,
+        },
+      }),
+    });
+
+    if (!res.ok) {
+      const errBody = await res.text().catch(() => "");
+      throw new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 160)}`);
+    }
+
+    const json = await res.json();
+    const text = json?.candidates?.[0]?.content?.parts?.[0]?.text;
+    return text ? stripHtml(text) : null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function main() {
+  await loadDotEnv();
+  const summaryCache = await loadSummaryCache();
   const rssParser = new Parser();
   const sourceStatus = [];
   const allItems = [];
+  const fullTextById = new Map();
 
   console.log(`Syncing ${SOURCES.length} official sources...`);
 
@@ -690,22 +827,39 @@ async function main() {
               ? await fetchSecJsonSource(source)
               : await fetchHtmlSource(source);
 
-        // Deduplicate within source by URL
         const seenInSource = new Set();
         const normalized = [];
+        let filteredOutCount = 0;
+
         for (const item of rawItems) {
           const key = item.url.replace(/\/+$/, "").toLowerCase();
           if (seenInSource.has(key)) continue;
           seenInSource.add(key);
 
-          // Classify against full un-truncated text
-          const { aiLayers, isAiRelated } = classifyText(
+          const classification = classifyText(
             item.title,
             item.fullText || item.summary
           );
 
+          if (
+            typeof source.filterRelevant === "function" &&
+            !source.filterRelevant(item, classification)
+          ) {
+            filteredOutCount += 1;
+            continue;
+          }
+
+          const id = makeId(source.firm, item.url, item.title);
+          const contentHash = makeContentHash(
+            item.title,
+            item.fullText || item.summary
+          );
+
+          const cachedSummary = summaryCache[contentHash]?.summary || null;
+
           normalized.push({
-            id: makeId(source.firm, item.url, item.title),
+            id,
+            contentHash,
             firm: source.firm,
             firmType: source.firmType,
             series: source.series,
@@ -714,9 +868,11 @@ async function main() {
             title: item.title,
             url: item.url,
             publishedAt: item.publishedAt,
-            summary: item.summary,
-            aiLayers,
-            isAiRelated,
+            summary: cachedSummary || item.summary,
+            summarySource: cachedSummary ? "gemini" : source.type,
+            aiLayers: classification.aiLayers,
+            isAiRelated: classification.isAiRelated,
+            _fullText: item.fullText || item.summary,
           });
         }
 
@@ -729,14 +885,17 @@ async function main() {
           officialPageUrl: source.officialPageUrl || source.url,
           status: normalized.length > 0 ? "ok" : "empty",
           itemCount: normalized.length,
+          filteredOut: filteredOutCount,
           error:
             normalized.length === 0
               ? "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
               : null,
         };
 
+        const filterNote =
+          filteredOutCount > 0 ? ` (${filteredOutCount} off-topic filtered)` : "";
         console.log(
-          `  [${statusEntry.status.toUpperCase()}] ${source.firm} — ${source.series}: ${normalized.length} items`
+          `  [${statusEntry.status.toUpperCase()}] ${source.firm} — ${source.series}: ${normalized.length} items${filterNote}`
         );
         return { statusEntry, items: normalized };
       } catch (err) {
@@ -750,6 +909,7 @@ async function main() {
           officialPageUrl: source.officialPageUrl || source.url,
           status: "error",
           itemCount: 0,
+          filteredOut: 0,
           error: message,
         };
         console.warn(
@@ -767,7 +927,79 @@ async function main() {
       const dedupKey = item.url.replace(/\/+$/, "").toLowerCase();
       if (globalSeen.has(dedupKey)) continue;
       globalSeen.add(dedupKey);
+      fullTextById.set(item.id, item._fullText);
+      delete item._fullText;
       allItems.push(item);
+    }
+  }
+
+  // Optional Gemini summarization step (--summarize) with SHA-256 caching
+  let geminiSummarizedNow = 0;
+  let geminiCacheHits = 0;
+  if (ENABLE_SUMMARIZE) {
+    const apiKey = process.env.GEMINI_API_KEY;
+    const model = process.env.GEMINI_MODEL || "gemini-4-hydrogen";
+
+    if (!apiKey) {
+      console.warn(
+        "\n[--summarize] GEMINI_API_KEY not found in .env or environment. Skipping Gemini summarization and keeping extracted summaries."
+      );
+    } else {
+      console.log(`\n[--summarize] Running Gemini summarization (${model}) with SHA-256 cache...`);
+      let cacheDirty = false;
+
+      for (const item of allItems) {
+        // Skip boilerplate SEC filings where structured title/date is already concise
+        if (item.contentType === "filing") continue;
+
+        if (summaryCache[item.contentHash]?.summary) {
+          item.summary = summaryCache[item.contentHash].summary;
+          item.summarySource = "gemini";
+          geminiCacheHits += 1;
+          continue;
+        }
+
+        const rawText = fullTextById.get(item.id) || item.summary || "";
+        if (rawText.length < 60) continue;
+
+        try {
+          const takeaway = await summarizeWithGemini(item, rawText, apiKey, model);
+          if (takeaway) {
+            item.summary = takeaway;
+            item.summarySource = "gemini";
+            summaryCache[item.contentHash] = {
+              summary: takeaway,
+              model,
+              cachedAt: new Date().toISOString(),
+            };
+            cacheDirty = true;
+            geminiSummarizedNow += 1;
+            console.log(`  [GEMINI] Summarized: ${item.title.slice(0, 70)}`);
+          }
+          // Gentle pacing for free-tier rate limits
+          await new Promise((r) => setTimeout(r, 350));
+        } catch (err) {
+          console.warn(
+            `  [GEMINI WARN] Skipping "${item.title.slice(0, 50)}": ${
+              err instanceof Error ? err.message : String(err)
+            }`
+          );
+          // Stop early on quota/auth errors to avoid spamming failed requests
+          if (/401|403|429/.test(String(err))) break;
+        }
+      }
+
+      if (cacheDirty) {
+        await fs.mkdir(DATA_DIR, { recursive: true });
+        await fs.writeFile(
+          CACHE_FILE,
+          JSON.stringify(summaryCache, null, 2),
+          "utf8"
+        );
+      }
+      console.log(
+        `[--summarize] Done: ${geminiSummarizedNow} newly summarized, ${geminiCacheHits} reused from SHA-256 cache.`
+      );
     }
   }
 
