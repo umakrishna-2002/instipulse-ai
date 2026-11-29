@@ -1,0 +1,15 @@
+{
+  "name": "institutional-ai-research-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-cost tracker for official BlackRock, J.P. Morgan, Morgan Stanley, and Blackstone research and AI infrastructure investments.",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "preview": "npx serve ."
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "rss-parser": "^3.13.0"
+  }
+}

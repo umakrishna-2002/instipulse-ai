@@ -1,0 +1,41 @@
+name: Daily Official Research Sync
+
+on:
+  schedule:
+    # Runs daily at 12:00 UTC (free tier on public GitHub repositories)
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync official research feeds
+        run: npm run sync
+
+      - name: Commit updated research data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/articles.json data/sync-status.json
+          if git diff --cached --quiet; then
+            echo "No new research items to commit."
+          else
+            git commit -m "chore(data): daily official research sync"
+            git push
+          fi
