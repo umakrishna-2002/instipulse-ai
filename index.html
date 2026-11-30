@@ -1,43 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Institutional &amp; AI Infrastructure Ledger</title>
+  <title>Market &amp; AI Wire</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
-    rel="stylesheet"
-  />
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
   <style>
     :root {
-      --bg: #FBF9F5;
-      --surface: #F3EFE7;
-      --ink: #141413;
-      --ink-muted: #5E5A53;
-      --rule: #DDD7CB;
-      --rule-strong: #141413;
-      --accent: #8C271E;
-      --ok: #26593A;
-      --warn: #8A5A16;
-      --err: #9A2B20;
-      --serif: "Newsreader", Georgia, "Times New Roman", serif;
-      --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --bg: #FFFFFF;
+      --bg-subtle: #F7F6F2;
+      --bg-hover: #F3F4F6;
+      --ink: #111315;
+      --ink-secondary: #4B525C;
+      --ink-muted: #6E7681;
+      --rule: #E4E6EA;
+      --rule-strong: #1C2026;
+      --accent: #990F3D;
+      --link: #0F5499;
+      --ok: #1A7F37;
+      --warn: #9A6700;
+      --err: #CF222E;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     [data-theme="dark"] {
-      --bg: #0D0E10;
-      --surface: #15171A;
-      --ink: #EAE6DF;
-      --ink-muted: #949088;
-      --rule: #25272C;
-      --rule-strong: #EAE6DF;
-      --accent: #D67A5C;
-      --ok: #5FA777;
-      --warn: #D2A04A;
-      --err: #DE6B5E;
+      --bg: #0F1216;
+      --bg-subtle: #161B22;
+      --bg-hover: #1C222B;
+      --ink: #E6EDF3;
+      --ink-secondary: #A8B1BC;
+      --ink-muted: #7D8590;
+      --rule: #252C35;
+      --rule-strong: #484F58;
+      --accent: #F07178;
+      --link: #58A6FF;
+      --ok: #3FB950;
+      --warn: #D29922;
+      --err: #F85149;
     }
 
     * {
@@ -46,12 +50,13 @@
       padding: 0;
     }
 
-    html, body {
+    html,
+    body {
       background: var(--bg);
       color: var(--ink);
       font-family: var(--sans);
-      font-size: 15px;
-      line-height: 1.55;
+      font-size: 14px;
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -60,215 +65,176 @@
       text-decoration: none;
     }
 
-    button, input, select {
+    button,
+    input,
+    select {
       font: inherit;
       color: inherit;
       background: transparent;
     }
 
     .container {
-      max-width: 1180px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 0 24px 72px;
+      padding: 0 20px 56px;
     }
 
-    /* Masthead */
-    .masthead {
-      border-bottom: 2px solid var(--rule-strong);
-      padding: 28px 0 18px;
+    /* Compact Financial Wire Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      border-bottom: 1px solid var(--rule);
       display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
+      align-items: center;
       justify-content: space-between;
       gap: 16px;
+      min-height: 52px;
+      padding: 0 20px;
     }
 
-    .masthead-kicker {
-      font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      margin-bottom: 6px;
-    }
-
-    .masthead-title {
-      font-family: var(--serif);
-      font-size: clamp(28px, 4vw, 40px);
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      line-height: 1.08;
-    }
-
-    .masthead-sub {
-      font-family: var(--serif);
-      font-style: italic;
-      font-size: 15px;
-      color: var(--ink-muted);
-      margin-top: 4px;
-    }
-
-    .masthead-actions {
+    .topbar-left {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
+      gap: 24px;
+      min-width: 0;
+      overflow-x: auto;
     }
 
-    .mono-btn {
-      font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 7px 12px;
-      border: 1px solid var(--rule);
-      cursor: pointer;
-      display: inline-flex;
+    .brand {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      color: var(--ink);
+      display: flex;
       align-items: center;
       gap: 8px;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
-    .mono-btn:hover {
-      border-color: var(--rule-strong);
-      background: var(--surface);
-    }
-
-    .mono-btn.active {
-      background: var(--ink);
-      color: var(--bg);
-      border-color: var(--ink);
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
+    .brand-bar {
+      width: 3px;
+      height: 16px;
+      background: var(--accent);
       display: inline-block;
-      background: var(--ok);
-    }
-
-    .status-dot.warn { background: var(--warn); }
-    .status-dot.err { background: var(--err); }
-
-    /* KPI Strip */
-    .kpi-bar {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .kpi-cell {
-      padding: 16px 18px 16px 0;
-      border-right: 1px solid var(--rule);
-      padding-left: 18px;
-    }
-
-    .kpi-cell:first-child { padding-left: 0; }
-    .kpi-cell:last-child { border-right: none; padding-right: 0; }
-
-    .kpi-label {
-      font-family: var(--mono);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      margin-bottom: 4px;
-    }
-
-    .kpi-value {
-      font-family: var(--mono);
-      font-size: 24px;
-      font-weight: 500;
-      line-height: 1.15;
-    }
-
-    .kpi-meta {
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--ink-muted);
-      margin-top: 4px;
-    }
-
-    /* Nav Tabs + Search Bar */
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      border-bottom: 1px solid var(--rule);
-      padding: 12px 0;
     }
 
     .tabs {
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
       gap: 4px;
     }
 
     .tab-btn {
-      font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 8px 14px;
-      border: 1px solid transparent;
-      cursor: pointer;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 15px 10px 13px;
+      font-size: 13px;
+      font-weight: 500;
       color: var(--ink-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.12s ease, border-color 0.12s ease;
     }
 
     .tab-btn:hover {
       color: var(--ink);
-      border-color: var(--rule);
     }
 
     .tab-btn.active {
       color: var(--ink);
-      border-color: var(--rule-strong);
-      background: var(--surface);
       font-weight: 600;
+      border-bottom-color: var(--accent);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
     }
 
     .search-wrap {
-      display: flex;
-      align-items: center;
-      border: 1px solid var(--rule);
-      padding: 6px 10px;
-      min-width: 260px;
-      flex: 0 1 340px;
-      background: var(--bg);
-    }
-
-    .search-wrap:focus-within {
-      border-color: var(--rule-strong);
+      position: relative;
+      width: 240px;
     }
 
     .search-input {
-      border: none;
-      outline: none;
       width: 100%;
-      font-family: var(--mono);
-      font-size: 12px;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: var(--bg-subtle);
+      padding: 5px 28px 5px 10px;
+      font-size: 13px;
+      color: var(--ink);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--link);
+      background: var(--bg);
+    }
+
+    .search-input::placeholder {
+      color: var(--ink-muted);
     }
 
     .search-clear {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
       border: none;
-      cursor: pointer;
-      font-family: var(--mono);
       font-size: 11px;
       color: var(--ink-muted);
-      padding-left: 8px;
+      cursor: pointer;
+      padding: 2px 4px;
     }
 
-    /* Sub-filters */
+    .search-clear:hover {
+      color: var(--ink);
+    }
+
+    .mono-btn {
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .mono-btn:hover {
+      border-color: var(--ink-muted);
+      color: var(--ink);
+      background: var(--bg-subtle);
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+      vertical-align: middle;
+      margin-right: 4px;
+    }
+
+    .status-dot.warn {
+      background: var(--warn);
+    }
+
+    /* Filter Strip */
     .filter-strip {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 12px 0;
+      padding: 10px 0;
       border-bottom: 1px solid var(--rule);
     }
 
@@ -280,25 +246,25 @@
     }
 
     .filter-label {
-      font-family: var(--mono);
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
+      font-size: 12px;
+      font-weight: 600;
       color: var(--ink-muted);
       margin-right: 4px;
     }
 
     .chip {
-      font-family: var(--mono);
-      font-size: 11px;
-      padding: 4px 10px;
       border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 3px 9px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
       cursor: pointer;
-      color: var(--ink-muted);
+      background: var(--bg);
     }
 
     .chip:hover {
-      border-color: var(--rule-strong);
+      border-color: var(--ink-muted);
       color: var(--ink);
     }
 
@@ -308,104 +274,320 @@
       border-color: var(--ink);
     }
 
-    /* Weekly Briefings Highlight Grid */
+    .kpi-meta {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Section Headers */
     .section-head {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
+      gap: 12px;
+      padding: 20px 0 8px;
       border-bottom: 1px solid var(--rule-strong);
-      padding: 24px 0 8px;
-      margin-bottom: 0;
     }
 
     .section-title {
-      font-family: var(--serif);
-      font-size: 20px;
-      font-weight: 500;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink);
     }
 
     .section-note {
-      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Above-the-Fold 2-Column Lead Wire */
+    .lead-columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 14px;
+      padding-bottom: 4px;
+    }
+
+    .lead-panel {
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .lead-panel-head {
+      padding: 8px 12px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .lead-panel-sub {
+      font-weight: 400;
+      color: var(--ink-muted);
+      font-size: 11px;
+    }
+
+    .lead-row {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .lead-row:last-child {
+      border-bottom: none;
+    }
+
+    .lead-row:hover {
+      background: var(--bg-hover);
+    }
+
+    .lead-row-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lead-firm {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .lead-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title:hover {
+      color: var(--link);
+      text-decoration: underline;
+    }
+
+    /* Dense Financial Wire Ledger */
+    .date-group-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0 6px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+
+    .date-group-count {
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ledger {
+      list-style: none;
+    }
+
+    .ledger-item {
+      display: grid;
+      grid-template-columns: 92px 155px 1fr auto;
+      gap: 12px;
+      align-items: baseline;
+      padding: 9px 6px;
+      border-bottom: 1px solid var(--rule);
+      transition: background 0.1s ease;
+    }
+
+    .ledger-item:hover {
+      background: var(--bg-hover);
+    }
+
+    .item-date {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .item-firm-col {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .item-firm {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      border: none;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .item-firm:hover {
+      color: var(--link);
+      text-decoration: underline;
+    }
+
+    .item-series {
+      font-size: 11px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .item-body-col {
+      min-width: 0;
+    }
+
+    .item-title {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--ink);
+      display: inline;
+    }
+
+    .item-title:hover {
+      color: var(--link);
+      text-decoration: underline;
+    }
+
+    .item-summary {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .item-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
       font-size: 11px;
       color: var(--ink-muted);
     }
 
-    .briefing-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      border-bottom: 1px solid var(--rule);
+    .tag {
+      color: var(--ink-muted);
     }
 
-    .briefing-card {
-      padding: 18px 20px 18px 0;
-      border-bottom: 1px solid var(--rule);
-      border-right: 1px solid var(--rule);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .briefing-card:nth-child(2n) {
-      border-right: none;
-      padding-left: 20px;
-      padding-right: 0;
-    }
-
-    .briefing-card:nth-last-child(-n+2) {
-      border-bottom: none;
-    }
-
-    /* AI 4-Layer Stack Grid + Matrix */
-    .layer-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .layer-box {
-      padding: 16px;
-      border-right: 1px solid var(--rule);
+    .tag.layer {
+      color: var(--accent);
+      font-weight: 600;
+      border: none;
+      padding: 0;
       cursor: pointer;
-      text-align: left;
-      border-top: none;
-      border-left: none;
-      border-bottom: none;
+    }
+
+    .tag.layer:hover {
+      text-decoration: underline;
+    }
+
+    .tag.ai {
+      color: var(--link);
+      font-weight: 600;
+    }
+
+    .item-actions {
       display: flex;
-      flex-direction: column;
+      align-items: center;
       gap: 6px;
     }
 
-    .layer-box:first-child { padding-left: 0; }
-    .layer-box:last-child { border-right: none; padding-right: 0; }
+    .bookmark-btn {
+      border: 1px solid transparent;
+      border-radius: 4px;
+      padding: 3px 8px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .ledger-item:hover .bookmark-btn,
+    .bookmark-btn.saved {
+      border-color: var(--rule);
+    }
+
+    .bookmark-btn:hover {
+      border-color: var(--ink-muted);
+      color: var(--ink);
+    }
+
+    .bookmark-btn.saved {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* AI 4-Layer Stack Matrix */
+    .layer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+
+    .layer-box {
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 12px 14px;
+      text-align: left;
+      cursor: pointer;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
 
     .layer-box:hover {
-      background: var(--surface);
+      border-color: var(--ink-muted);
+      background: var(--bg-subtle);
     }
 
     .layer-box.active {
-      background: var(--ink);
-      color: var(--bg);
-      padding-left: 16px;
-      padding-right: 16px;
-    }
-
-    .layer-box.active .layer-desc,
-    .layer-box.active .layer-num {
-      color: var(--bg);
-      opacity: 0.85;
-    }
-
-    .layer-name {
-      font-family: var(--serif);
-      font-size: 19px;
-      font-weight: 500;
+      border-color: var(--accent);
+      background: var(--bg-subtle);
     }
 
     .layer-num {
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--accent);
+      font-size: 11px;
       font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .layer-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
     }
 
     .layer-desc {
@@ -414,17 +596,59 @@
       line-height: 1.4;
     }
 
+    .momentum-bar {
+      width: 100%;
+      height: 6px;
+      border-radius: 3px;
+      background: var(--rule);
+      overflow: hidden;
+      display: flex;
+      margin-top: 6px;
+    }
+
+    .momentum-seg.fin {
+      background: var(--accent);
+      height: 100%;
+    }
+
+    .momentum-seg.chip {
+      background: var(--link);
+      height: 100%;
+    }
+
+    .momentum-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      margin-top: 2px;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      vertical-align: middle;
+      margin-right: 4px;
+    }
+
+    .legend-dot.fin { background: var(--accent); }
+    .legend-dot.chip { background: var(--link); }
+
     .matrix-wrap {
       overflow-x: auto;
-      border-bottom: 1px solid var(--rule);
-      padding: 16px 0;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      margin-bottom: 16px;
     }
 
     .matrix-table {
       width: 100%;
       border-collapse: collapse;
-      font-family: var(--mono);
-      font-size: 12px;
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
     }
 
     .matrix-table th,
@@ -435,24 +659,36 @@
     }
 
     .matrix-table th {
-      font-size: 10px;
+      font-size: 11px;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.04em;
       color: var(--ink-muted);
-      border-bottom: 1px solid var(--rule-strong);
+      background: var(--bg-subtle);
+    }
+
+    .matrix-table td:not(:first-child),
+    .matrix-table th:not(:first-child) {
+      text-align: right;
+    }
+
+    .matrix-table tr:last-child td {
+      border-bottom: none;
     }
 
     .matrix-cell-btn {
       border: 1px solid transparent;
-      padding: 3px 8px;
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--link);
       cursor: pointer;
-      font-family: var(--mono);
-      font-size: 12px;
     }
 
     .matrix-cell-btn:hover {
-      border-color: var(--rule-strong);
-      background: var(--surface);
+      background: var(--bg-hover);
+      border-color: var(--rule);
     }
 
     .matrix-cell-btn.active {
@@ -463,187 +699,53 @@
     .matrix-zero {
       color: var(--ink-muted);
       opacity: 0.45;
-    }
-
-    /* Editorial Article Ledger */
-    .ledger {
-      list-style: none;
-    }
-
-    .ledger-item {
-      padding: 18px 0;
-      border-bottom: 1px solid var(--rule);
-      display: grid;
-      grid-template-columns: 155px 1fr auto;
-      gap: 18px;
-      align-items: start;
-    }
-
-    .item-meta-col {
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--ink-muted);
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .item-firm {
-      color: var(--ink);
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .item-series {
-      font-size: 11px;
-      color: var(--ink-muted);
-    }
-
-    .item-date {
-      font-size: 11px;
-      color: var(--ink-muted);
-    }
-
-    .item-body-col {
-      min-width: 0;
-    }
-
-    .item-title {
-      font-family: var(--serif);
-      font-size: 20px;
-      font-weight: 500;
-      line-height: 1.25;
-      margin-bottom: 6px;
-      display: inline-block;
-    }
-
-    .item-title:hover {
-      color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .item-summary {
-      font-size: 14px;
-      color: var(--ink-muted);
-      line-height: 1.55;
-      max-width: 72ch;
-    }
-
-    .item-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 10px;
-    }
-
-    .tag {
-      font-family: var(--mono);
-      font-size: 10px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 2px 7px;
-      border: 1px solid var(--rule);
-      color: var(--ink-muted);
-    }
-
-    .tag.layer {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .tag.ai {
-      border-color: var(--ink);
-      color: var(--ink);
-    }
-
-    .item-actions {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 6px;
-    }
-
-    .bookmark-btn {
-      font-family: var(--mono);
-      font-size: 11px;
-      padding: 5px 9px;
-      border: 1px solid var(--rule);
-      cursor: pointer;
-      color: var(--ink-muted);
-      white-space: nowrap;
-    }
-
-    .bookmark-btn:hover {
-      border-color: var(--rule-strong);
-      color: var(--ink);
-    }
-
-    .bookmark-btn.saved {
-      background: var(--ink);
-      color: var(--bg);
-      border-color: var(--ink);
-    }
-
-    .ext-link {
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--ink-muted);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .ext-link:hover {
-      color: var(--accent);
+      padding-right: 8px;
     }
 
     /* Source Health Drawer */
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(13, 14, 16, 0.45);
-      display: none;
-      justify-content: flex-end;
-      z-index: 50;
-    }
-
-    .drawer-backdrop.open {
-      display: flex;
-    }
-
     .drawer {
-      width: min(520px, 100vw);
-      height: 100%;
+      width: min(480px, 100vw);
+      max-width: 100vw;
+      height: 100vh;
+      max-height: 100vh;
+      margin: 0 0 0 auto;
       background: var(--bg);
-      border-left: 1px solid var(--rule-strong);
-      padding: 24px;
+      color: var(--ink);
+      border: none;
+      border-left: 1px solid var(--rule);
+      padding: 20px;
       overflow-y: auto;
+    }
+
+    .drawer[open] {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
+    }
+
+    .drawer::backdrop {
+      background: rgba(15, 18, 22, 0.5);
     }
 
     .drawer-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
       padding-bottom: 12px;
     }
 
     .drawer-title {
-      font-family: var(--serif);
-      font-size: 22px;
-      font-weight: 500;
+      font-size: 16px;
+      font-weight: 700;
     }
 
     .source-row {
-      padding: 12px 0;
+      padding: 10px 0;
       border-bottom: 1px solid var(--rule);
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 3px;
     }
 
     .source-row-top {
@@ -651,17 +753,17 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      font-family: var(--mono);
-      font-size: 12px;
+      font-size: 12.5px;
     }
 
     .badge-status {
-      font-family: var(--mono);
-      font-size: 10px;
+      font-size: 11px;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 2px 6px;
+      padding: 1px 6px;
+      border-radius: 3px;
       border: 1px solid currentColor;
+      font-variant-numeric: tabular-nums;
     }
 
     .badge-status.ok { color: var(--ok); }
@@ -669,48 +771,54 @@
     .badge-status.error { color: var(--err); }
 
     .source-err {
-      font-family: var(--mono);
-      font-size: 11px;
+      font-size: 11.5px;
       color: var(--err);
     }
 
     .source-links {
       display: flex;
-      gap: 14px;
-      font-family: var(--mono);
-      font-size: 11px;
+      gap: 12px;
+      font-size: 12px;
       margin-top: 2px;
     }
 
-    /* Empty / Error State */
+    .ext-link {
+      font-size: 12px;
+      color: var(--link);
+    }
+
+    .ext-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Empty State & Footer */
     .empty-state {
-      padding: 48px 16px;
+      padding: 40px 16px;
       text-align: center;
-      border-bottom: 1px solid var(--rule);
       color: var(--ink-muted);
     }
 
     .empty-state h3 {
-      font-family: var(--serif);
-      font-size: 22px;
+      font-size: 16px;
       color: var(--ink);
-      font-weight: 500;
-      margin-bottom: 8px;
+      font-weight: 600;
+      margin-bottom: 6px;
     }
 
     .empty-state code {
-      font-family: var(--mono);
       font-size: 12px;
       padding: 2px 6px;
       border: 1px solid var(--rule);
-      background: var(--surface);
+      border-radius: 3px;
+      background: var(--bg-subtle);
       color: var(--ink);
     }
 
     .footer {
-      padding-top: 24px;
-      font-family: var(--mono);
-      font-size: 11px;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 12px;
       color: var(--ink-muted);
       display: flex;
       flex-wrap: wrap;
@@ -718,85 +826,72 @@
       gap: 10px;
     }
 
-    @media (max-width: 860px) {
-      .kpi-bar { grid-template-columns: repeat(2, 1fr); }
-      .kpi-cell { padding: 14px 12px; border-bottom: 1px solid var(--rule); }
-      .kpi-cell:nth-child(2n) { border-right: none; }
-      .briefing-grid { grid-template-columns: 1fr; }
-      .briefing-card,
-      .briefing-card:nth-child(2n) {
-        border-right: none;
-        padding: 16px 0;
-        border-bottom: 1px solid var(--rule);
+    @media (max-width: 900px) {
+      .topbar {
+        flex-wrap: wrap;
+        padding: 8px 16px;
       }
-      .layer-grid { grid-template-columns: repeat(2, 1fr); }
-      .layer-box { border-bottom: 1px solid var(--rule); padding: 14px; }
-      .layer-box:nth-child(2n) { border-right: none; }
-      .ledger-item { grid-template-columns: 1fr; gap: 8px; }
-      .item-actions { flex-direction: row; align-items: center; }
+
+      .lead-columns,
+      .layer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ledger-item {
+        grid-template-columns: 1fr auto;
+        gap: 4px 10px;
+      }
+
+      .item-date,
+      .item-firm-col {
+        grid-column: 1 / -1;
+      }
+
+      .search-wrap {
+        width: 180px;
+      }
     }
   </style>
 </head>
+
 <body>
-  <div class="container">
-    <header class="masthead">
-      <div>
-        <div class="masthead-kicker">Official Research &amp; AI Infrastructure Tracker</div>
-        <h1 class="masthead-title">Institutional Dispatch Ledger</h1>
-        <p class="masthead-sub">
-          BlackRock · J.P. Morgan · Morgan Stanley · Blackstone — Weekly Research &amp; the Four-Layer AI Stack
-        </p>
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-bar" aria-hidden="true"></span>
+        <span>Market &amp; AI Wire</span>
       </div>
-      <div class="masthead-actions">
-        <button id="healthBtn" class="mono-btn" type="button">
-          <span id="healthDot" class="status-dot"></span>
-          <span id="healthLabel">Source Health</span>
-        </button>
-        <button id="themeBtn" class="mono-btn" type="button">Matte Black</button>
-      </div>
-    </header>
-
-    <section class="kpi-bar" aria-label="Key metrics">
-      <div class="kpi-cell">
-        <div class="kpi-label">Total Dispatches</div>
-        <div id="kpiTotal" class="kpi-value">—</div>
-        <div id="kpiUpdated" class="kpi-meta">Loading sync data…</div>
-      </div>
-      <div class="kpi-cell">
-        <div class="kpi-label">AI &amp; Infrastructure</div>
-        <div id="kpiAi" class="kpi-value">—</div>
-        <div id="kpiAiPct" class="kpi-meta">Share of tracked items</div>
-      </div>
-      <div class="kpi-cell">
-        <div class="kpi-label">Active Firms</div>
-        <div id="kpiFirms" class="kpi-value">—</div>
-        <div class="kpi-meta">Official feeds &amp; pages only</div>
-      </div>
-      <div class="kpi-cell">
-        <div class="kpi-label">4-Layer Stack Hits</div>
-        <div id="kpiLayers" class="kpi-value">—</div>
-        <div class="kpi-meta">Datacenters · Chips · Compute · Power</div>
-      </div>
-    </section>
-
-    <nav class="toolbar" aria-label="Primary navigation">
-      <div class="tabs" role="tablist">
-        <button class="tab-btn active" data-tab="briefings" role="tab">Weekly Briefings</button>
-        <button class="tab-btn" data-tab="ai-stack" role="tab">AI 4-Layer Stack</button>
-        <button class="tab-btn" data-tab="firms" role="tab">Firm Explorer</button>
-        <button class="tab-btn" data-tab="saved" role="tab">Saved (<span id="savedCount">0</span>)</button>
-      </div>
+      <nav class="tabs" role="tablist" aria-label="Primary navigation">
+        <button type="button" class="tab-btn active" data-tab="briefings" role="tab">Briefings</button>
+        <button type="button" class="tab-btn" data-tab="chip-builders" role="tab">Chip &amp; Infra</button>
+        <button type="button" class="tab-btn" data-tab="ai-stack" role="tab">AI Stack</button>
+        <button type="button" class="tab-btn" data-tab="firms" role="tab">Firms</button>
+        <button type="button" class="tab-btn" data-tab="saved" role="tab">Saved (<span id="savedCount">0</span>)</button>
+      </nav>
+    </div>
+    <div class="topbar-right">
       <div class="search-wrap">
-        <input
-          id="searchInput"
-          class="search-input"
-          type="search"
-          placeholder="Search headlines, firms, AI layers…"
-          aria-label="Search dispatches"
-        />
-        <button id="searchClear" class="search-clear" type="button" hidden>Clear</button>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search wire…"
+          aria-label="Search dispatches" />
+        <button id="searchClear" class="search-clear" type="button" hidden>×</button>
       </div>
-    </nav>
+      <button id="themeBtn" class="mono-btn" type="button">Dark</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="filter-strip" aria-label="Date range filter">
+      <div class="filter-group">
+        <span class="filter-label">Published</span>
+        <button type="button" class="chip active" data-date-range="ALL">All</button>
+        <button type="button" class="chip" data-date-range="7">7D</button>
+        <button type="button" class="chip" data-date-range="30">30D</button>
+        <button id="clearAllFiltersBtn" type="button" class="chip" hidden>Clear Filters ×</button>
+      </div>
+      <div class="filter-group">
+        <span class="kpi-meta">Newest first</span>
+      </div>
+    </div>
 
     <main id="appMain">
       <div class="empty-state">
@@ -807,23 +902,27 @@
 
     <footer class="footer">
       <span>Zero-cost static tracker · Official publisher links only · No paywall bypassing</span>
-      <span id="footerSync">Last sync: —</span>
+      <span>
+        <button id="healthBtn" class="ext-link" type="button" style="background:none;border:none;cursor:pointer;padding:0;margin-right:12px;">
+          <span id="healthDot" class="status-dot"></span>
+          <span id="healthLabel">Source Health</span>
+        </button>
+        <span id="footerSync">Last sync: —</span>
+      </span>
     </footer>
   </div>
 
   <!-- Source Health Slide-Over Drawer -->
-  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true">
-    <aside class="drawer" role="dialog" aria-label="Source Health Status">
-      <div class="drawer-head">
-        <h2 class="drawer-title">Source Health &amp; Fallbacks</h2>
-        <button id="closeDrawerBtn" class="mono-btn" type="button">Close</button>
-      </div>
-      <div id="drawerMeta" class="kpi-meta"></div>
-      <div id="drawerBody"></div>
-    </aside>
-  </div>
+  <dialog id="healthDrawer" class="drawer" aria-label="Source Health Status">
+    <div class="drawer-head">
+      <h2 class="drawer-title">Source Health &amp; Fallbacks</h2>
+      <button id="closeDrawerBtn" class="mono-btn" type="button">Close</button>
+    </div>
+    <div id="drawerMeta" class="kpi-meta"></div>
+    <div id="drawerBody"></div>
+  </dialog>
 
-  <script>
+  <script type="module">
     const AI_LAYERS = [
       {
         key: "Datacenters",
@@ -843,7 +942,9 @@
       },
     ];
 
-    const FIRMS = ["BlackRock", "J.P. Morgan", "Morgan Stanley", "Blackstone"];
+    const FINANCIAL_FIRMS = ["BlackRock", "J.P. Morgan", "Morgan Stanley", "Blackstone"];
+    const CHIP_FIRMS = ["NVIDIA", "AMD", "Broadcom", "Micron Technology"];
+    const FIRMS = [...FINANCIAL_FIRMS, ...CHIP_FIRMS];
     const BOOKMARK_KEY = "inst_tracker_bookmarks_v1";
     const THEME_KEY = "inst_tracker_theme_v1";
 
@@ -852,6 +953,8 @@
       status: null,
       activeTab: "briefings",
       search: "",
+      dateRange: "ALL",
+      selectedCategory: "ALL",
       selectedFirm: "ALL",
       selectedLayer: "ALL",
       selectedType: "ALL",
@@ -861,46 +964,45 @@
 
     // Theme initialization
     function applyTheme(theme) {
-      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.dataset.theme = theme;
       localStorage.setItem(THEME_KEY, theme);
       const btn = document.getElementById("themeBtn");
-      btn.textContent = theme === "dark" ? "Warm Paper" : "Matte Black";
+      btn.textContent = theme === "dark" ? "Light" : "Dark";
     }
 
     const savedTheme = localStorage.getItem(THEME_KEY) || "light";
     applyTheme(savedTheme);
 
     document.getElementById("themeBtn").addEventListener("click", () => {
-      const current = document.documentElement.getAttribute("data-theme");
+      const current = document.documentElement.dataset.theme;
       applyTheme(current === "dark" ? "light" : "dark");
     });
 
     // Drawer controls
-    const drawerBackdrop = document.getElementById("drawerBackdrop");
+    const healthDrawer = document.getElementById("healthDrawer");
     document.getElementById("healthBtn").addEventListener("click", () => {
-      drawerBackdrop.classList.add("open");
-      drawerBackdrop.setAttribute("aria-hidden", "false");
+      healthDrawer.showModal();
     });
     document.getElementById("closeDrawerBtn").addEventListener("click", () => {
-      drawerBackdrop.classList.remove("open");
-      drawerBackdrop.setAttribute("aria-hidden", "true");
+      healthDrawer.close();
     });
-    drawerBackdrop.addEventListener("click", (e) => {
-      if (e.target === drawerBackdrop) {
-        drawerBackdrop.classList.remove("open");
-        drawerBackdrop.setAttribute("aria-hidden", "true");
+    healthDrawer.addEventListener("click", (e) => {
+      if (e.target === healthDrawer) {
+        healthDrawer.close();
       }
     });
 
     // Tab navigation
-    document.querySelectorAll(".tab-btn").forEach((btn) => {
+    for (const btn of document.querySelectorAll(".tab-btn")) {
       btn.addEventListener("click", () => {
         state.activeTab = btn.dataset.tab;
-        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        for (const b of document.querySelectorAll(".tab-btn")) {
+          b.classList.remove("active");
+        }
         btn.classList.add("active");
         render();
       });
-    });
+    }
 
     // Search input
     const searchInput = document.getElementById("searchInput");
@@ -914,6 +1016,50 @@
       state.search = "";
       searchInput.value = "";
       searchClear.hidden = true;
+      render();
+    });
+
+    // Global date range filter (click active chip to uncheck back to All Dates)
+    function syncDateRangeChips() {
+      for (const b of document.querySelectorAll("[data-date-range]")) {
+        b.classList.toggle("active", b.dataset.dateRange === state.dateRange);
+      }
+    }
+
+    function updateClearFiltersBtn() {
+      const btn = document.getElementById("clearAllFiltersBtn");
+      if (!btn) return;
+      const hasActive =
+        state.dateRange !== "ALL" ||
+        state.selectedCategory !== "ALL" ||
+        state.selectedFirm !== "ALL" ||
+        state.selectedLayer !== "ALL" ||
+        state.selectedType !== "ALL" ||
+        state.aiOnly ||
+        state.search.length > 0;
+      btn.hidden = !hasActive;
+    }
+
+    for (const btn of document.querySelectorAll("[data-date-range]")) {
+      btn.addEventListener("click", () => {
+        const picked = btn.dataset.dateRange;
+        state.dateRange = state.dateRange === picked && picked !== "ALL" ? "ALL" : picked;
+        syncDateRangeChips();
+        render();
+      });
+    }
+
+    document.getElementById("clearAllFiltersBtn").addEventListener("click", () => {
+      state.dateRange = "ALL";
+      state.selectedCategory = "ALL";
+      state.selectedFirm = "ALL";
+      state.selectedLayer = "ALL";
+      state.selectedType = "ALL";
+      state.aiOnly = false;
+      state.search = "";
+      searchInput.value = "";
+      searchClear.hidden = true;
+      syncDateRangeChips();
       render();
     });
 
@@ -934,11 +1080,11 @@
 
     function escapeHtml(str) {
       return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
     }
 
     function formatDate(iso) {
@@ -977,26 +1123,73 @@
       );
     }
 
+    function matchesDateRange(item) {
+      if (state.dateRange === "ALL") return true;
+      if (!item.publishedAt) return false;
+      const ts = new Date(item.publishedAt).getTime();
+      if (Number.isNaN(ts)) return false;
+      const days = Number(state.dateRange);
+      const cutoff = Date.now() - days * 24 * 60 * 60 * 1000;
+      return ts >= cutoff;
+    }
+
+    function sortNewestFirst(items) {
+      return [...items].sort((a, b) => {
+        const ta = a.publishedAt ? new Date(a.publishedAt).getTime() : -Infinity;
+        const tb = b.publishedAt ? new Date(b.publishedAt).getTime() : -Infinity;
+        if (tb !== ta) return tb - ta;
+        return (a.firm || "").localeCompare(b.firm || "");
+      });
+    }
+
+    function getDateBucket(iso) {
+      if (!iso) return "Undated";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "Undated";
+      const now = new Date();
+      const startOfToday = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+      const ts = d.getTime();
+      if (ts >= startOfToday) return "Today";
+      if (ts >= startOfToday - 6 * 24 * 60 * 60 * 1000) return "This Week";
+      return "Earlier";
+    }
+
     function renderLedgerItems(items) {
-      if (!items.length) {
+      const filtered = sortNewestFirst(items.filter(matchesDateRange));
+
+      if (!filtered.length) {
         return `
           <div class="empty-state">
             <h3>No matching dispatches</h3>
-            <p>Adjust your filters or search query to view additional institutional publications.</p>
+            <p>Adjust your date range, filters, or search query to view additional institutional publications.</p>
           </div>
         `;
       }
 
-      return `
-        <ul class="ledger">
-          ${items
+      const bucketOrder = ["Today", "This Week", "Earlier", "Undated"];
+      const groups = { Today: [], "This Week": [], Earlier: [], Undated: [] };
+      for (const item of filtered) {
+        groups[getDateBucket(item.publishedAt)].push(item);
+      }
+
+      return bucketOrder
+        .filter((bucket) => groups[bucket].length > 0)
+        .map((bucket) => {
+          const rows = groups[bucket]
             .map((item) => {
               const saved = state.bookmarks.has(item.id);
+              let bookmarkLabel = "Save";
+              if (saved) {
+                bookmarkLabel = state.activeTab === "saved" ? "Remove" : "Saved ×";
+              }
               const layerTags = (item.aiLayers || [])
-                .map((l) => `<span class="tag layer">${escapeHtml(l)}</span>`)
+                .map(
+                  (l) =>
+                    `<button type="button" class="tag layer" data-inline-layer="${escapeHtml(l)}" title="Filter by ${escapeHtml(l)}">${escapeHtml(l)}</button>`
+                )
                 .join("");
               const aiTag =
-                item.isAiRelated && (!item.aiLayers || item.aiLayers.length === 0)
+                item.isAiRelated && !item.aiLayers?.length
                   ? `<span class="tag ai">AI Macro</span>`
                   : "";
               const typeTag = `<span class="tag">${escapeHtml(item.contentType || "report")}</span>`;
@@ -1007,10 +1200,10 @@
 
               return `
                 <li class="ledger-item">
-                  <div class="item-meta-col">
-                    <span class="item-firm">${escapeHtml(item.firm)}</span>
+                  <span class="item-date">${escapeHtml(formatDate(item.publishedAt))}</span>
+                  <div class="item-firm-col">
+                    <button type="button" class="item-firm" data-inline-firm="${escapeHtml(item.firm)}" title="Filter by ${escapeHtml(item.firm)}">${escapeHtml(item.firm)}</button>
                     <span class="item-series">${escapeHtml(item.series)}</span>
-                    <span class="item-date">${escapeHtml(formatDate(item.publishedAt))}</span>
                   </div>
                   <div class="item-body-col">
                     <a class="item-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
@@ -1018,10 +1211,10 @@
                     </a>
                     ${item.summary ? `<p class="item-summary">${escapeHtml(item.summary)}</p>` : ""}
                     <div class="item-tags">
-                      ${typeTag}
-                      ${geminiTag}
                       ${layerTags}
                       ${aiTag}
+                      ${geminiTag}
+                      ${typeTag}
                     </div>
                   </div>
                   <div class="item-actions">
@@ -1029,19 +1222,25 @@
                       class="bookmark-btn ${saved ? "saved" : ""}"
                       type="button"
                       data-bookmark-id="${escapeHtml(item.id)}"
+                      title="${saved ? "Remove from Saved" : "Save to reading list"}"
                     >
-                      ${saved ? "Saved" : "Save"}
+                      ${bookmarkLabel}
                     </button>
-                    <a class="ext-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
-                      Open ↗
-                    </a>
                   </div>
                 </li>
               `;
             })
-            .join("")}
-        </ul>
-      `;
+            .join("");
+
+          return `
+            <div class="date-group-head">
+              <span>${escapeHtml(bucket)}</span>
+              <span class="date-group-count">${groups[bucket].length} ${groups[bucket].length === 1 ? "item" : "items"}</span>
+            </div>
+            <ul class="ledger">${rows}</ul>
+          `;
+        })
+        .join("");
     }
 
     function renderBriefingsTab(allItems) {
@@ -1057,93 +1256,158 @@
         (i) => weeklySeries.has(i.series) && matchesSearch(i, state.search)
       );
 
-      // Latest flagship dispatch per firm
-      const leads = FIRMS.map((firm) => {
+      // Latest flagship dispatch per financial institution
+      const leads = FINANCIAL_FIRMS.map((firm) => {
         const match = briefings.find((i) => i.firm === firm);
         return { firm, item: match || null };
       });
 
-      const leadCards = leads
-        .map(({ firm, item }) => {
-          if (!item) {
+      const renderLeadRows = (entries) =>
+        entries
+          .map(({ firm, item }) => {
+            if (!item) {
+              return `
+                <div class="lead-row">
+                  <div class="lead-row-meta"><span class="lead-firm">${escapeHtml(firm)}</span><span>—</span></div>
+                  <span class="kpi-meta">No matching dispatch</span>
+                </div>
+              `;
+            }
             return `
-              <article class="briefing-card">
-                <div class="kpi-label">${escapeHtml(firm)}</div>
-                <div class="item-summary">No matching briefing for the current search.</div>
-              </article>
-            `;
-          }
-          return `
-            <article class="briefing-card">
-              <div class="kpi-label">${escapeHtml(item.firm)} · ${escapeHtml(item.series)} · ${escapeHtml(formatDate(item.publishedAt))}</div>
-              <a class="item-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
-                ${escapeHtml(item.title)}
-              </a>
-              ${item.summary ? `<p class="item-summary">${escapeHtml(item.summary)}</p>` : ""}
-              <div class="item-tags">
-                ${(item.aiLayers || []).map((l) => `<span class="tag layer">${escapeHtml(l)}</span>`).join("")}
-                ${item.isAiRelated && !(item.aiLayers || []).length ? `<span class="tag ai">AI Macro</span>` : ""}
+              <div class="lead-row">
+                <div class="lead-row-meta">
+                  <span><span class="lead-firm">${escapeHtml(item.firm)}</span> · ${escapeHtml(item.series)}</span>
+                  <span>${escapeHtml(formatDate(item.publishedAt))}</span>
+                </div>
+                <a class="lead-title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+                  ${escapeHtml(item.title)}
+                </a>
               </div>
-            </article>
-          `;
-        })
-        .join("");
+            `;
+          })
+          .join("");
+
+      const chipAll = sortNewestFirst(
+        allItems.filter((i) => CHIP_FIRMS.includes(i.firm) && matchesSearch(i, state.search))
+      );
+      const chipLeads = CHIP_FIRMS.map((firm) => ({
+        firm,
+        item: chipAll.find((i) => i.firm === firm) || null,
+      }));
 
       return `
-        <div class="section-head">
-          <h2 class="section-title">Latest Flagship Briefings</h2>
-          <span class="section-note">One lead dispatch per tracked institution</span>
-        </div>
-        <section class="briefing-grid">${leadCards}</section>
+        <section class="lead-columns" aria-label="Latest dispatches by firm">
+          <div class="lead-panel">
+            <div class="lead-panel-head">
+              <span>Financial Institutions</span>
+              <span class="lead-panel-sub">Latest flagship briefings</span>
+            </div>
+            ${renderLeadRows(leads)}
+          </div>
+          <div class="lead-panel">
+            <div class="lead-panel-head">
+              <span>Chip &amp; Infra Builders</span>
+              <span class="lead-panel-sub">NVIDIA · AMD · Broadcom · Micron</span>
+            </div>
+            ${renderLeadRows(chipLeads)}
+          </div>
+        </section>
 
         <div class="section-head">
-          <h2 class="section-title">Chronological Briefing Archive</h2>
-          <span class="section-note">${briefings.length} items</span>
+          <h2 class="section-title">Briefing Wire</h2>
+          <span class="section-note">${briefings.filter(matchesDateRange).length} items</span>
         </div>
         ${renderLedgerItems(briefings)}
       `;
     }
 
-    function renderAiStackTab(allItems) {
-      const layerCounts = {};
-      for (const l of AI_LAYERS) layerCounts[l.key] = 0;
-      for (const item of allItems) {
-        for (const l of item.aiLayers || []) {
-          if (layerCounts[l] !== undefined) layerCounts[l] += 1;
+    function renderChipBuildersTab(allItems) {
+      const chipItems = allItems.filter((item) => {
+        if (!CHIP_FIRMS.includes(item.firm)) return false;
+        if (state.selectedFirm !== "ALL" && CHIP_FIRMS.includes(state.selectedFirm) && item.firm !== state.selectedFirm) {
+          return false;
         }
+        return matchesSearch(item, state.search);
+      });
+
+      const activeChipFirm = CHIP_FIRMS.includes(state.selectedFirm) ? state.selectedFirm : "ALL";
+      const dateFilteredCount = chipItems.filter(matchesDateRange).length;
+
+      return `
+        <div class="filter-strip">
+          <div class="filter-group">
+            <span class="filter-label">Builder</span>
+            <button type="button" class="chip ${activeChipFirm === "ALL" ? "active" : ""}" data-firm-pick="ALL">All Builders</button>
+            ${CHIP_FIRMS.map(
+              (f) => `
+                <button type="button" class="chip ${activeChipFirm === f ? "active" : ""}" data-firm-pick="${escapeHtml(f)}">
+                  ${escapeHtml(f)}
+                </button>
+              `
+            ).join("")}
+          </div>
+          <div class="filter-group">
+            <span class="kpi-meta">${dateFilteredCount} official dispatches</span>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h2 class="section-title">Chip &amp; AI Infrastructure Builders</h2>
+          <span class="section-note">Official blogs, technical research &amp; press releases</span>
+        </div>
+
+        ${renderLedgerItems(chipItems)}
+      `;
+    }
+
+    function computeLayerMomentum(allItems) {
+      const now = Date.now();
+      const ms7 = 7 * 24 * 60 * 60 * 1000;
+      const ms30 = 30 * 24 * 60 * 60 * 1000;
+      const stats = {};
+      for (const l of AI_LAYERS) {
+        stats[l.key] = { total: 0, d7: 0, d30: 0, fin: 0, chip: 0 };
       }
 
-      // Firm x Layer matrix counts
-      const matrixRows = FIRMS.map((firm) => {
-        const firmItems = allItems.filter((i) => i.firm === firm);
-        const cells = AI_LAYERS.map((layer) => {
-          const count = firmItems.filter((i) => (i.aiLayers || []).includes(layer.key)).length;
-          const isActive = state.selectedFirm === firm && state.selectedLayer === layer.key;
-          if (count === 0) {
-            return `<td><span class="matrix-zero">0</span></td>`;
+      for (const item of allItems) {
+        const ts = item.publishedAt ? new Date(item.publishedAt).getTime() : Number.NaN;
+        const age = Number.isNaN(ts) ? Infinity : now - ts;
+        const isChip = CHIP_FIRMS.includes(item.firm);
+
+        for (const l of item.aiLayers || []) {
+          const entry = stats[l];
+          if (!entry) continue;
+          entry.total += 1;
+          if (age <= ms7) entry.d7 += 1;
+          if (age <= ms30) entry.d30 += 1;
+          if (isChip) {
+            entry.chip += 1;
+          } else {
+            entry.fin += 1;
           }
-          return `
-            <td>
-              <button
-                type="button"
-                class="matrix-cell-btn ${isActive ? "active" : ""}"
-                data-matrix-firm="${escapeHtml(firm)}"
-                data-matrix-layer="${escapeHtml(layer.key)}"
-              >
-                ${count}
-              </button>
-            </td>
-          `;
-        }).join("");
-        const aiTotal = firmItems.filter((i) => i.isAiRelated).length;
-        return `
-          <tr>
-            <td><strong>${escapeHtml(firm)}</strong></td>
-            ${cells}
-            <td>${aiTotal}</td>
-          </tr>
-        `;
-      }).join("");
+        }
+      }
+      return stats;
+    }
+
+    function renderMomentumBar(entry) {
+      if (entry.total === 0) {
+        return `<div class="momentum-bar" aria-label="No dispatches"></div>`;
+      }
+      const finPct = Math.round((entry.fin / entry.total) * 100);
+      const chipPct = 100 - finPct;
+      return `
+        <div class="momentum-bar" title="Wall Street: ${entry.fin} · Chip Builders: ${entry.chip}">
+          <span class="momentum-seg fin" style="width:${finPct}%"></span>
+          <span class="momentum-seg chip" style="width:${chipPct}%"></span>
+        </div>
+      `;
+    }
+
+    function renderAiStackTab(allItems) {
+      const dateScoped = allItems.filter(matchesDateRange);
+      const layerStats = computeLayerMomentum(dateScoped);
+      const activeLayers = AI_LAYERS.filter((layer) => layerStats[layer.key].total > 0);
 
       const filtered = allItems.filter((item) => {
         if (!item.isAiRelated) return false;
@@ -1163,51 +1427,54 @@
         .filter(Boolean)
         .join(" · ");
 
+      const layerCardsHtml = activeLayers.length
+        ? `
+          <section class="layer-grid">
+            ${activeLayers
+              .map((layer) => {
+                const st = layerStats[layer.key];
+                return `
+                  <button
+                    type="button"
+                    class="layer-box ${state.selectedLayer === layer.key ? "active" : ""}"
+                    data-layer-pick="${escapeHtml(layer.key)}"
+                  >
+                    <span class="layer-num">${st.total} DISPATCHES</span>
+                    <span class="layer-name">${escapeHtml(layer.key)}</span>
+                    <span class="layer-desc">${escapeHtml(layer.desc)}</span>
+                    ${renderMomentumBar(st)}
+                    <span class="momentum-meta">
+                      <span>7D: ${st.d7} · 30D: ${st.d30}</span>
+                      <span>${st.fin} / ${st.chip}</span>
+                    </span>
+                  </button>
+                `;
+              })
+              .join("")}
+          </section>
+        `
+        : "";
+
       return `
         <div class="section-head">
           <h2 class="section-title">The Four-Layer AI Infrastructure Stack</h2>
-          <span class="section-note">Select a layer or matrix cell to filter dispatches</span>
+          <span class="section-note">
+            <span class="legend-dot fin"></span>Wall Street
+            <span class="legend-dot chip" style="margin-left:10px;"></span>Chip Builders
+          </span>
         </div>
 
-        <section class="layer-grid">
-          ${AI_LAYERS.map(
-            (layer) => `
-              <button
-                type="button"
-                class="layer-box ${state.selectedLayer === layer.key ? "active" : ""}"
-                data-layer-pick="${escapeHtml(layer.key)}"
-              >
-                <span class="layer-num">${layerCounts[layer.key]} DISPATCHES</span>
-                <span class="layer-name">${escapeHtml(layer.key)}</span>
-                <span class="layer-desc">${escapeHtml(layer.desc)}</span>
-              </button>
-            `
-          ).join("")}
-        </section>
-
-        <div class="matrix-wrap">
-          <table class="matrix-table">
-            <thead>
-              <tr>
-                <th>Institution</th>
-                ${AI_LAYERS.map((l) => `<th>${escapeHtml(l.key)}</th>`).join("")}
-                <th>Total AI-Related</th>
-              </tr>
-            </thead>
-            <tbody>${matrixRows}</tbody>
-          </table>
-        </div>
+        ${layerCardsHtml}
 
         <div class="filter-strip">
           <div class="filter-group">
             <span class="filter-label">Showing</span>
-            <span class="kpi-meta">${filtered.length} AI dispatches ${activeFilterLabel ? `(${escapeHtml(activeFilterLabel)})` : "(All 4 layers + AI macro)"}</span>
+            <span class="kpi-meta">${filtered.filter(matchesDateRange).length} AI dispatches ${activeFilterLabel ? `(${escapeHtml(activeFilterLabel)})` : "(All active layers + AI macro)"}</span>
           </div>
-          ${
-            activeFilterLabel
-              ? `<button id="clearStackFilters" class="chip" type="button">Reset Stack Filter</button>`
-              : ""
-          }
+          ${activeFilterLabel
+          ? `<button id="clearStackFilters" class="chip" type="button">Reset Stack Filter</button>`
+          : ""
+        }
         </div>
 
         ${renderLedgerItems(filtered)}
@@ -1215,48 +1482,69 @@
     }
 
     function renderFirmsTab(allItems) {
-      const types = ["ALL", "briefing", "podcast", "article", "filing"];
+      const types = ["ALL", "briefing", "podcast", "article", "press", "filing"];
+      const firmsByCategory = {
+        financial: FINANCIAL_FIRMS,
+        chip_builders: CHIP_FIRMS,
+      };
+      const visibleFirms = firmsByCategory[state.selectedCategory] || FIRMS;
 
       const filtered = allItems.filter((item) => {
+        const itemCat =
+          item.category || (CHIP_FIRMS.includes(item.firm) ? "chip_builders" : "financial");
+        if (state.selectedCategory !== "ALL" && itemCat !== state.selectedCategory) return false;
         if (state.selectedFirm !== "ALL" && item.firm !== state.selectedFirm) return false;
         if (state.selectedType !== "ALL" && item.contentType !== state.selectedType) return false;
         if (state.aiOnly && !item.isAiRelated) return false;
         return matchesSearch(item, state.search);
       });
 
+      const dateFilteredCount = filtered.filter(matchesDateRange).length;
+
       return `
         <div class="filter-strip">
           <div class="filter-group">
-            <span class="filter-label">Firm</span>
-            <button type="button" class="chip ${state.selectedFirm === "ALL" ? "active" : ""}" data-firm-pick="ALL">All</button>
-            ${FIRMS.map(
-              (f) => `
-                <button type="button" class="chip ${state.selectedFirm === f ? "active" : ""}" data-firm-pick="${escapeHtml(f)}">
-                  ${escapeHtml(f)}
-                </button>
-              `
-            ).join("")}
+            <span class="filter-label">Category</span>
+            <button type="button" class="chip ${state.selectedCategory === "ALL" ? "active" : ""}" data-cat-pick="ALL">All</button>
+            <button type="button" class="chip ${state.selectedCategory === "financial" ? "active" : ""}" data-cat-pick="financial">Financial Institutions</button>
+            <button type="button" class="chip ${state.selectedCategory === "chip_builders" ? "active" : ""}" data-cat-pick="chip_builders">Chip &amp; Infra Builders</button>
           </div>
           <div class="filter-group">
             <span class="filter-label">Format</span>
             ${types
-              .map(
-                (t) => `
+          .map(
+            (t) => `
                   <button type="button" class="chip ${state.selectedType === t ? "active" : ""}" data-type-pick="${escapeHtml(t)}">
                     ${t === "ALL" ? "All" : escapeHtml(t)}
                   </button>
                 `
-              )
-              .join("")}
+          )
+          .join("")}
             <button type="button" id="aiOnlyToggle" class="chip ${state.aiOnly ? "active" : ""}">
               AI Only
             </button>
           </div>
         </div>
 
+        <div class="filter-strip">
+          <div class="filter-group">
+            <span class="filter-label">Firm</span>
+            <button type="button" class="chip ${state.selectedFirm === "ALL" ? "active" : ""}" data-firm-pick="ALL">All</button>
+            ${visibleFirms
+          .map(
+            (f) => `
+                  <button type="button" class="chip ${state.selectedFirm === f ? "active" : ""}" data-firm-pick="${escapeHtml(f)}">
+                    ${escapeHtml(f)}
+                  </button>
+                `
+          )
+          .join("")}
+          </div>
+        </div>
+
         <div class="section-head">
           <h2 class="section-title">Firm Research Ledger</h2>
-          <span class="section-note">${filtered.length} matching dispatches</span>
+          <span class="section-note">${dateFilteredCount} matching dispatches</span>
         </div>
 
         ${renderLedgerItems(filtered)}
@@ -1270,12 +1558,14 @@
       return `
         <div class="section-head">
           <h2 class="section-title">Saved Reading List</h2>
-          <span class="section-note">Stored locally in your browser · ${savedItems.length} items</span>
+          <span class="section-note">
+            Stored locally in your browser · ${savedItems.length} items
+            ${savedItems.length ? `<button id="clearSavedBtn" type="button" class="chip" style="margin-left:10px;">Clear All</button>` : ""}
+          </span>
         </div>
-        ${
-          savedItems.length
-            ? renderLedgerItems(savedItems)
-            : `
+        ${savedItems.length
+          ? renderLedgerItems(savedItems)
+          : `
               <div class="empty-state">
                 <h3>No saved dispatches yet</h3>
                 <p>Click <code>Save</code> on any briefing, podcast, or filing to keep it in your local reading list.</p>
@@ -1313,11 +1603,10 @@
                 <a class="ext-link" href="${escapeHtml(fallbackUrl)}" target="_blank" rel="noopener noreferrer">
                   Open Official Page ↗
                 </a>
-                ${
-                  s.url !== fallbackUrl
-                    ? `<a class="ext-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">Feed Endpoint ↗</a>`
-                    : ""
-                }
+                ${s.url !== fallbackUrl
+              ? `<a class="ext-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">Feed Endpoint ↗</a>`
+              : ""
+            }
               </div>
             </div>
           `;
@@ -1325,20 +1614,46 @@
         .join("");
     }
 
-    function bindDynamicEvents() {
-      document.querySelectorAll("[data-bookmark-id]").forEach((btn) => {
-        btn.addEventListener("click", () => toggleBookmark(btn.dataset.bookmarkId));
-      });
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      for (const b of document.querySelectorAll(".tab-btn")) {
+        b.classList.toggle("active", b.dataset.tab === tabName);
+      }
+      render();
+    }
 
-      document.querySelectorAll("[data-layer-pick]").forEach((btn) => {
+    function bindDynamicEvents() {
+      for (const btn of document.querySelectorAll("[data-inline-firm]")) {
+        btn.addEventListener("click", () => {
+          const picked = btn.dataset.inlineFirm;
+          state.selectedCategory = "ALL";
+          state.selectedFirm = state.selectedFirm === picked ? "ALL" : picked;
+          switchTab("firms");
+        });
+      }
+
+      for (const btn of document.querySelectorAll("[data-inline-layer]")) {
+        btn.addEventListener("click", () => {
+          const picked = btn.dataset.inlineLayer;
+          state.selectedFirm = "ALL";
+          state.selectedLayer = state.selectedLayer === picked ? "ALL" : picked;
+          switchTab("ai-stack");
+        });
+      }
+
+      for (const btn of document.querySelectorAll("[data-bookmark-id]")) {
+        btn.addEventListener("click", () => toggleBookmark(btn.dataset.bookmarkId));
+      }
+
+      for (const btn of document.querySelectorAll("[data-layer-pick]")) {
         btn.addEventListener("click", () => {
           const picked = btn.dataset.layerPick;
           state.selectedLayer = state.selectedLayer === picked ? "ALL" : picked;
           render();
         });
-      });
+      }
 
-      document.querySelectorAll("[data-matrix-firm]").forEach((btn) => {
+      for (const btn of document.querySelectorAll("[data-matrix-firm]")) {
         btn.addEventListener("click", () => {
           const f = btn.dataset.matrixFirm;
           const l = btn.dataset.matrixLayer;
@@ -1351,7 +1666,7 @@
           }
           render();
         });
-      });
+      }
 
       const clearStackBtn = document.getElementById("clearStackFilters");
       if (clearStackBtn) {
@@ -1362,24 +1677,48 @@
         });
       }
 
-      document.querySelectorAll("[data-firm-pick]").forEach((btn) => {
+      for (const btn of document.querySelectorAll("[data-cat-pick]")) {
         btn.addEventListener("click", () => {
-          state.selectedFirm = btn.dataset.firmPick;
+          const picked = btn.dataset.catPick;
+          state.selectedCategory =
+            state.selectedCategory === picked && picked !== "ALL" ? "ALL" : picked;
+          state.selectedFirm = "ALL";
           render();
         });
-      });
+      }
 
-      document.querySelectorAll("[data-type-pick]").forEach((btn) => {
+      for (const btn of document.querySelectorAll("[data-firm-pick]")) {
         btn.addEventListener("click", () => {
-          state.selectedType = btn.dataset.typePick;
+          const picked = btn.dataset.firmPick;
+          state.selectedFirm =
+            state.selectedFirm === picked && picked !== "ALL" ? "ALL" : picked;
           render();
         });
-      });
+      }
+
+      for (const btn of document.querySelectorAll("[data-type-pick]")) {
+        btn.addEventListener("click", () => {
+          const picked = btn.dataset.typePick;
+          state.selectedType =
+            state.selectedType === picked && picked !== "ALL" ? "ALL" : picked;
+          render();
+        });
+      }
 
       const aiToggle = document.getElementById("aiOnlyToggle");
       if (aiToggle) {
         aiToggle.addEventListener("click", () => {
           state.aiOnly = !state.aiOnly;
+          render();
+        });
+      }
+
+      const clearSavedBtn = document.getElementById("clearSavedBtn");
+      if (clearSavedBtn) {
+        clearSavedBtn.addEventListener("click", () => {
+          state.bookmarks.clear();
+          localStorage.setItem(BOOKMARK_KEY, "[]");
+          updateSavedCount();
           render();
         });
       }
@@ -1392,6 +1731,8 @@
 
       if (state.activeTab === "briefings") {
         main.innerHTML = renderBriefingsTab(items);
+      } else if (state.activeTab === "chip-builders") {
+        main.innerHTML = renderChipBuildersTab(items);
       } else if (state.activeTab === "ai-stack") {
         main.innerHTML = renderAiStackTab(items);
       } else if (state.activeTab === "firms") {
@@ -1401,6 +1742,7 @@
       }
 
       bindDynamicEvents();
+      updateClearFiltersBtn();
     }
 
     async function init() {
@@ -1415,19 +1757,6 @@
         state.data = await articlesRes.json();
         state.status = statusRes.ok ? await statusRes.json() : state.data;
 
-        const summary = state.data.summary || {};
-        const total = summary.totalItems || 0;
-        const aiCount = summary.aiRelatedCount || 0;
-        const pct = total ? Math.round((aiCount / total) * 100) : 0;
-        const activeFirms = Object.keys(summary.byFirm || {}).length;
-        const layerHits = Object.values(summary.byAiLayer || {}).reduce((a, b) => a + b, 0);
-
-        document.getElementById("kpiTotal").textContent = String(total);
-        document.getElementById("kpiUpdated").textContent = `Synced ${formatDateTime(state.data.generatedAt)}`;
-        document.getElementById("kpiAi").textContent = String(aiCount);
-        document.getElementById("kpiAiPct").textContent = `${pct}% of tracked dispatches`;
-        document.getElementById("kpiFirms").textContent = `${activeFirms} / ${FIRMS.length}`;
-        document.getElementById("kpiLayers").textContent = String(layerHits);
         document.getElementById("footerSync").textContent = `Last sync: ${formatDateTime(state.data.generatedAt)}`;
 
         renderDrawer();
@@ -1446,7 +1775,8 @@
       }
     }
 
-    init();
+    await init();
   </script>
 </body>
+
 </html>

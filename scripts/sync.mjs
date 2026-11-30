@@ -13,7 +13,7 @@ const STATUS_FILE = path.join(DATA_DIR, "sync-status.json");
 const CACHE_FILE = path.join(DATA_DIR, "summary-cache.json");
 const ENV_FILE = path.join(ROOT_DIR, ".env");
 
-const FETCH_TIMEOUT_MS = 15000;
+const FETCH_TIMEOUT_MS = 25000;
 const MAX_ITEMS_PER_SOURCE = 25;
 const ENABLE_SUMMARIZE = process.argv.includes("--summarize");
 
@@ -157,6 +157,130 @@ const SOURCES = [
     url: "https://www.blackstone.com/news/press/",
     parser: parseBlackstonePress,
   },
+  // --- Official Chip & Infra Builders (Chip Development Layer) ---
+  {
+    id: "nvidia-blog-rss",
+    firm: "NVIDIA",
+    firmType: "Chip & Infra Builders",
+    series: "NVIDIA Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Chip Development"],
+    url: "https://blogs.nvidia.com/feed/",
+    officialPageUrl: "https://www.nvidia.com/en-us/about-nvidia/rss/",
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "nvidia-dev-rss",
+    firm: "NVIDIA",
+    firmType: "Chip & Infra Builders",
+    series: "NVIDIA Technical & Research Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 10,
+    defaultLayers: ["Chip Development"],
+    url: "https://developer.nvidia.com/blog/feed/",
+    officialPageUrl: "https://developer.nvidia.com/blog/",
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "amd-ir-rss",
+    firm: "AMD",
+    firmType: "Chip & Infra Builders",
+    series: "AMD Newsroom & Releases",
+    contentType: "press",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Chip Development"],
+    url: "https://ir.amd.com/news-events/press-releases/rss",
+    officialPageUrl: "https://www.amd.com/en/blogs.html",
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "amd-tech-articles-html",
+    firm: "AMD",
+    firmType: "Chip & Infra Builders",
+    series: "AMD Technical Articles",
+    contentType: "article",
+    type: "html",
+    maxItems: 10,
+    defaultLayers: ["Chip Development"],
+    url: "https://www.amd.com/en/developer/resources/technical-articles.html",
+    officialPageUrl:
+      "https://www.amd.com/en/developer/resources/technical-articles.html",
+    parser: parseAmdArticles,
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "amd-blogs-html",
+    firm: "AMD",
+    firmType: "Chip & Infra Builders",
+    series: "AMD Blogs",
+    contentType: "article",
+    type: "html",
+    maxItems: 10,
+    defaultLayers: ["Chip Development"],
+    url: "https://www.amd.com/en/blogs.html",
+    officialPageUrl: "https://www.amd.com/en/blogs.html",
+    parser: parseAmdArticles,
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "broadcom-ir-rss",
+    firm: "Broadcom",
+    firmType: "Chip & Infra Builders",
+    series: "Broadcom AI Infrastructure News",
+    contentType: "press",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Chip Development"],
+    url: "https://investors.broadcom.com/rss/news-releases.xml",
+    officialPageUrl:
+      "https://www.broadcom.com/company/news/articles/ai-infrastructure",
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "broadcom-ai-infra-html",
+    firm: "Broadcom",
+    firmType: "Chip & Infra Builders",
+    series: "Broadcom AI Infrastructure Articles",
+    contentType: "article",
+    type: "html",
+    maxItems: 10,
+    defaultLayers: ["Chip Development"],
+    url: "https://www.broadcom.com/company/news/articles/ai-infrastructure",
+    officialPageUrl:
+      "https://www.broadcom.com/company/news/articles/ai-infrastructure",
+    parser: parseBroadcomAiInfra,
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "micron-ir-rss",
+    firm: "Micron Technology",
+    firmType: "Chip & Infra Builders",
+    series: "Micron News & Memory Releases",
+    contentType: "press",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Chip Development"],
+    url: "https://micron.gcs-web.com/rss/news-releases.xml",
+    officialPageUrl: "https://in.micron.com/about/blog",
+    filterRelevant: isRelevantChipmakerItem,
+  },
+  {
+    id: "micron-blog-html",
+    firm: "Micron Technology",
+    firmType: "Chip & Infra Builders",
+    series: "Micron Blog",
+    contentType: "article",
+    type: "html",
+    maxItems: 10,
+    defaultLayers: ["Chip Development"],
+    url: "https://in.micron.com/about/blog",
+    officialPageUrl: "https://in.micron.com/about/blog",
+    parser: parseMicronBlog,
+  },
 ];
 
 /**
@@ -253,17 +377,30 @@ function isRelevantBlackstoneEpisode(item, classification) {
   if (classification.aiLayers.length > 0) return true;
 
   // Otherwise require explicit market / investing / finance / AI-investing relevance
-  return /\b(private equity|investing|investment|capital|markets?|macro|credit|real estate|infrastructure|energy|power|superintelligence|token spend|goldman sachs|economy|economic|interest rates?|inflation|ai adoption)\b/i.test(
-    combined
-  );
+  const relevancePatterns = [
+    /\b(private equity|investing|investment|capital|markets?|macro|credit|real estate|infrastructure)\b/i,
+    /\b(energy|power|superintelligence|token spend|goldman sachs|economy|economic|interest rates?|inflation|ai adoption)\b/i,
+  ];
+  return relevancePatterns.some((re) => re.test(combined));
 }
 
-function classifyText(title, fullText) {
+/**
+ * Keep chipmaker feeds focused on AI, semiconductors, datacenter, compute, memory,
+ * and infrastructure — excluding consumer gaming promos and routine legal notices.
+ */
+function isRelevantChipmakerItem(item) {
+  const title = item.title || "";
+  return !(/\b(geforce now|game ready driver|rtx remix|dlss\s*\d|in the studio|gaming|esports|dividend declared|quarterly cash dividend|to report|to announce|to host|conference call|webcast)\b/i.test(
+    title
+  ));
+}
+
+function classifyText(title, fullText, defaultLayers = []) {
   const combined = `${title || ""} ${fullText || ""}`;
-  const aiLayers = [];
+  const aiLayers = [...defaultLayers];
 
   for (const [layer, patterns] of Object.entries(AI_LAYER_RULES)) {
-    if (patterns.some((re) => re.test(combined))) {
+    if (!aiLayers.includes(layer) && patterns.some((re) => re.test(combined))) {
       aiLayers.push(layer);
     }
   }
@@ -278,7 +415,7 @@ function classifyText(title, fullText) {
 function stripHtml(raw) {
   if (!raw) return "";
   return String(raw)
-    .replace(/<[^>]+>/g, " ")
+    .replace(/<[^<>]+>/g, " ")
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")
     .replace(/&quot;/gi, '"')
@@ -287,16 +424,30 @@ function stripHtml(raw) {
     .trim();
 }
 
-function stripBoilerplate(text, sourceId) {
-  let cleaned = text;
-  if (sourceId === "ms-thoughts-rss") {
-    cleaned = cleaned
-      .replace(/\s*Read more insights from Morgan Stanley\.?\s*/gi, " ")
-      .replace(/\s*-{3,}\s*Transcript\s*-{3,}[\s\S]*$/i, "")
-      .replace(/\s*Transcript:[\s\S]*$/i, "")
-      .trim();
+function stripTrailingDashes(text) {
+  let end = text.length;
+  while (end > 0 && text[end - 1] === "-") {
+    end -= 1;
   }
-  return cleaned;
+  return text.slice(0, end);
+}
+
+function stripBoilerplate(text, sourceId) {
+  if (sourceId !== "ms-thoughts-rss") return text;
+
+  let cleaned = text.replace(/Read more insights from Morgan Stanley\.?/gi, " ");
+
+  const dashedIdx = cleaned.search(/---\s{0,20}Transcript\s{0,20}---/i);
+  if (dashedIdx !== -1) {
+    cleaned = stripTrailingDashes(cleaned.slice(0, dashedIdx));
+  }
+
+  const transcriptIdx = cleaned.toLowerCase().indexOf("transcript:");
+  if (transcriptIdx !== -1) {
+    cleaned = cleaned.slice(0, transcriptIdx);
+  }
+
+  return cleaned.replace(/\s+/g, " ").trim();
 }
 
 function cleanText(raw, maxLen = 360) {
@@ -368,11 +519,12 @@ function extractJsonLdItems($, baseUrl) {
   $('script[type="application/ld+json"]').each((_, el) => {
     try {
       const parsed = JSON.parse($(el).text());
-      const nodes = Array.isArray(parsed)
-        ? parsed
-        : parsed["@graph"]
-          ? parsed["@graph"]
-          : [parsed];
+      let nodes;
+      if (Array.isArray(parsed)) {
+        nodes = parsed;
+      } else {
+        nodes = parsed["@graph"] || [parsed];
+      }
       for (const node of nodes) {
         const type = Array.isArray(node["@type"])
           ? node["@type"].join(",")
@@ -445,7 +597,7 @@ function parseBlackRockWeekly(html, source) {
   const bodyParagraphs = extractBodyParagraphs($, "main, article, body");
   const fallbackMeta = cleanText(
     $('meta[name="description"]').attr("content") ||
-      $('meta[property="og:description"]').attr("content"),
+    $('meta[property="og:description"]').attr("content"),
     360
   );
 
@@ -461,14 +613,23 @@ function parseBlackRockWeekly(html, source) {
   // Try to extract publication date from meta tags, <time>, or visible date line
   let pubDate = toIsoDate(
     $('meta[property="article:published_time"]').attr("content") ||
-      $("time").first().attr("datetime") ||
-      $("time").first().text()
+    $("time").first().attr("datetime") ||
+    $("time").first().text()
   );
   if (!pubDate) {
-    const dateMatch = stripHtml($("main").text() || $("body").text()).match(
-      /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},\s+20\d\d\b/
-    );
-    if (dateMatch) pubDate = toIsoDate(dateMatch[0]);
+    const validMonths = new Set([
+      "jan", "january", "feb", "february", "mar", "march",
+      "apr", "april", "may", "jun", "june", "jul", "july",
+      "aug", "august", "sep", "september", "oct", "october",
+      "nov", "november", "dec", "december",
+    ]);
+    const pageText = stripHtml($("main").text() || $("body").text());
+    for (const match of pageText.matchAll(/\b([A-Za-z]{3,9})\s+\d{1,2},\s+20\d\d\b/g)) {
+      if (validMonths.has(match[1].toLowerCase())) {
+        pubDate = toIsoDate(match[0]);
+        break;
+      }
+    }
   }
 
   if (pageTitle && pageTitle.length > 8) {
@@ -529,7 +690,7 @@ function parseJpmWeeklyRecap(html, source) {
   const bodyParagraphs = extractBodyParagraphs($, "main, article, body");
   const fallbackDesc = cleanText(
     $('meta[name="description"]').attr("content") ||
-      $('meta[property="og:description"]').attr("content"),
+    $('meta[property="og:description"]').attr("content"),
     360
   );
   const summary =
@@ -674,10 +835,126 @@ function parseBlackstonePress(html, source) {
   return items;
 }
 
+function parseAmdArticles(html, source) {
+  const $ = cheerio.load(html);
+  const items = [...extractJsonLdItems($, source.url)];
+
+  $(
+    "a[href*='/en/blogs/'], a[href*='/en/developer/resources/technical-articles/']"
+  ).each((_, el) => {
+    const href = $(el).attr("href");
+    const url = resolveUrl(href, source.url);
+    if (
+      !url ||
+      url === source.url ||
+      /\/blogs\.html$|\/technical-articles\.html$/i.test(url)
+    ) {
+      return;
+    }
+    const card = $(el).closest("article, li, div");
+    const title = cleanText(
+      $(el).find("h2, h3, h4").first().text() || $(el).text(),
+      200
+    );
+    const desc = cleanText(card.find("p").first().text(), 320);
+    const dateText =
+      card.find("time").first().attr("datetime") ||
+      card.find("time, [class*='date']").first().text();
+
+    if (
+      title.length >= 18 &&
+      !/read more|view all|learn more|subscribe|explore/i.test(title)
+    ) {
+      items.push({
+        title,
+        url,
+        publishedAt: toIsoDate(dateText),
+        summary: desc !== title ? desc : "",
+        fullText: `${title} ${desc}`,
+      });
+    }
+  });
+
+  return items;
+}
+
+function parseBroadcomAiInfra(html, source) {
+  const $ = cheerio.load(html);
+  const items = [...extractJsonLdItems($, source.url)];
+
+  $("a[href*='/company/news/'], a[href*='/blog/']").each((_, el) => {
+    const href = $(el).attr("href");
+    const url = resolveUrl(href, source.url);
+    if (!url || url === source.url || /\/ai-infrastructure\/?$/i.test(url)) {
+      return;
+    }
+    const card = $(el).closest("article, li, div");
+    const title = cleanText(
+      $(el).find("h2, h3, h4").first().text() || $(el).text(),
+      200
+    );
+    const desc = cleanText(card.find("p").first().text(), 320);
+    const dateText =
+      card.find("time").first().attr("datetime") ||
+      card.find("time, [class*='date']").first().text();
+
+    if (
+      title.length >= 18 &&
+      !/read more|view all|learn more|subscribe/i.test(title)
+    ) {
+      items.push({
+        title,
+        url,
+        publishedAt: toIsoDate(dateText),
+        summary: desc !== title ? desc : "",
+        fullText: `${title} ${desc}`,
+      });
+    }
+  });
+
+  return items;
+}
+
+function parseMicronBlog(html, source) {
+  const $ = cheerio.load(html);
+  const items = [...extractJsonLdItems($, source.url)];
+
+  $("a[href*='/about/blog/']").each((_, el) => {
+    const href = $(el).attr("href");
+    const url = resolveUrl(href, source.url);
+    if (!url || url === source.url || /\/about\/blog\/?$/.test(url)) return;
+    const card = $(el).closest("article, li, div");
+    const title = cleanText(
+      $(el).find("h2, h3, h4").first().text() || $(el).text(),
+      200
+    );
+    const desc = cleanText(card.find("p").first().text(), 320);
+    const dateText =
+      card.find("time").first().attr("datetime") ||
+      card.find("time, [class*='date']").first().text();
+
+    if (
+      title.length >= 18 &&
+      !/read more|view all|learn more|subscribe/i.test(title)
+    ) {
+      items.push({
+        title,
+        url,
+        publishedAt: toIsoDate(dateText),
+        summary: desc !== title ? desc : "",
+        fullText: `${title} ${desc}`,
+      });
+    }
+  });
+
+  return items;
+}
+
 async function fetchRssSource(source, rssParser) {
   const xml = await fetchWithTimeout(source.url, source.userAgent);
   const feed = await rssParser.parseString(xml);
-  const rawItems = (feed.items || []).slice(0, MAX_ITEMS_PER_SOURCE);
+  const limit = source.maxItems || MAX_ITEMS_PER_SOURCE;
+  const rawItems = (feed.items || []).slice(0, limit);
 
   return rawItems
     .map((entry) => {
@@ -686,10 +963,10 @@ async function fetchRssSource(source, rssParser) {
 
       const fullText = stripHtml(
         entry.content ||
-          entry["content:encoded"] ||
-          entry.contentSnippet ||
-          entry.summary ||
-          ""
+        entry["content:encoded"] ||
+        entry.contentSnippet ||
+        entry.summary ||
+        ""
       );
 
       const cleanedForDisplay = stripBoilerplate(
@@ -731,7 +1008,7 @@ async function fetchSecJsonSource(source) {
     const itemsCode = recent.items?.[i];
     if (!accession || !primaryDoc) continue;
 
-    const accessionNoDash = accession.replace(/-/g, "");
+    const accessionNoDash = accession.replaceAll("-", "");
     const url = `https://www.sec.gov/Archives/edgar/data/${cikNumeric}/${accessionNoDash}/${primaryDoc}`;
     const itemLabel =
       Array.isArray(itemsCode) && itemsCode.length > 0
@@ -807,124 +1084,146 @@ async function summarizeWithGemini(item, fullText, apiKey, model) {
   }
 }
 
-async function main() {
-  await loadDotEnv();
-  const summaryCache = await loadSummaryCache();
-  const rssParser = new Parser();
+function formatErrorMessage(err) {
+  return err instanceof Error ? err.message : String(err);
+}
+
+function normalizeUrlKey(url) {
+  let end = url.length;
+  while (end > 0 && url[end - 1] === "/") {
+    end -= 1;
+  }
+  return url.slice(0, end).toLowerCase();
+}
+
+async function fetchRawSourceItems(source, rssParser) {
+  if (source.type === "rss") return fetchRssSource(source, rssParser);
+  if (source.type === "sec_json") return fetchSecJsonSource(source);
+  return fetchHtmlSource(source);
+}
+
+function buildNormalizedArticle(source, item, classification, summaryCache) {
+  const fullText = item.fullText || item.summary;
+  const id = makeId(source.firm, item.url, item.title);
+  const contentHash = makeContentHash(item.title, fullText);
+  const cachedSummary = summaryCache[contentHash]?.summary ?? null;
+
+  return {
+    id,
+    contentHash,
+    firm: source.firm,
+    firmType: source.firmType,
+    category:
+      source.firmType === "Chip & Infra Builders"
+        ? "chip_builders"
+        : "financial",
+    series: source.series,
+    sourceId: source.id,
+    contentType: source.contentType,
+    title: item.title,
+    url: item.url,
+    publishedAt: item.publishedAt,
+    summary: cachedSummary || item.summary,
+    summarySource: cachedSummary ? "gemini" : source.type,
+    aiLayers: classification.aiLayers,
+    isAiRelated: classification.isAiRelated,
+    _fullText: fullText,
+  };
+}
+
+function normalizeSourceItems(source, rawItems, summaryCache) {
+  const seenInSource = new Set();
+  const items = [];
+  let filteredOutCount = 0;
+
+  for (const item of rawItems) {
+    const key = normalizeUrlKey(item.url);
+    if (seenInSource.has(key)) continue;
+    seenInSource.add(key);
+
+    const classification = classifyText(
+      item.title,
+      item.fullText || item.summary,
+      source.defaultLayers || []
+    );
+
+    const isRelevant =
+      typeof source.filterRelevant !== "function" ||
+      source.filterRelevant(item, classification);
+    if (!isRelevant) {
+      filteredOutCount += 1;
+      continue;
+    }
+
+    items.push(buildNormalizedArticle(source, item, classification, summaryCache));
+  }
+
+  return { items, filteredOutCount };
+}
+
+function buildSourceStatusEntry(source, { status, itemCount, filteredOut, error }) {
+  return {
+    id: source.id,
+    firm: source.firm,
+    series: source.series,
+    type: source.type,
+    url: source.url,
+    officialPageUrl: source.officialPageUrl || source.url,
+    status,
+    itemCount,
+    filteredOut,
+    error,
+  };
+}
+
+async function syncSource(source, rssParser, summaryCache) {
+  try {
+    const rawItems = await fetchRawSourceItems(source, rssParser);
+    const { items, filteredOutCount } = normalizeSourceItems(
+      source,
+      rawItems,
+      summaryCache
+    );
+
+    const isEmpty = items.length === 0;
+    const statusEntry = buildSourceStatusEntry(source, {
+      status: isEmpty ? "empty" : "ok",
+      itemCount: items.length,
+      filteredOut: filteredOutCount,
+      error: isEmpty
+        ? "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+        : null,
+    });
+
+    const filterNote =
+      filteredOutCount > 0 ? ` (${filteredOutCount} off-topic filtered)` : "";
+    console.log(
+      `  [${statusEntry.status.toUpperCase()}] ${source.firm} — ${source.series}: ${items.length} items${filterNote}`
+    );
+    return { statusEntry, items };
+  } catch (err) {
+    const message = formatErrorMessage(err);
+    const statusEntry = buildSourceStatusEntry(source, {
+      status: "error",
+      itemCount: 0,
+      filteredOut: 0,
+      error: message,
+    });
+    console.warn(`  [ERROR] ${source.firm} — ${source.series}: ${message}`);
+    return { statusEntry, items: [] };
+  }
+}
+
+function mergeSourceResults(results) {
   const sourceStatus = [];
   const allItems = [];
   const fullTextById = new Map();
-
-  console.log(`Syncing ${SOURCES.length} official sources...`);
-
-  const results = await Promise.all(
-    SOURCES.map(async (source) => {
-      try {
-        const rawItems =
-          source.type === "rss"
-            ? await fetchRssSource(source, rssParser)
-            : source.type === "sec_json"
-              ? await fetchSecJsonSource(source)
-              : await fetchHtmlSource(source);
-
-        const seenInSource = new Set();
-        const normalized = [];
-        let filteredOutCount = 0;
-
-        for (const item of rawItems) {
-          const key = item.url.replace(/\/+$/, "").toLowerCase();
-          if (seenInSource.has(key)) continue;
-          seenInSource.add(key);
-
-          const classification = classifyText(
-            item.title,
-            item.fullText || item.summary
-          );
-
-          if (
-            typeof source.filterRelevant === "function" &&
-            !source.filterRelevant(item, classification)
-          ) {
-            filteredOutCount += 1;
-            continue;
-          }
-
-          const id = makeId(source.firm, item.url, item.title);
-          const contentHash = makeContentHash(
-            item.title,
-            item.fullText || item.summary
-          );
-
-          const cachedSummary = summaryCache[contentHash]?.summary || null;
-
-          normalized.push({
-            id,
-            contentHash,
-            firm: source.firm,
-            firmType: source.firmType,
-            series: source.series,
-            sourceId: source.id,
-            contentType: source.contentType,
-            title: item.title,
-            url: item.url,
-            publishedAt: item.publishedAt,
-            summary: cachedSummary || item.summary,
-            summarySource: cachedSummary ? "gemini" : source.type,
-            aiLayers: classification.aiLayers,
-            isAiRelated: classification.isAiRelated,
-            _fullText: item.fullText || item.summary,
-          });
-        }
-
-        const statusEntry = {
-          id: source.id,
-          firm: source.firm,
-          series: source.series,
-          type: source.type,
-          url: source.url,
-          officialPageUrl: source.officialPageUrl || source.url,
-          status: normalized.length > 0 ? "ok" : "empty",
-          itemCount: normalized.length,
-          filteredOut: filteredOutCount,
-          error:
-            normalized.length === 0
-              ? "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
-              : null,
-        };
-
-        const filterNote =
-          filteredOutCount > 0 ? ` (${filteredOutCount} off-topic filtered)` : "";
-        console.log(
-          `  [${statusEntry.status.toUpperCase()}] ${source.firm} — ${source.series}: ${normalized.length} items${filterNote}`
-        );
-        return { statusEntry, items: normalized };
-      } catch (err) {
-        const message = err instanceof Error ? err.message : String(err);
-        const statusEntry = {
-          id: source.id,
-          firm: source.firm,
-          series: source.series,
-          type: source.type,
-          url: source.url,
-          officialPageUrl: source.officialPageUrl || source.url,
-          status: "error",
-          itemCount: 0,
-          filteredOut: 0,
-          error: message,
-        };
-        console.warn(
-          `  [ERROR] ${source.firm} — ${source.series}: ${message}`
-        );
-        return { statusEntry, items: [] };
-      }
-    })
-  );
-
   const globalSeen = new Set();
+
   for (const { statusEntry, items } of results) {
     sourceStatus.push(statusEntry);
     for (const item of items) {
-      const dedupKey = item.url.replace(/\/+$/, "").toLowerCase();
+      const dedupKey = normalizeUrlKey(item.url);
       if (globalSeen.has(dedupKey)) continue;
       globalSeen.add(dedupKey);
       fullTextById.set(item.id, item._fullText);
@@ -933,87 +1232,98 @@ async function main() {
     }
   }
 
-  // Optional Gemini summarization step (--summarize) with SHA-256 caching
-  let geminiSummarizedNow = 0;
-  let geminiCacheHits = 0;
-  if (ENABLE_SUMMARIZE) {
-    const apiKey = process.env.GEMINI_API_KEY;
-    const model = process.env.GEMINI_MODEL || "gemini-4-hydrogen";
+  return { sourceStatus, allItems, fullTextById };
+}
 
-    if (!apiKey) {
-      console.warn(
-        "\n[--summarize] GEMINI_API_KEY not found in .env or environment. Skipping Gemini summarization and keeping extracted summaries."
-      );
-    } else {
-      console.log(`\n[--summarize] Running Gemini summarization (${model}) with SHA-256 cache...`);
-      let cacheDirty = false;
+async function summarizeSingleItem(item, fullTextById, summaryCache, apiKey, model) {
+  // Skip boilerplate SEC filings where structured title/date is already concise
+  if (item.contentType === "filing") return "skipped";
 
-      for (const item of allItems) {
-        // Skip boilerplate SEC filings where structured title/date is already concise
-        if (item.contentType === "filing") continue;
-
-        if (summaryCache[item.contentHash]?.summary) {
-          item.summary = summaryCache[item.contentHash].summary;
-          item.summarySource = "gemini";
-          geminiCacheHits += 1;
-          continue;
-        }
-
-        const rawText = fullTextById.get(item.id) || item.summary || "";
-        if (rawText.length < 60) continue;
-
-        try {
-          const takeaway = await summarizeWithGemini(item, rawText, apiKey, model);
-          if (takeaway) {
-            item.summary = takeaway;
-            item.summarySource = "gemini";
-            summaryCache[item.contentHash] = {
-              summary: takeaway,
-              model,
-              cachedAt: new Date().toISOString(),
-            };
-            cacheDirty = true;
-            geminiSummarizedNow += 1;
-            console.log(`  [GEMINI] Summarized: ${item.title.slice(0, 70)}`);
-          }
-          // Gentle pacing for free-tier rate limits
-          await new Promise((r) => setTimeout(r, 350));
-        } catch (err) {
-          console.warn(
-            `  [GEMINI WARN] Skipping "${item.title.slice(0, 50)}": ${
-              err instanceof Error ? err.message : String(err)
-            }`
-          );
-          // Stop early on quota/auth errors to avoid spamming failed requests
-          if (/401|403|429/.test(String(err))) break;
-        }
-      }
-
-      if (cacheDirty) {
-        await fs.mkdir(DATA_DIR, { recursive: true });
-        await fs.writeFile(
-          CACHE_FILE,
-          JSON.stringify(summaryCache, null, 2),
-          "utf8"
-        );
-      }
-      console.log(
-        `[--summarize] Done: ${geminiSummarizedNow} newly summarized, ${geminiCacheHits} reused from SHA-256 cache.`
-      );
-    }
+  const cached = summaryCache[item.contentHash]?.summary;
+  if (cached) {
+    item.summary = cached;
+    item.summarySource = "gemini";
+    return "cached";
   }
 
-  // Sort newest first; undated items go after dated ones
-  allItems.sort((a, b) => {
-    if (a.publishedAt && b.publishedAt) {
-      return new Date(b.publishedAt) - new Date(a.publishedAt);
-    }
-    if (a.publishedAt) return -1;
-    if (b.publishedAt) return 1;
-    return a.firm.localeCompare(b.firm);
-  });
+  const rawText = fullTextById.get(item.id) || item.summary || "";
+  if (rawText.length < 60) return "skipped";
 
-  // Compute summary stats
+  try {
+    const takeaway = await summarizeWithGemini(item, rawText, apiKey, model);
+    if (takeaway) {
+      item.summary = takeaway;
+      item.summarySource = "gemini";
+      summaryCache[item.contentHash] = {
+        summary: takeaway,
+        model,
+        cachedAt: new Date().toISOString(),
+      };
+      console.log(`  [GEMINI] Summarized: ${item.title.slice(0, 70)}`);
+    }
+    // Gentle pacing for free-tier rate limits
+    await new Promise((r) => setTimeout(r, 350));
+    return takeaway ? "summarized" : "skipped";
+  } catch (err) {
+    console.warn(
+      `  [GEMINI WARN] Skipping "${item.title.slice(0, 50)}": ${formatErrorMessage(err)}`
+    );
+    // Stop early on quota/auth errors to avoid spamming failed requests
+    return /401|403|429/.test(String(err)) ? "abort" : "skipped";
+  }
+}
+
+async function runGeminiSummarization(allItems, fullTextById, summaryCache) {
+  const apiKey = process.env.GEMINI_API_KEY;
+  const model = process.env.GEMINI_MODEL || "gemini-4-hydrogen";
+
+  if (!apiKey) {
+    console.warn(
+      "\n[--summarize] GEMINI_API_KEY not found in .env or environment. Skipping Gemini summarization and keeping extracted summaries."
+    );
+    return;
+  }
+
+  console.log(`\n[--summarize] Running Gemini summarization (${model}) with SHA-256 cache...`);
+  let geminiSummarizedNow = 0;
+  let geminiCacheHits = 0;
+
+  for (const item of allItems) {
+    const outcome = await summarizeSingleItem(
+      item,
+      fullTextById,
+      summaryCache,
+      apiKey,
+      model
+    );
+    if (outcome === "abort") break;
+    if (outcome === "cached") geminiCacheHits += 1;
+    if (outcome === "summarized") geminiSummarizedNow += 1;
+  }
+
+  if (geminiSummarizedNow > 0) {
+    await fs.mkdir(DATA_DIR, { recursive: true });
+    await fs.writeFile(
+      CACHE_FILE,
+      JSON.stringify(summaryCache, null, 2),
+      "utf8"
+    );
+  }
+  console.log(
+    `[--summarize] Done: ${geminiSummarizedNow} newly summarized, ${geminiCacheHits} reused from SHA-256 cache.`
+  );
+}
+
+function compareArticlesByDate(a, b) {
+  if (a.publishedAt && b.publishedAt) {
+    return new Date(b.publishedAt) - new Date(a.publishedAt);
+  }
+  if (a.publishedAt) return -1;
+  if (b.publishedAt) return 1;
+  return a.firm.localeCompare(b.firm);
+}
+
+function computeSummaryStats(allItems) {
   const byFirm = {};
   const byAiLayer = {
     Datacenters: 0,
@@ -1031,13 +1341,37 @@ async function main() {
     }
   }
 
-  const generatedAt = new Date().toISOString();
-  const summary = {
+  return {
     totalItems: allItems.length,
     aiRelatedCount,
     byFirm,
     byAiLayer,
   };
+}
+
+async function main() {
+  await loadDotEnv();
+  const summaryCache = await loadSummaryCache();
+  const rssParser = new Parser();
+
+  console.log(`Syncing ${SOURCES.length} official sources...`);
+
+  const results = await Promise.all(
+    SOURCES.map((source) => syncSource(source, rssParser, summaryCache))
+  );
+
+  const { sourceStatus, allItems, fullTextById } = mergeSourceResults(results);
+
+  // Optional Gemini summarization step (--summarize) with SHA-256 caching
+  if (ENABLE_SUMMARIZE) {
+    await runGeminiSummarization(allItems, fullTextById, summaryCache);
+  }
+
+  // Sort newest first; undated items go after dated ones
+  allItems.sort(compareArticlesByDate);
+
+  const summary = computeSummaryStats(allItems);
+  const generatedAt = new Date().toISOString();
 
   const payload = {
     generatedAt,
@@ -1058,12 +1392,14 @@ async function main() {
 
   console.log(`\nWrote ${allItems.length} total items to ${OUTPUT_FILE}`);
   console.log(`Wrote sync status to ${STATUS_FILE}`);
-  console.log(`AI-related items: ${aiRelatedCount}`);
-  console.log("By Firm:", byFirm);
-  console.log("By AI Layer:", byAiLayer);
+  console.log(`AI-related items: ${summary.aiRelatedCount}`);
+  console.log("By Firm:", summary.byFirm);
+  console.log("By AI Layer:", summary.byAiLayer);
 }
 
-main().catch((err) => {
+try {
+  await main();
+} catch (err) {
   console.error("Fatal sync error:", err);
   process.exit(1);
-});
+}

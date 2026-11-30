@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-11-29T19:42:38.489Z",
+  "generatedAt": "2026-11-30T07:53:25.862Z",
   "summary": {
-    "totalItems": 72,
-    "aiRelatedCount": 31,
+    "totalItems": 125,
+    "aiRelatedCount": 84,
     "byFirm": {
       "Morgan Stanley": 26,
+      "NVIDIA": 19,
+      "AMD": 18,
       "J.P. Morgan": 26,
       "BlackRock": 1,
+      "Micron Technology": 7,
+      "Broadcom": 9,
       "Blackstone": 19
     },
     "byAiLayer": {
-      "Datacenters": 14,
-      "Chip Development": 13,
-      "Compute": 12,
-      "Power": 11
+      "Datacenters": 16,
+      "Chip Development": 66,
+      "Compute": 31,
+      "Power": 12
     }
   },
   "sourceStatus": [
@@ -136,6 +140,114 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "nvidia-blog-rss",
+      "firm": "NVIDIA",
+      "series": "NVIDIA Blog",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "officialPageUrl": "https://www.nvidia.com/en-us/about-nvidia/rss/",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 2,
+      "error": null
+    },
+    {
+      "id": "nvidia-dev-rss",
+      "firm": "NVIDIA",
+      "series": "NVIDIA Technical & Research Blog",
+      "type": "rss",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "officialPageUrl": "https://developer.nvidia.com/blog/",
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null
+    },
+    {
+      "id": "amd-ir-rss",
+      "firm": "AMD",
+      "series": "AMD Newsroom & Releases",
+      "type": "rss",
+      "url": "https://ir.amd.com/news-events/press-releases/rss",
+      "officialPageUrl": "https://www.amd.com/en/blogs.html",
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null
+    },
+    {
+      "id": "amd-tech-articles-html",
+      "firm": "AMD",
+      "series": "AMD Technical Articles",
+      "type": "html",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles.html",
+      "officialPageUrl": "https://www.amd.com/en/developer/resources/technical-articles.html",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "amd-blogs-html",
+      "firm": "AMD",
+      "series": "AMD Blogs",
+      "type": "html",
+      "url": "https://www.amd.com/en/blogs.html",
+      "officialPageUrl": "https://www.amd.com/en/blogs.html",
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 2,
+      "error": null
+    },
+    {
+      "id": "broadcom-ir-rss",
+      "firm": "Broadcom",
+      "series": "Broadcom AI Infrastructure News",
+      "type": "rss",
+      "url": "https://investors.broadcom.com/rss/news-releases.xml",
+      "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null
+    },
+    {
+      "id": "broadcom-ai-infra-html",
+      "firm": "Broadcom",
+      "series": "Broadcom AI Infrastructure Articles",
+      "type": "html",
+      "url": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
+      "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "micron-ir-rss",
+      "firm": "Micron Technology",
+      "series": "Micron News & Memory Releases",
+      "type": "rss",
+      "url": "https://micron.gcs-web.com/rss/news-releases.xml",
+      "officialPageUrl": "https://in.micron.com/about/blog",
+      "status": "ok",
+      "itemCount": 7,
+      "filteredOut": 3,
+      "error": null
+    },
+    {
+      "id": "micron-blog-html",
+      "firm": "Micron Technology",
+      "series": "Micron Blog",
+      "type": "html",
+      "url": "https://in.micron.com/about/blog",
+      "officialPageUrl": "https://in.micron.com/about/blog",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
     }
   ]
 }
