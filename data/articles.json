@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-11-30T07:53:25.862Z",
+  "generatedAt": "2026-12-01T00:39:34.915Z",
   "summary": {
-    "totalItems": 125,
-    "aiRelatedCount": 84,
+    "totalItems": 116,
+    "aiRelatedCount": 75,
     "byFirm": {
       "Morgan Stanley": 26,
       "NVIDIA": 19,
       "AMD": 18,
       "J.P. Morgan": 26,
-      "BlackRock": 1,
       "Micron Technology": 7,
-      "Broadcom": 9,
-      "Blackstone": 19
+      "Blackstone": 19,
+      "BlackRock": 1
     },
     "byAiLayer": {
       "Datacenters": 16,
-      "Chip Development": 66,
-      "Compute": 31,
+      "Chip Development": 56,
+      "Compute": 29,
       "Power": 12
     }
   },
@@ -208,10 +207,10 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden"
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -251,6 +250,63 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-56a635c35a79",
+      "contentHash": "d08e4ae5813ea31c5732c106894d1955f20d989aee4f9c76d2ff9acd5b258c2f",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "From Market Caution to Conviction",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/539df93b-7ee9-4dde-846a-44965a23b992.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-11-30T21:00:00.000Z",
+      "summary": "After months of uncertainty for investors, our CIO and Chief U.S. Equity Strategist Mike Wilson thinks it's time to shift gears and play offense. Listen to the episode here.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-22b7f8a4d4df",
+      "contentHash": "1fc01598474f3b067e56bd0e972be495188d7401022ab6e2ce75ecca386a5d6c",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is... Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is on a screen and act on that unders…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "amd-668683e44f52",
+      "contentHash": "668cd01564b8aebfc9c115c87d76d3ec0255fd4bb55fc343f3661b2e4f0cfeee",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Check Device Power Status in ADMP 4.0",
+      "url": "https://www.amd.com/en/blogs/2026/Check_Device_Power_Status_in_ADMP_4_0.html",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summary": "Learn how to check device power status in ADMP 4.0, even when a PC is asleep, hibernated, or powered off using out-of-band management.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
     {
       "id": "morgan-stanley-74e20894d761",
       "contentHash": "1b35f5abb5fb08387890b20ab0955a57c80bb287e9b2a0af79d9bf19a4e1e04e",
@@ -324,6 +380,45 @@
       "isAiRelated": true
     },
     {
+      "id": "amd-d63430da7a4b",
+      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
+      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "amd-10515c17178d",
+      "contentHash": "732327e45e1e5757b3c73a03e8804e4fbecc0abfd3fe4cc6714cfd22dc52a398",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Advancing Muse Spark Open Agentic Inference on AMD GPUs with TokenSpeed",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/advancing-muse-spark-open-agentic-inference-on-amd-gpus-with-tok.html",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "See how AMD engineers optimized Muse Spark Open on AMD Instinct™ MI355X GPUs to deliver up to 31% faster per-user generation with TokenSpeed.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "morgan-stanley-f1f9eb91882d",
       "contentHash": "7b73510acf3c456211ceb8bb73659193427f1dafcce9937fbeed16c3a943d100",
       "firm": "Morgan Stanley",
@@ -356,45 +451,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-d63430da7a4b",
-      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
-      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
-      "publishedAt": "2026-11-24T18:30:00.000Z",
-      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-10515c17178d",
-      "contentHash": "732327e45e1e5757b3c73a03e8804e4fbecc0abfd3fe4cc6714cfd22dc52a398",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Advancing Muse Spark Open Agentic Inference on AMD GPUs with TokenSpeed",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/advancing-muse-spark-open-agentic-inference-on-amd-gpus-with-tok.html",
-      "publishedAt": "2026-11-24T18:30:00.000Z",
-      "summary": "See how AMD engineers optimized Muse Spark Open on AMD Instinct™ MI355X GPUs to deliver up to 31% faster per-user generation with TokenSpeed.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true
     },
@@ -438,6 +494,25 @@
       "isAiRelated": true
     },
     {
+      "id": "amd-c45f874a6ea5",
+      "contentHash": "ab60db69b588e0a8565d35e913a5010d14182c3096b9eadc15a0d38a122f3450",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Where Genesis Meets Quantum Genesis",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "summary": "How 64 AMD Instinct™ MI355X GPUs at Oak Ridge National Laboratory helped Rolls-Royce, Xanadu and AMD prepare a DOE Quantum Genesis priority applicatio…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "morgan-stanley-0f27ddeb8005",
       "contentHash": "95c7ab07257fe063243e39bc9ce8ab1eca87ae35713a5806fd339fb2d897a11c",
       "firm": "Morgan Stanley",
@@ -475,25 +550,6 @@
       "aiLayers": [
         "Chip Development",
         "Power"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-c45f874a6ea5",
-      "contentHash": "ab60db69b588e0a8565d35e913a5010d14182c3096b9eadc15a0d38a122f3450",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Where Genesis Meets Quantum Genesis",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/where-genesis-meets-quantum-genesis.html",
-      "publishedAt": "2026-11-23T18:30:00.000Z",
-      "summary": "How 64 AMD Instinct™ MI355X GPUs at Oak Ridge National Laboratory helped Rolls-Royce, Xanadu and AMD prepare a DOE Quantum Genesis priority applicatio…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true
     },
@@ -554,25 +610,6 @@
       "isAiRelated": false
     },
     {
-      "id": "blackrock-6c9742736742",
-      "contentHash": "d8f8ddba0ec73978b9103f746ddab5c70aba0de2fcc6a2294c3776fef214ad0e",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "Weekly Commentary",
-      "sourceId": "blackrock-weekly-html",
-      "contentType": "briefing",
-      "title": "Inflation: beyond the Mideast energy shock",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
-      "publishedAt": "2026-11-22T18:30:00.000Z",
-      "summary": "We see headline inflation cooling in 2027, even as markets price in more Fed hikes than we expect. We favor short- and medium-term U.S. Treasuries. The Nasdaq plunged 10% into bear market territory last week as solid Nvidia earnings and Anthropic’s record IPO failed to lift AI sentiment.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "amd-e9be451e9033",
       "contentHash": "5806acc73aa0ae1aad72fdf456f56ee4192e8445ffc58a715efb8272ac9cfbf9",
       "firm": "AMD",
@@ -583,27 +620,8 @@
       "contentType": "article",
       "title": "How AOCL FFTZ Accelerates Medical Image Reconstruction",
       "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/how-aocl-fftz-accelerates-medical-image-reconstruction.html",
-      "publishedAt": "2026-11-22T18:30:00.000Z",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
       "summary": "We took BART, an open-source MRI reconstruction toolbox, changed nothing but the FFT library underneath it, and measured the difference. Swapping stoc…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-abdbd264515a",
-      "contentHash": "db6a054f6c671035c3441bcb29649c0428064ff099f9a762d973dec2bb74053f",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "The FFT on the 5G Critical Path",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/the-fft-on-the-5g-critical-path.html",
-      "publishedAt": "2026-11-22T18:30:00.000Z",
-      "summary": "Benchmark AMD AOCL-FFTZ against FFTW in OCUDU, delivering up to 2.49x faster DFT performance on AMD EPYC™ Server CPUs with no code rewrite.",
       "summarySource": "html",
       "aiLayers": [
         "Chip Development"
@@ -731,21 +749,41 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-26ed39942f9d",
-      "contentHash": "4840aa31aeccb0add3b735bd3ea477c03a4418026ef806b345952f5b8e05dc59",
-      "firm": "NVIDIA",
+      "id": "amd-efbcd952d71c",
+      "contentHash": "7d3e9ffe737067ea624a32f8994d67c54ccb497eee8d6196cb4e658de6f8002c",
+      "firm": "AMD",
       "firmType": "Chip & Infra Builders",
       "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
       "contentType": "article",
-      "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
-      "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
-      "publishedAt": "2026-11-19T17:00:00.000Z",
-      "summary": "In science and industry, analyzing sensor measurements in real time can enable AI to adjust processes, guide experiments, and search for better operating... In science and industry, analyzing sensor measurements in real time can enable AI to adjust processes, guide experiments, and search for better operating conditions. Yet limits on how quickly the measur…",
-      "summarySource": "rss",
+      "title": "Bringing Enterprise Knowledge to AI with Cohere Compass, advanced by AMD",
+      "url": "https://www.amd.com/en/blogs/2026/bringing-enterprise-knowledge-to-ai-with-cohere-compass.html",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "summary": "AMD and Cohere connect AI to enterprise knowledge with private search and retrieval, supporting data control and evolving AI workflows",
+      "summarySource": "html",
       "aiLayers": [
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "amd-35665c23ec5f",
+      "contentHash": "24c387d9efe55cb5a421056a9dd549bfcecfd2436f993cf237482fcb215305f8",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "AMD x Unsloth: Unlocking the World's First NPU for Unsloth Desktop",
+      "url": "https://www.amd.com/en/blogs/2026/unlocking-the-amd-ryzen-ai-npu-for-unsloth-desktop.html",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "summary": "AMD XDNA™ 2 brings the world’s first NPU support to Unsloth Desktop. Unlock 100+ agentic apps with local AI inference powered by Lemonade and FLM.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -766,45 +804,6 @@
       "aiLayers": [
         "Datacenters",
         "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-efbcd952d71c",
-      "contentHash": "7d3e9ffe737067ea624a32f8994d67c54ccb497eee8d6196cb4e658de6f8002c",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Bringing Enterprise Knowledge to AI with Cohere Compass, advanced by AMD",
-      "url": "https://www.amd.com/en/blogs/2026/bringing-enterprise-knowledge-to-ai-with-cohere-compass.html",
-      "publishedAt": "2026-11-18T18:30:00.000Z",
-      "summary": "AMD and Cohere connect AI to enterprise knowledge with private search and retrieval, supporting data control and evolving AI workflows",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-35665c23ec5f",
-      "contentHash": "24c387d9efe55cb5a421056a9dd549bfcecfd2436f993cf237482fcb215305f8",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "AMD x Unsloth: Unlocking the World's First NPU for Unsloth Desktop",
-      "url": "https://www.amd.com/en/blogs/2026/unlocking-the-amd-ryzen-ai-npu-for-unsloth-desktop.html",
-      "publishedAt": "2026-11-18T18:30:00.000Z",
-      "summary": "AMD XDNA™ 2 brings the world’s first NPU support to Unsloth Desktop. Unlock 100+ agentic apps with local AI inference powered by Lemonade and FLM.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true
     },
@@ -864,6 +863,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "amd-1c0f8d0ad311",
+      "contentHash": "959bf583588acf6ae9c7fc6ce77b42d5f97e579d7aaa4e01e1d5aacdc5b89bc9",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "More AI. More Control. AMD Instinct MI350P Comes to Windows Server.",
+      "url": "https://www.amd.com/en/blogs/2026/more-ai-more-control-amd-instinct-mi350p-comes-to-windows.html",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "summary": "AMD Instinct MI350P brings AI inference to Windows Server with simplified deployment, flexible GPU partitioning and control over enterprise data",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -940,26 +959,6 @@
       "publishedAt": "2026-11-16T19:00:00.000Z",
       "summary": "",
       "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-1c0f8d0ad311",
-      "contentHash": "959bf583588acf6ae9c7fc6ce77b42d5f97e579d7aaa4e01e1d5aacdc5b89bc9",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "More AI. More Control. AMD Instinct MI350P Comes to Windows Server.",
-      "url": "https://www.amd.com/en/blogs/2026/more-ai-more-control-amd-instinct-mi350p-comes-to-windows.html",
-      "publishedAt": "2026-11-16T18:30:00.000Z",
-      "summary": "AMD Instinct MI350P brings AI inference to Windows Server with simplified deployment, flexible GPU partitioning and control over enterprise data",
-      "summarySource": "html",
       "aiLayers": [
         "Chip Development",
         "Compute"
@@ -1073,7 +1072,7 @@
       "contentType": "article",
       "title": "AMD and Rancher Government Solutions Bring Security-Focused HPC and AI to Kubernetes",
       "url": "https://www.amd.com/en/blogs/2026/amd-and-rancher-government-solutions-bring-security.html",
-      "publishedAt": "2026-11-15T18:30:00.000Z",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
       "summary": "AMD and RGS simplify HPC and AI on Kubernetes with a hardened reference architecture for efficient GPU scheduling and utilization.",
       "summarySource": "html",
       "aiLayers": [
@@ -1222,25 +1221,6 @@
       "aiLayers": [
         "Chip Development",
         "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "broadcom-60788f880fb6",
-      "contentHash": "f4a629a88707f5ea603d7a07c3f200c390f350bc1c2d74f76683800a221d58bc",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Broadcom Contributes VM API Open Source Project to Cloud Native Computing Foundation",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-contributes-vm-api-open-source-project-cloud-native",
-      "publishedAt": "2026-11-09T14:00:08.000Z",
-      "summary": "VM API Project Accepted into CNCF Sandbox to support Vendor-Neutral Kubernetes API for Virtual Machines New Validated Partner Solutions Help Accelerate AI and Modern App Delivery PALO ALTO, Calif., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Today at KubeCon North America 2026, Broadcom Inc.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true
     },
@@ -1579,25 +1559,6 @@
       "isAiRelated": true
     },
     {
-      "id": "broadcom-16cc46e7439b",
-      "contentHash": "52f1425523e8b8965b6df4033272353b4cf390596f94fbfb2298c59d06786d78",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "New Broadcom Enhancements to TrueSource Spring Enterprise with Hub and App Advisor Help Customers Assess their Open Source Security Posture, Prioritize Fixes, and Automate Patching",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/new-broadcom-enhancements-truesource-spring-enterprise-hub-and",
-      "publishedAt": "2026-10-27T13:00:57.000Z",
-      "summary": "Broadcom Fixes 89 New Open Source Vulnerabilities in TrueSource Spring Enterprise, Reaching 408 Total in 2026 PALO ALTO, Calif., Oct. 27, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "blackstone-6d0299cd5a66",
       "contentHash": "7f32a94acacd8e1bba8308413491797a81870109313b71a995b15102baa15603",
       "firm": "Blackstone",
@@ -1630,45 +1591,6 @@
       "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
-    },
-    {
-      "id": "morgan-stanley-3ad63e096706",
-      "contentHash": "1e5befc6280ae4efedd9af17ff6324552790e9ed1dba262ab91d17173493e1c9",
-      "firm": "Morgan Stanley",
-      "firmType": "Investment Bank",
-      "category": "financial",
-      "series": "Thoughts on the Market",
-      "sourceId": "ms-thoughts-rss",
-      "contentType": "podcast",
-      "title": "The Next Stage of the Market Correction",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/8099c51e-bf9c-4688-9a98-d9877fb49b12.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "publishedAt": "2026-10-26T20:30:00.000Z",
-      "summary": "Is the end of the correction in sight? Our CIO and Chief U.S. Equity Strategist Mike Wilson looks at what could bring this pullback to an end.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "broadcom-8c46cd330de0",
-      "contentHash": "363316b1302371ad4a4e10973bfa93e3f22a0be5f6a5ce490aea9eb793266ce5",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Bank of America, Blackstone, Citi and Morgan Stanley Announce Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/bank-america-blackstone-citi-and-morgan-stanley-announce",
-      "publishedAt": "2026-10-26T20:15:00.000Z",
-      "summary": "NEW YORK and CHARLOTTE, N.C. and PALO ALTO, Calif., Oct. 26, 2026 /PRNewswire/ -- Bank of America (NYSE: BAC), Blackstone (NYSE: BX), Citi (NYSE: C) and Morgan Stanley (NYSE: MS) (the \" Lead Financial Partners \") today announced a $63 billion transaction to enable the deployment of AI compute",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
     },
     {
       "id": "j-p-morgan-aaa914045bcd",
@@ -1705,44 +1627,6 @@
       "isAiRelated": false
     },
     {
-      "id": "broadcom-8bf47bcfd422",
-      "contentHash": "f3b67b1cb870dda8b09a12174739d92d2553e4fd5b20ff1dca0981e97447acb9",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Broadcom Launches Arcot Scam Defense to Block Social Engineering Fraud",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-launches-arcot-scam-defense-block-social-engineering",
-      "publishedAt": "2026-10-21T13:00:23.000Z",
-      "summary": "PALO ALTO, Calif., Oct. 21, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductors and infrastructure software, today announced the launch of Arcot Scam Defense, a groundbreaking new feature of Arcot by Broadcom,",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "broadcom-f0bc727d729e",
-      "contentHash": "ab9228459c5d72eed2700d2e6bdbeced1038496df64fdec7ffcae8ac4175d7d6",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Broadcom Announces Continued Infrastructure Agreement with FedEx to Support Global Operations",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-continued-infrastructure-agreement-fedex",
-      "publishedAt": "2026-10-20T13:00:58.000Z",
-      "summary": "Agreement Supports FedEx in Optimizing Infrastructure PALO ALTO, Calif., Oct. 20, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software solutions, today announced the continuation of its",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "micron-technology-90b3cd044de8",
       "contentHash": "dc7822fb9020a796becaffa73fea8b9647f1f7a3e1c4c1cc932d09e400f2a978",
       "firm": "Micron Technology",
@@ -1755,25 +1639,6 @@
       "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-invests-new-york-critical-minerals-processing-indium",
       "publishedAt": "2026-10-20T11:32:29.000Z",
       "summary": "Latest investment under Micron's up to $3 billion U.S. supply-chain plan strengthens the domestic semiconductor ecosystem and expands access to critical materials for advanced memory manufacturing BOISE, Idaho, Oct. 20, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "broadcom-09a1290e903c",
-      "contentHash": "c892bea0f4a4c2c25ba84daa48f6e619168aa66daf2995fc05fb401885f12cfa",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Broadcom to Advance NTT DOCOMO’s Private Cloud with VMware Cloud Foundation",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-advance-ntt-docomos-private-cloud-vmware-cloud",
-      "publishedAt": "2026-10-20T01:00:27.000Z",
-      "summary": "Company’s First 10-year VMware Software Agreement in Japan Strengthens Infrastructure Resilience and Lays the Foundation for Next-generation Services TOKYO, Oct. 19, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
@@ -1796,25 +1661,6 @@
       "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
-    },
-    {
-      "id": "broadcom-2a3160eca696",
-      "contentHash": "8d2326191d67cffed93bbb7e7860aa95a0906771492141a421e4d625d0fd4632",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Broadcom Introduces VMware HyperArmor, Expanding Hypervisor Security and Protections for VMware Cloud Foundation",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-introduces-vmware-hyperarmor-expanding-hypervisor",
-      "publishedAt": "2026-10-13T07:00:29.000Z",
-      "summary": "VMware HyperArmor offers unique, proactive zero day protection to VMware Cloud Foundation environments with no downtime, software upgrades, or in-guest agents PALO ALTO, Calif., Oct. 13, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
     },
     {
       "id": "blackstone-2aceb66051f5",
@@ -1874,26 +1720,6 @@
       "isAiRelated": false
     },
     {
-      "id": "broadcom-0acf7221b445",
-      "contentHash": "d3da0953374a4988fd8075930a272a71e1b5019cddb40e89205e2cbd651b57b2",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "Broadcom Redefines AI Infrastructure with Industry-Leading Networking Innovations at 2026 OCP Global Summit",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking",
-      "publishedAt": "2026-10-08T16:00:15.000Z",
-      "summary": "Company to Highlight OCP Rack-Based Innovations Enabling Scale-Up, Scale-Out, and Scale-Across Networks Across AI Clusters PALO ALTO, Calif., Oct. 08, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "micron-technology-78d1c102e7d0",
       "contentHash": "536b169e8f447717daa2fd4a9553c45ae5916fa4601bf69993d660567f0defa7",
       "firm": "Micron Technology",
@@ -1906,25 +1732,6 @@
       "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-fiscal-fourth-quarter-and",
       "publishedAt": "2026-09-30T20:01:27.000Z",
       "summary": "AI-driven demand and strong operational execution position Micron for a record fiscal 2027 BOISE, Idaho, Sept. 30, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced results for its fourth quarter and full year of fiscal 2026, which ended September 3, 2026.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "broadcom-88cc9d164e27",
-      "contentHash": "bd2991e7d958c31742bb2f58eeaa73a1b6eb9f6b894dc6e875bbce4418e9d315",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "AST Completes Singapore's First High-End FC-BGA Substrate Facility to Meet Growing AI Chip Demand",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/ast-completes-singapores-first-high-end-fc-bga-substrate",
-      "publishedAt": "2026-09-29T13:00:00.000Z",
-      "summary": "First Flip Chip Ball Grid Array (FC-BGA) substrate production facility in Singapore Addresses one of the most critical supply chain capacity constraints of the semiconductor industry Diversifies Singapore’s semiconductor ecosystem beyond current wafer fab, IC design and assembly operations. 29",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
@@ -2541,6 +2348,23 @@
       "summarySource": "sec_json",
       "aiLayers": [],
       "isAiRelated": false
+    },
+    {
+      "id": "blackrock-df8837c8a93e",
+      "contentHash": "f9719730cb25affaaa4a39f5fd8d592d566db604beda9e45e0c9a136c13e4232",
+      "firm": "BlackRock",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Weekly Commentary",
+      "sourceId": "blackrock-weekly-html",
+      "contentType": "briefing",
+      "title": "Stay tuned for our 2027 Outlook",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
+      "publishedAt": null,
+      "summary": "2026 saw markets catch up with the new macro regime. Our forthcoming Global Outlook tackles the big questions facing investors in 2027. As we approach 2027, investors face big questions about what comes next – for AI, the global economy and financial markets.",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": true
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",

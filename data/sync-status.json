@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-11-30T07:53:25.862Z",
+  "generatedAt": "2026-12-01T00:39:34.915Z",
   "summary": {
-    "totalItems": 125,
-    "aiRelatedCount": 84,
+    "totalItems": 116,
+    "aiRelatedCount": 75,
     "byFirm": {
       "Morgan Stanley": 26,
       "NVIDIA": 19,
       "AMD": 18,
       "J.P. Morgan": 26,
-      "BlackRock": 1,
       "Micron Technology": 7,
-      "Broadcom": 9,
-      "Blackstone": 19
+      "Blackstone": 19,
+      "BlackRock": 1
     },
     "byAiLayer": {
       "Datacenters": 16,
-      "Chip Development": 66,
-      "Compute": 31,
+      "Chip Development": 56,
+      "Compute": 29,
       "Power": 12
     }
   },
@@ -208,10 +207,10 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden"
     },
     {
       "id": "broadcom-ai-infra-html",
