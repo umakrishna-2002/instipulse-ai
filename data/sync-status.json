@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-01T00:39:34.915Z",
+  "generatedAt": "2026-12-02T09:46:37.893Z",
   "summary": {
-    "totalItems": 116,
-    "aiRelatedCount": 75,
+    "totalItems": 117,
+    "aiRelatedCount": 76,
     "byFirm": {
+      "AMD": 17,
+      "NVIDIA": 21,
       "Morgan Stanley": 26,
-      "NVIDIA": 19,
-      "AMD": 18,
       "J.P. Morgan": 26,
       "Micron Technology": 7,
       "Blackstone": 19,
       "BlackRock": 1
     },
     "byAiLayer": {
-      "Datacenters": 16,
-      "Chip Development": 56,
-      "Compute": 29,
-      "Power": 12
+      "Datacenters": 17,
+      "Chip Development": 58,
+      "Compute": 22,
+      "Power": 11
     }
   },
   "sourceStatus": [
@@ -101,7 +101,7 @@
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "ok",
       "itemCount": 4,
-      "filteredOut": 8,
+      "filteredOut": 9,
       "error": null
     },
     {
@@ -148,8 +148,8 @@
       "url": "https://blogs.nvidia.com/feed/",
       "officialPageUrl": "https://www.nvidia.com/en-us/about-nvidia/rss/",
       "status": "ok",
-      "itemCount": 10,
-      "filteredOut": 2,
+      "itemCount": 12,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 8,
       "filteredOut": 2,
       "error": null
     },

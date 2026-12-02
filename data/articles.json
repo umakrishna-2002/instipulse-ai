@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-01T00:39:34.915Z",
+  "generatedAt": "2026-12-02T09:46:37.893Z",
   "summary": {
-    "totalItems": 116,
-    "aiRelatedCount": 75,
+    "totalItems": 117,
+    "aiRelatedCount": 76,
     "byFirm": {
+      "AMD": 17,
+      "NVIDIA": 21,
       "Morgan Stanley": 26,
-      "NVIDIA": 19,
-      "AMD": 18,
       "J.P. Morgan": 26,
       "Micron Technology": 7,
       "Blackstone": 19,
       "BlackRock": 1
     },
     "byAiLayer": {
-      "Datacenters": 16,
-      "Chip Development": 56,
-      "Compute": 29,
-      "Power": 12
+      "Datacenters": 17,
+      "Chip Development": 58,
+      "Compute": 22,
+      "Power": 11
     }
   },
   "sourceStatus": [
@@ -101,7 +101,7 @@
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "ok",
       "itemCount": 4,
-      "filteredOut": 8,
+      "filteredOut": 9,
       "error": null
     },
     {
@@ -148,8 +148,8 @@
       "url": "https://blogs.nvidia.com/feed/",
       "officialPageUrl": "https://www.nvidia.com/en-us/about-nvidia/rss/",
       "status": "ok",
-      "itemCount": 10,
-      "filteredOut": 2,
+      "itemCount": 12,
+      "filteredOut": 0,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 8,
       "filteredOut": 2,
       "error": null
     },
@@ -250,6 +250,390 @@
     }
   ],
   "items": [
+    {
+      "id": "amd-87bed17176b3",
+      "contentHash": "25bf9d361f2e59d436a62309ebdbb0339b9e651a837e16d8137c51ff3de084b5",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Newsroom & Releases",
+      "sourceId": "amd-ir-rss",
+      "contentType": "press",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-8e7ed16eda30",
+      "contentHash": "0981dbd1f7066407cb16cdc21548defa958cff9d9069fa47bffba7e050c56775",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "publishedAt": "2026-12-02T01:19:00.000Z",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-a8e9b8d186e3",
+      "contentHash": "bc27b0060c574d919118d5445205bffc947432b33539cf1d0b01275a853fea1d",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "publishedAt": "2026-12-01T23:13:57.000Z",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "morgan-stanley-8336594271c1",
+      "contentHash": "b4175941659f3685446ea94a44e569cef180f5a439c9e01ac2c1d7216f2a4c56",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Can Robots Make America Build Again?",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/2ba39a4e-bc12-434e-a462-b6fb7f6290c8.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "summary": "AI has an image problem in the U.S. Our Physical AI and Robotics Strategist Adam Jonas explains why robots might be AI’s best sales pitch yet. Listen to the episode here.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-06ed179a49db",
+      "contentHash": "0ed072180a735ac27425d37c957451155f07a986d0a94a310bb07ee4ff6a8507",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "publishedAt": "2026-12-01T22:23:50.000Z",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls bui…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-90e340c791b3",
+      "contentHash": "a6ff565882dd32bafa4641e3a26baae284c9ed83da69f5b2f0b3d2f86c7e8f27",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "publishedAt": "2026-12-01T22:12:59.000Z",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight sess…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-91dda4afed27",
+      "contentHash": "1d55791f54409efb4fcc70772642d4f5f704cc48af66c0133b1299acb2ef5f08",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "publishedAt": "2026-12-01T19:58:05.000Z",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,... Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research, build spreadsheets, and draft docu…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-d3ebfb8cb97f",
+      "contentHash": "141e1a28e46cadad7e8543f7d2a9f986dc990436907e2c7b9467ee0d319dcdf2",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "publishedAt": "2026-12-01T19:40:00.000Z",
+      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space... Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space economy is projected to reach $1.8 trillio…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-ba103dfd34d3",
+      "contentHash": "e1b53882dcef7dd9b529ae84cd7d4a8cfabd4630015395ac957232d7529169ae",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing... Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing and communication (ISAC) is a wireless…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-a949acb76fc0",
+      "contentHash": "a5df7d0ae3c532414dc086d70c4d9a05d5acd96dc39d3088149860489fab86f9",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,... To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases, and data lakehouses powers both capabilitie…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-6bc31f178507",
+      "contentHash": "3454b7ff22327de26264de2abeb2123deb7fef75f4acc9da3620f1001b99b553",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "publishedAt": "2026-12-01T18:00:22.000Z",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through t…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-da39ae967c25",
+      "contentHash": "9d0af82618b534e4837847a00330c01385e68e675e04bc7fda09ab38420c8d27",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "publishedAt": "2026-12-01T10:00:52.000Z",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, d…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-f4942c6b5797",
+      "contentHash": "5463a0b9c652f86a9d5f4c7f7e253bb801cfbaba444cdcf19251462d6629264d",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "publishedAt": "2026-12-01T10:00:47.000Z",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-bdfec2fad889",
+      "contentHash": "62db858d638359567ac3b195cc5fb97eca24a9dea72a1683c90ba83919eed9a5",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "publishedAt": "2026-12-01T10:00:31.000Z",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being d…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-5c3c1bc118fa",
+      "contentHash": "e636ec208551c20b798078545c88c52bd12815d5f510a1df1af00804497e6399",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "publishedAt": "2026-12-01T10:00:26.000Z",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Strok…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-79d8f4e5fc78",
+      "contentHash": "7dc4abdd6d6556fdd5ac52c2649817abaebb0da1ab503d1eddb3e81986cd1340",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "publishedAt": "2026-12-01T10:00:08.000Z",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-282cc9f257fa",
+      "contentHash": "d90d0ccb6446c294e1e360117140a3dde813923ff05090e8c6f8cf3413b6f129",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "publishedAt": "2026-12-01T10:00:05.000Z",
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creati…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-cf49c3c32d22",
+      "contentHash": "89b59330a4623dc886e93a33fa1289e250f5ad4150f2cc3a29c5847e1013af6c",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "publishedAt": "2026-12-01T10:00:04.000Z",
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Benc…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "amd-1140a8619117",
+      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Scaling Private Research AI with AMD and Liqid",
+      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "amd-1cae5b8b3bba",
+      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
     {
       "id": "morgan-stanley-56a635c35a79",
       "contentHash": "d08e4ae5813ea31c5732c106894d1955f20d989aee4f9c76d2ff9acd5b258c2f",
@@ -475,7 +859,7 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-a438f9d8e8d3",
+      "id": "nvidia-00a36a08b117",
       "contentHash": "fa68f2ed6c3348e240fa4585806de2ae9cc479199b4fef386d8c180a36a2ea6d",
       "firm": "NVIDIA",
       "firmType": "Chip & Infra Builders",
@@ -484,7 +868,7 @@
       "sourceId": "nvidia-dev-rss",
       "contentType": "article",
       "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
       "publishedAt": "2026-11-24T17:00:00.000Z",
       "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image... This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image quality, performance, and creative intent. This…",
       "summarySource": "rss",
@@ -534,65 +918,6 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-db72ea52f8b4",
-      "contentHash": "97949f40522e8933eb3e76e5328e2ccbc3a6c80c8a8ac86165ba4299644ca220",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
-      "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
-      "publishedAt": "2026-11-23T19:59:40.000Z",
-      "summary": "Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational fluid dynamics to... Sparse linear systems are at the core of nearly every engineering and scientific simulation, from structural mechanics and computational fluid dynamics to circuit simulation and power grid analysis. As…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Power"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-04dd1ca2c485",
-      "contentHash": "d83db6fe80e2904feb9c61025e82504cf8d7d054d2613d83ae83efabae39c94f",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
-      "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
-      "publishedAt": "2026-11-23T17:09:28.000Z",
-      "summary": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing... As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing query times helps keep analytics respo…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-c155d926e9be",
-      "contentHash": "f22390c903063558361252eb187d9491e8de0327cdaf99459d01bdcfc622c72b",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-      "publishedAt": "2026-11-23T17:00:08.000Z",
-      "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. […]",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "j-p-morgan-fa990d6cc715",
       "contentHash": "bba89f387f8c17c9b37ac7098c69f3d6a42a71c6145b2afbb8ea4823da5afa41",
       "firm": "J.P. Morgan",
@@ -610,25 +935,6 @@
       "isAiRelated": false
     },
     {
-      "id": "amd-e9be451e9033",
-      "contentHash": "5806acc73aa0ae1aad72fdf456f56ee4192e8445ffc58a715efb8272ac9cfbf9",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "How AOCL FFTZ Accelerates Medical Image Reconstruction",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/how-aocl-fftz-accelerates-medical-image-reconstruction.html",
-      "publishedAt": "2026-11-23T00:00:00.000Z",
-      "summary": "We took BART, an open-source MRI reconstruction toolbox, changed nothing but the FFT library underneath it, and measured the difference. Swapping stoc…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "morgan-stanley-b8493f2e3cc0",
       "contentHash": "8f239928b3263ef0e820d5a08f2a9a256cdb27fe02c07a4b3c31f8888a1de6df",
       "firm": "Morgan Stanley",
@@ -641,26 +947,6 @@
       "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/1abb0c85-003d-420b-a243-f8f444b1bb1b.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
       "publishedAt": "2026-11-20T21:30:00.000Z",
       "summary": "Live from Morgan Stanley's Asia Pacific Summit in Singapore, our China Equity Strategist Laura Wang joins Chief China Economist Robin Xing to explore how physical AI could rewire China's factories and what it takes for that investment to translate into stronger profits and higher incomes.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-a754f2f7b1b4",
-      "contentHash": "910c08e6184675fef1b103ec852d8427ce8a754d470d7de1d9a492111f7dc516",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Manage Liquid-Cooled AI Factories with NVIDIA Mission Control",
-      "url": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control/",
-      "publishedAt": "2026-11-19T22:02:30.000Z",
-      "summary": "Managing AI infrastructure such as NVIDIA Vera Rubin NVL72 requires coordinated operation of compute, power, and cooling systems. In liquid-cooled AI factories,... Managing AI infrastructure such as NVIDIA Vera Rubin NVL72 requires coordinated operation of compute, power, and cooling systems. In liquid-cooled AI factories, a leak response may require operat…",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
@@ -687,64 +973,6 @@
         "Chip Development",
         "Compute",
         "Power"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-ee6485572fe7",
-      "contentHash": "321b68f7c88f1d7722b30c2cb97412e493c42f5dd154bba08478c8a3425f44e9",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo",
-      "url": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/",
-      "publishedAt": "2026-11-19T20:28:13.000Z",
-      "summary": "Reinforcement learning (RL) uses rewards to train models to solve problems and complete tasks more successfully. Inference drives this process. Workers generate... Reinforcement learning (RL) uses rewards to train models to solve problems and complete tasks more successfully. Inference drives this process. Workers generate rollouts: sequences of model outpu…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-1176908fe5b2",
-      "contentHash": "a6bfe665e9825885fa29ae4003fc83b6b75556990cf35bc4484c2f6891c37dce",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-      "publishedAt": "2026-11-19T20:00:15.000Z",
-      "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by NVIDIA Vera Rubin NVL72 systems, as wel…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-a1fbea5ca5e7",
-      "contentHash": "c0e1cd89750e4827c236da9dfa0281af59363a425aca38a0f93a820457cf94d2",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "publishedAt": "2026-11-19T17:00:35.000Z",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs.…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true
     },
@@ -808,25 +1036,6 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-f737c284403e",
-      "contentHash": "0e011795bff82f392851bb8c2cef9735f2cd35738c226965cf45c864d4611f7f",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-      "publishedAt": "2026-11-18T14:00:31.000Z",
-      "summary": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI software stack, these systems provide room for larger local models alongside RTX-accelerated creative and development […]",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "morgan-stanley-d6b92e7d8fb4",
       "contentHash": "670f7edccb98d3fcac7c6411d720335176b3f11b985b4e7ce41a949e054d6538",
       "firm": "Morgan Stanley",
@@ -844,65 +1053,6 @@
         "Datacenters",
         "Compute",
         "Power"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-1f935015924e",
-      "contentHash": "fb693cab2cc338ef5f33398ef4001417c7abb3ce7bb34dc5b413f6e501b6aac0",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
-      "publishedAt": "2026-11-17T14:00:10.000Z",
-      "summary": "NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Science, the Rubin HPC GPU and an expanded Vera CPU platform for high-performance […]",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "amd-1c0f8d0ad311",
-      "contentHash": "959bf583588acf6ae9c7fc6ce77b42d5f97e579d7aaa4e01e1d5aacdc5b89bc9",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "More AI. More Control. AMD Instinct MI350P Comes to Windows Server.",
-      "url": "https://www.amd.com/en/blogs/2026/more-ai-more-control-amd-instinct-mi350p-comes-to-windows.html",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "summary": "AMD Instinct MI350P brings AI inference to Windows Server with simplified deployment, flexible GPU partitioning and control over enterprise data",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-29fde7eabef4",
-      "contentHash": "b5be1b9aa0cdd6a42dc8ccde74180331514be8e1e3e365732658c44189a7263d",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-      "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-      "publishedAt": "2026-11-16T23:00:05.000Z",
-      "summary": "At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly to its two neighbors in a ring, with an NVIDIA HPC SDK installation playbook coming […]",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true
     },
@@ -926,26 +1076,6 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-592f25c4dcbb",
-      "contentHash": "462fb1ee1104d17e5131590ec4715e810937fc8603df3cdcb13a981e9afe51f7",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-      "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-      "publishedAt": "2026-11-16T20:00:37.000Z",
-      "summary": "Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their global network of manufacturing partners enable NVIDIA to introduce world-leading technologies year-roun…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "amd-ea0c2e226b28",
       "contentHash": "4d2b931963fafc2a92e879b426b6c92fe13cbc9a7be592b88a5f8367b8794537",
       "firm": "AMD",
@@ -958,66 +1088,6 @@
       "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
       "publishedAt": "2026-11-16T19:00:00.000Z",
       "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-56841d85b705",
-      "contentHash": "4e6ab504b23bd83afed8fd0389e2fd9ed415f498cf9f908175ff861319057ea8",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-      "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-      "publishedAt": "2026-11-16T16:00:51.000Z",
-      "summary": "To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the switches to connect NVIDIA GB300 NVL72 racks with more than 10,000 GPUs, delivering […]",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-be94fd62a8f4",
-      "contentHash": "b68d46a0df6bcd64214b9df829f0dfce946bfd1992aa91fcbb0e7faf0ddda8c2",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-      "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-      "publishedAt": "2026-11-16T16:00:47.000Z",
-      "summary": "Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors. Many of these centers use Slurm to run scientific supercomputing workloads, so expanding its support for quantum processors builds on…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-dac8ab4c7678",
-      "contentHash": "25e82162fc08637ee54d4cf8b58c62ceaf719e2fd34c62a175f0a6535d856b17",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-      "publishedAt": "2026-11-16T16:00:25.000Z",
-      "summary": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — meas…",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
@@ -1060,25 +1130,6 @@
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
-    },
-    {
-      "id": "amd-ff42c39224f0",
-      "contentHash": "139ec100acc4fb0d47b79960c45766681b711eb95162a90e6e400d3f4aecbdaa",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "AMD and Rancher Government Solutions Bring Security-Focused HPC and AI to Kubernetes",
-      "url": "https://www.amd.com/en/blogs/2026/amd-and-rancher-government-solutions-bring-security.html",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "summary": "AMD and RGS simplify HPC and AI on Kubernetes with a hardened reference architecture for efficient GPU scheduling and utilization.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
     },
     {
       "id": "morgan-stanley-7d6d2bc125ad",
@@ -1504,23 +1555,6 @@
       "isAiRelated": true
     },
     {
-      "id": "morgan-stanley-8a61f91c630e",
-      "contentHash": "abc1d2c013fdd008fddd1c2c4cf846871b786ac614d536d07dcd53c13199da59",
-      "firm": "Morgan Stanley",
-      "firmType": "Investment Bank",
-      "category": "financial",
-      "series": "Thoughts on the Market",
-      "sourceId": "ms-thoughts-rss",
-      "contentType": "podcast",
-      "title": "To Hike or Not to Hike",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/b6cba5bb-e3b5-4c57-bcd4-809c60ca9d8e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "publishedAt": "2026-10-27T21:00:00.000Z",
-      "summary": "Our Global Head of Macro Strategy Matthew Hornbach and Chief U.S. Economist Michael Gapen look at what could speed up tightening, what’s next for Treasury yields, and how the Fed can skip a hike now while signaling that more are coming.",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "micron-technology-d0f309d097fe",
       "contentHash": "63a134d9d47d83d33bf5e851ea75025b0c5a068e6c60ad5d108023f59b4afd4b",
       "firm": "Micron Technology",
@@ -1920,26 +1954,6 @@
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
-    },
-    {
-      "id": "amd-5b3559c87389",
-      "contentHash": "f0b49cbd7bc485520c25891a0f055f039618c55e59be1c8802b551ae97f55514",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Newsroom & Releases",
-      "sourceId": "amd-ir-rss",
-      "contentType": "press",
-      "title": "AMD, Cisco and HUMAIN Expand Saudi Arabia’s AI Infrastructure as AMD Instinct Systems Go Live",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1298/amd-cisco-and-humain-expand-saudi-arabias-ai-infrastructure-as-amd-instinct-systems-go-live",
-      "publishedAt": "2026-08-31T11:15:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true
     },
     {
       "id": "j-p-morgan-12d6c29fbb8e",
