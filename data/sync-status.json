@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T06:58:08.151Z",
+  "generatedAt": "2026-12-03T14:12:22.197Z",
   "summary": {
-    "totalItems": 255,
-    "aiRelatedCount": 215,
+    "totalItems": 257,
+    "aiRelatedCount": 218,
     "byFirm": {
+      "Databricks": 10,
+      "Salesforce": 10,
+      "Equinix": 10,
       "Hugging Face": 12,
       "Morgan Stanley": 26,
       "NVIDIA": 22,
-      "Databricks": 10,
-      "Salesforce": 10,
       "OpenAI": 12,
       "GitHub": 10,
       "Google Cloud": 12,
-      "Equinix": 10,
       "AMD": 16,
       "Google DeepMind": 12,
       "AWS": 15,
@@ -27,12 +27,13 @@
       "Blackstone": 11,
       "Digital Realty": 7,
       "BlackRock": 1,
+      "Fidelity": 2,
       "Google": 12
     },
     "byAiLayer": {
       "Datacenters": 63,
-      "Chip Development": 82,
-      "Compute": 84,
+      "Chip Development": 83,
+      "Compute": 85,
       "Power": 20
     }
   },
@@ -108,6 +109,54 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "state-street-insights-html",
+      "firm": "State Street",
+      "series": "Featured Insights",
+      "type": "html",
+      "url": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
+      "officialPageUrl": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "fidelity-outlook-2027-html",
+      "firm": "Fidelity",
+      "series": "Market Outlook & AI Insights",
+      "type": "html",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+      "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 1,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "fidelity-ai-boom-html",
+      "firm": "Fidelity",
+      "series": "Market Outlook & AI Insights",
+      "type": "html",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+      "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+      "status": "ok",
+      "itemCount": 1,
+      "filteredOut": 0,
+      "error": null
+    },
+    {
+      "id": "fidelity-insights-hub-html",
+      "firm": "Fidelity",
+      "series": "Markets & Sectors Insights",
+      "type": "html",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
+      "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
+      "status": "ok",
+      "itemCount": 1,
+      "filteredOut": 24,
+      "error": null
     },
     {
       "id": "blackstone-podcast-rss",

@@ -118,6 +118,45 @@ const SOURCES = [
     parser: parseBlackRockHub,
   },
   {
+    id: "fidelity-outlook-2027-html",
+    firm: "Fidelity",
+    firmType: "Asset Manager",
+    series: "Market Outlook & AI Insights",
+    contentType: "article",
+    type: "html",
+    onlyAi: true,
+    url: "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+    officialPageUrl:
+      "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+    parser: parseFidelityArticle,
+  },
+  {
+    id: "fidelity-ai-boom-html",
+    firm: "Fidelity",
+    firmType: "Asset Manager",
+    series: "Market Outlook & AI Insights",
+    contentType: "article",
+    type: "html",
+    onlyAi: true,
+    url: "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+    officialPageUrl:
+      "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+    parser: parseFidelityArticle,
+  },
+  {
+    id: "fidelity-insights-hub-html",
+    firm: "Fidelity",
+    firmType: "Asset Manager",
+    series: "Markets & Sectors Insights",
+    contentType: "article",
+    type: "html",
+    onlyAi: true,
+    url: "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
+    officialPageUrl:
+      "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
+    parser: parseFidelityHub,
+  },
+  {
     id: "blackstone-podcast-rss",
     firm: "Blackstone",
     firmType: "Private Equity",
@@ -1207,6 +1246,83 @@ function parseGoogleResearchBlog(html, source) {
   return items;
 }
 
+function parseFidelityArticle(html, source) {
+  const $ = cheerio.load(html);
+  const title = cleanText(
+    $("h1").first().text() ||
+      $('meta[property="og:title"]').attr("content") ||
+      $("title").first().text(),
+    220
+  );
+  if (!title) return [];
+
+  const metaDesc = cleanText(
+    $('meta[name="description"]').attr("content") ||
+      $('meta[property="og:description"]').attr("content") ||
+      "",
+    360
+  );
+  const bodyParagraphs = $("main p, article p, .scl-flexible-images-with-column p")
+    .slice(0, 6)
+    .map((_, p) => cleanText($(p).text(), 400))
+    .get()
+    .filter(Boolean)
+    .join(" ");
+
+  const dateText =
+    $('meta[property="article:published_time"]').attr("content") ||
+    $('meta[name="publish-date"]').attr("content") ||
+    $("time").first().attr("datetime") ||
+    $("time").first().text();
+
+  const summary = metaDesc || cleanText(bodyParagraphs, 360);
+  return [
+    {
+      title,
+      url: source.url,
+      publishedAt: toIsoDate(dateText),
+      summary,
+      fullText: `${title} ${metaDesc} ${bodyParagraphs}`,
+    },
+  ];
+}
+
+function parseFidelityHub(html, source) {
+  const $ = cheerio.load(html);
+  const items = [];
+
+  $('a[href*="/learning-center/trading-investing/"]').each((_, el) => {
+    const href = $(el).attr("href");
+    const url = resolveUrl(href, source.url);
+    if (!url || url === source.url || /\/overview\/?$/i.test(url)) return;
+
+    const card = $(el).closest("article, li, div");
+    const title = cleanText(
+      $(el).find("h2, h3, h4, span").first().text() || $(el).text(),
+      200
+    );
+    const desc = cleanText(card.find("p").first().text(), 320);
+    const dateText =
+      card.find("time").first().attr("datetime") ||
+      card.find("time, [class*='date']").first().text();
+
+    if (
+      title.length >= 16 &&
+      !/read more|view all|learn more|subscribe|overview/i.test(title)
+    ) {
+      items.push({
+        title,
+        url,
+        publishedAt: toIsoDate(dateText),
+        summary: desc !== title ? desc : "",
+        fullText: `${title} ${desc}`,
+      });
+    }
+  });
+
+  return items;
+}
+
 async function fetchRssSource(source, rssParser) {
   const xml = await fetchWithTimeout(source.url, source.userAgent);
   const feed = await rssParser.parseString(xml);
@@ -1406,6 +1522,11 @@ function normalizeSourceItems(source, rawItems, summaryCache) {
       item.fullText || item.summary,
       source.defaultLayers || []
     );
+
+    if (source.onlyAi && classification.aiLayers.length === 0) {
+      filteredOutCount += 1;
+      continue;
+    }
 
     const isRelevant =
       typeof source.filterRelevant !== "function" ||
@@ -1697,6 +1818,7 @@ export {
   MAX_ITEMS_PER_SOURCE,
   MIN_TOTAL_ITEMS,
   classifyText,
+  normalizeSourceItems,
   normalizeUrlKey,
   mergeSourceResults,
   pruneOldArticles,

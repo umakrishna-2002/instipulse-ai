@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T06:58:08.151Z",
+  "generatedAt": "2026-12-03T14:12:22.197Z",
   "summary": {
-    "totalItems": 255,
-    "aiRelatedCount": 215,
+    "totalItems": 257,
+    "aiRelatedCount": 218,
     "byFirm": {
+      "Databricks": 10,
+      "Salesforce": 10,
+      "Equinix": 10,
       "Hugging Face": 12,
       "Morgan Stanley": 26,
       "NVIDIA": 22,
-      "Databricks": 10,
-      "Salesforce": 10,
       "OpenAI": 12,
       "GitHub": 10,
       "Google Cloud": 12,
-      "Equinix": 10,
       "AMD": 16,
       "Google DeepMind": 12,
       "AWS": 15,
@@ -27,12 +27,13 @@
       "Blackstone": 11,
       "Digital Realty": 7,
       "BlackRock": 1,
+      "Fidelity": 2,
       "Google": 12
     },
     "byAiLayer": {
       "Datacenters": 63,
-      "Chip Development": 82,
-      "Compute": 84,
+      "Chip Development": 83,
+      "Compute": 85,
       "Power": 20
     }
   },
@@ -108,6 +109,54 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "state-street-insights-html",
+      "firm": "State Street",
+      "series": "Featured Insights",
+      "type": "html",
+      "url": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
+      "officialPageUrl": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "fidelity-outlook-2027-html",
+      "firm": "Fidelity",
+      "series": "Market Outlook & AI Insights",
+      "type": "html",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+      "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+      "status": "empty",
+      "itemCount": 0,
+      "filteredOut": 1,
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "fidelity-ai-boom-html",
+      "firm": "Fidelity",
+      "series": "Market Outlook & AI Insights",
+      "type": "html",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+      "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+      "status": "ok",
+      "itemCount": 1,
+      "filteredOut": 0,
+      "error": null
+    },
+    {
+      "id": "fidelity-insights-hub-html",
+      "firm": "Fidelity",
+      "series": "Markets & Sectors Insights",
+      "type": "html",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
+      "officialPageUrl": "https://www.fidelity.com/learning-center/trading-investing/markets-sectors/overview",
+      "status": "ok",
+      "itemCount": 1,
+      "filteredOut": 24,
+      "error": null
     },
     {
       "id": "blackstone-podcast-rss",
@@ -484,6 +533,96 @@
   ],
   "items": [
     {
+      "id": "databricks-7394811d5566",
+      "contentHash": "20f09e2b282aa9b4747c7bebfb9ff404efe91c399522f28453918152d918d8b5",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+      "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "salesforce-cfe6fc87323e",
+      "contentHash": "8448585e720da6cafc30d0dc3cedcbdb7d33362c6d51c5792bc496ce7f45f309",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "financial",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "summary": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction, and securely get work done.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true
+    },
+    {
+      "id": "salesforce-b2e574fada4a",
+      "contentHash": "184ec12b8c2a7283aacb5002378df0fab80756563ddc8aecc6e67efa80c905b2",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "financial",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "summary": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true
+    },
+    {
+      "id": "salesforce-d4a2f160cbc3",
+      "contentHash": "7974eb31c6a1766e73f76bfecbeed4e81057f1e084bc3507164886dcd8b38c6d",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "financial",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "summary": "Key Takeaways This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside […]",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true
+    },
+    {
+      "id": "equinix-1e905c47df20",
+      "contentHash": "151e71c8db87e9ad585d39e915fca99d156f6caa617f308cc3c9bd7a633c4bf5",
+      "firm": "Equinix",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "financial",
+      "series": "Equinix InterConnections",
+      "sourceId": "equinix-blog-rss",
+      "contentType": "article",
+      "title": "Silicon Valley: Digital Crossroads for the World",
+      "url": "https://blog.equinix.com/blog/2026/12/03/silicon-valley-digital-crossroads-for-the-world/",
+      "publishedAt": "2026-12-03T12:55:01.000Z",
+      "summary": "We tend to think of the internet as a shapeless, formless entity, but that’s not entirely accurate. In reality, it’s directly impacted by the…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "hugging-face-f09e74bdce63",
       "contentHash": "1598a9ada6d4f4f95505cdd722327ab0af8122171d6eb7a1f7028fc0c6e96467",
       "firm": "Hugging Face",
@@ -804,7 +943,7 @@
     },
     {
       "id": "google-cloud-f95f1a50f291",
-      "contentHash": "6210a8826748e7a5815b216596643859e2619910dadeaeae02f7019e1c2fbfaf",
+      "contentHash": "4121461b435094ed95b02c65048bd357f58469f4e4df97ac1c575c67b3fadf06",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -825,7 +964,7 @@
     },
     {
       "id": "google-cloud-e4355b221504",
-      "contentHash": "8f4c788efa9fb777d8a5a4d00767fdf7eb6decf33875f91bed62b36338531aa4",
+      "contentHash": "3038ce825f79552c3bce5bbc94605a6d8601bc3a1eec07a912b3959ea164c445",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -1441,7 +1580,7 @@
     },
     {
       "id": "google-cloud-de7fe45ddbb4",
-      "contentHash": "7577ea85ca9d58dbce7675260babb9f451874f0c6a8488508f1557f897a45fd9",
+      "contentHash": "1b359795863fa43c434c309b9d4fac090dd4347bfa7fd87cb8bb01d8ef05ea48",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -1461,7 +1600,7 @@
     },
     {
       "id": "google-cloud-83a7e718437b",
-      "contentHash": "c3f49b5c07f5fdb732f766f9fb40895dc29a9cd3908e10c589fa688805561040",
+      "contentHash": "0edc1d7024ad3737c4a83ce70c8d3cc1a5323c580dea866ecf36a7540d5b7c54",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -1480,7 +1619,7 @@
     },
     {
       "id": "google-cloud-45c0c553977e",
-      "contentHash": "71adc6bb272bbcb95b55a57f1fa52aea636063e3b7143df5614fda5a12ce713f",
+      "contentHash": "62ea09c4745b46a4ca36bae819beaf6428f4158cc7e0e2ebbc61149a2265fdda",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -1627,42 +1766,6 @@
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false
-    },
-    {
-      "id": "salesforce-ca57a0097adf",
-      "contentHash": "df4a7f80a9b11c60feb9b925ca78bef835f185eb2a4608544e278048d2a02927",
-      "firm": "Salesforce",
-      "firmType": "Applications",
-      "category": "financial",
-      "series": "Salesforce Newsroom",
-      "sourceId": "salesforce-news-rss",
-      "contentType": "press",
-      "title": "New Purpose-Built Agents from Salesforce Help Nonprofits Connect with Donors and Maximize Donations",
-      "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "summary": "New out-of-the-box agents accelerate donor meeting prep, automate routine inquiries like updating monthly gifts and sharing deadlines for grant applications, and help lean fundraising teams turn one-time seasonal givers into lifelong supporters Nonprofit leaders like World Food Program USA, GlobalGiving, and Foster Success are using Salesforce agents to pow…",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false
-    },
-    {
-      "id": "salesforce-3249954a6b14",
-      "contentHash": "34948f371176623ddd1c04fd0669864daacdfa81fe5f505a7dfe69d7d2d0c293",
-      "firm": "Salesforce",
-      "firmType": "Applications",
-      "category": "financial",
-      "series": "Salesforce Newsroom",
-      "sourceId": "salesforce-news-rss",
-      "contentType": "press",
-      "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
-      "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "summary": "The new sovereign platform enables agencies and regulated organizations to train and customize models, agents, and applications within the environments their missions demand, including classified and air-gapped deployments Expanded NVIDIA collaboration brings enhanced NVIDIA Nemotron open models into Missionforce Foundry to turn text, audio, and imagery int…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
     },
     {
       "id": "equinix-61c9481e9ee8",
@@ -2056,42 +2159,6 @@
       "isAiRelated": true
     },
     {
-      "id": "databricks-d5490fbe3925",
-      "contentHash": "9e841630761cd939ba1cd1af405e75eaefdb8fa8648846d5d8efa7a61d5bb4c7",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "Retention, context, trust: turning observability data into business impact",
-      "url": "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact",
-      "publishedAt": "2026-11-30T13:30:00.000Z",
-      "summary": "It's 2:00 AM and your checkout service is giving errors. Your observability tool...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "salesforce-ead5d00031f2",
-      "contentHash": "7598ffe53e3e2b67f20ba4d769650752b2592980b9ef743ef65c9b9644344a0c",
-      "firm": "Salesforce",
-      "firmType": "Applications",
-      "category": "financial",
-      "series": "Salesforce Newsroom",
-      "sourceId": "salesforce-news-rss",
-      "contentType": "press",
-      "title": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work",
-      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "summary": "New integrations bring Salesforce capabilities into AWS Quick and AWS agents into Slack, helping teams access data and take action without switching applications.",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
       "id": "hugging-face-ec49fef56a07",
       "contentHash": "98c713cc5ead36d73ad1fe640c66f214b8341e49ea5607735e7812e27d4a360f",
       "firm": "Hugging Face",
@@ -2204,6 +2271,25 @@
       "isAiRelated": false
     },
     {
+      "id": "hugging-face-6580f86234ce",
+      "contentHash": "3d509334cb7e30591ad36e5e05db28b61de926486f905713dd31bc2da74aefbb",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "morgan-stanley-8d3219efa910",
       "contentHash": "1026a4ef092e739151e39d8f952de4a192c516ac847059dc6bfdafbd520c4d42",
       "firm": "Morgan Stanley",
@@ -2251,25 +2337,6 @@
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "hugging-face-7e673e3e70c8",
-      "contentHash": "152eb0cfa559ec218e4846895185642c058bb095cbeaa1b267b6c8296573fd4f",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [
@@ -3605,25 +3672,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "equinix-c9071304e260",
-      "contentHash": "cdd961bc10e38fded8c8ef5bccc1f4ef4c4e4f21cb132f96344b565cf7520ff3",
-      "firm": "Equinix",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
-      "series": "Equinix InterConnections",
-      "sourceId": "equinix-blog-rss",
-      "contentType": "article",
-      "title": "Colocation vs. Cloud for Public Sector",
-      "url": "https://blog.equinix.com/blog/2026/11/10/colocation-vs-cloud-for-public-sector/",
-      "publishedAt": "2026-11-10T12:55:33.000Z",
-      "summary": "For years now, public sector agencies have recognized the benefits of cloud services. Leaders know that cloud can help them avoid the costs, complexity…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true
     },
@@ -5003,6 +5051,44 @@
       "summary": "2026 saw markets catch up with the new macro regime. Our forthcoming Global Outlook tackles the big questions facing investors in 2027. As we approach 2027, investors face big questions about what comes next – for AI, the global economy and financial markets.",
       "summarySource": "html",
       "aiLayers": [],
+      "isAiRelated": true
+    },
+    {
+      "id": "fidelity-71bb1f88905d",
+      "contentHash": "c5f364bda3b4ae7abde41c19006aabd508e1d77fde7e736415cbb0a4352a7501",
+      "firm": "Fidelity",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Market Outlook & AI Insights",
+      "sourceId": "fidelity-ai-boom-html",
+      "contentType": "article",
+      "title": "Is the AI stock boom over?",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/is-the-ai-stock-boom-over",
+      "publishedAt": null,
+      "summary": "Is the AI stock boom over? Learn why AI stocks have been falling, what's driving investors’ concerns, and what some Fidelity market experts think could come next.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "fidelity-2a2a8d34528c",
+      "contentHash": "1fa67cbe84d0a74c2011065a24bbb17ee793a91e58240130af237d13f23057c9",
+      "firm": "Fidelity",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Markets & Sectors Insights",
+      "sourceId": "fidelity-insights-hub-html",
+      "contentType": "article",
+      "title": "Why agentic AI could fuel the next chip boom",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/sonu-kalra-fuel",
+      "publishedAt": null,
+      "summary": "",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
       "isAiRelated": true
     },
     {

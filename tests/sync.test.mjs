@@ -9,6 +9,7 @@ import {
   RETENTION_DAYS,
   MIN_TOTAL_ITEMS,
   classifyText,
+  normalizeSourceItems,
   pruneOldArticles,
   mergeSourceResults,
   computeMomentumPercentages,
@@ -27,6 +28,7 @@ const EXPECTED_COMPANIES = [
   "Databricks",
   "Digital Realty",
   "Equinix",
+  "Fidelity",
   "GitHub",
   "Google",
   "Google Cloud",
@@ -45,9 +47,44 @@ const EXPECTED_COMPANIES = [
 ];
 
 describe("Configured companies", () => {
-  it("tracks the exact 24 official companies across Capital & 4 AI Economy layers", () => {
+  it("tracks the exact 25 official companies across Capital & 4 AI Economy layers", () => {
     const configured = [...new Set(SOURCES.map((s) => s.firm))].sort();
     assert.deepEqual(configured, EXPECTED_COMPANIES);
+  });
+});
+
+describe("onlyAi source filter", () => {
+  it("keeps AI-related articles and skips non-AI articles when onlyAi is true", () => {
+    const source = {
+      id: "test-asset-manager",
+      firm: "State Street",
+      firmType: "Asset Manager",
+      series: "Featured Insights",
+      contentType: "article",
+      type: "html",
+      onlyAi: true,
+    };
+    const rawItems = [
+      {
+        title: "Hyperscale data center buildout and GPU chip demand",
+        url: "https://example.com/ai-infra",
+        publishedAt: "2026-12-01T00:00:00.000Z",
+        summary: "AI infrastructure capex is accelerating across datacenters and power.",
+        fullText: "AI infrastructure capex is accelerating across datacenters and power.",
+      },
+      {
+        title: "Quarterly municipal bond yields and treasury outlook",
+        url: "https://example.com/bonds",
+        publishedAt: "2026-12-01T00:00:00.000Z",
+        summary: "Fixed income duration positioning for Q4.",
+        fullText: "Fixed income duration positioning for Q4.",
+      },
+    ];
+
+    const { items, filteredOutCount } = normalizeSourceItems(source, rawItems, {});
+    assert.equal(items.length, 1);
+    assert.equal(items[0].url, "https://example.com/ai-infra");
+    assert.equal(filteredOutCount, 1);
   });
 });
 

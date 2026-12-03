@@ -314,9 +314,11 @@
 
     .popover-panel {
       position: absolute;
-      right: 0;
+      left: 0;
+      right: auto;
       top: calc(100% + 8px);
       width: 310px;
+      max-width: calc(100vw - 24px);
       max-height: 440px;
       background: var(--surface);
       border: 1.5px solid var(--rule-strong);
@@ -326,6 +328,11 @@
       display: flex;
       flex-direction: column;
       overflow: hidden;
+    }
+
+    .popover-panel.align-right {
+      left: auto;
+      right: 0;
     }
 
     .popover-panel[hidden] {
@@ -1496,12 +1503,30 @@
       });
 
       // Popovers
+      function positionPopover(panel) {
+        panel.classList.remove("align-right");
+        panel.style.left = "";
+        const rect = panel.getBoundingClientRect();
+        const pad = 12;
+        if (rect.right > window.innerWidth - pad) {
+          panel.classList.add("align-right");
+          const flipped = panel.getBoundingClientRect();
+          if (flipped.left < pad) {
+            panel.classList.remove("align-right");
+            panel.style.left = `${pad - rect.left}px`;
+          }
+        }
+      }
+
       $("companyPickerBtn").addEventListener("click", (e) => {
         e.stopPropagation();
         $("formatPopover").hidden = true;
         const p = $("companyPopover");
         p.hidden = !p.hidden;
-        if (!p.hidden) buildCompanyPopover($("companySearch").value);
+        if (!p.hidden) {
+          buildCompanyPopover($("companySearch").value);
+          positionPopover(p);
+        }
       });
 
       $("formatPickerBtn").addEventListener("click", (e) => {
@@ -1509,7 +1534,15 @@
         $("companyPopover").hidden = true;
         const p = $("formatPopover");
         p.hidden = !p.hidden;
-        if (!p.hidden) buildFormatPopover();
+        if (!p.hidden) {
+          buildFormatPopover();
+          positionPopover(p);
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (!$("companyPopover").hidden) positionPopover($("companyPopover"));
+        if (!$("formatPopover").hidden) positionPopover($("formatPopover"));
       });
 
       $("companySearch").addEventListener("input", (e) => buildCompanyPopover(e.target.value));
