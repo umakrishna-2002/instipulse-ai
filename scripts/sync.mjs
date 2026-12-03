@@ -15,6 +15,8 @@ const ENV_FILE = path.join(ROOT_DIR, ".env");
 
 const FETCH_TIMEOUT_MS = 25000;
 const MAX_ITEMS_PER_SOURCE = 25;
+const RETENTION_DAYS = 90;
+const MIN_TOTAL_ITEMS = 20;
 const ENABLE_SUMMARIZE = process.argv.includes("--summarize");
 
 const USER_AGENT =
@@ -280,6 +282,225 @@ const SOURCES = [
     url: "https://in.micron.com/about/blog",
     officialPageUrl: "https://in.micron.com/about/blog",
     parser: parseMicronBlog,
+  },
+  // --- Official Cloud & AI Labs ---
+  {
+    id: "microsoft-research-rss",
+    firm: "Microsoft",
+    firmType: "Cloud & AI Labs",
+    series: "Microsoft Research Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 15,
+    url: "https://www.microsoft.com/en-us/research/feed/",
+    officialPageUrl: "https://www.microsoft.com/en-us/research/blog/",
+  },
+  {
+    id: "google-research-html",
+    firm: "Google",
+    firmType: "Cloud & AI Labs",
+    series: "Google Research Blog",
+    contentType: "article",
+    type: "html",
+    maxItems: 15,
+    url: "https://research.google/blog/",
+    officialPageUrl: "https://research.google/blog/",
+    parser: parseGoogleResearchBlog,
+  },
+  {
+    id: "aws-ml-rss",
+    firm: "AWS",
+    firmType: "Cloud & AI Labs",
+    series: "AWS Machine Learning Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 15,
+    url: "https://aws.amazon.com/blogs/machine-learning/feed/",
+    officialPageUrl: "https://aws.amazon.com/blogs/machine-learning/",
+  },
+  // --- Layer 2: Infrastructure, Datacenters & Power ---
+  {
+    id: "aws-infra-rss",
+    firm: "AWS",
+    firmType: "Infrastructure & Datacenters",
+    series: "AWS Infrastructure & Automation",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Datacenters"],
+    url: "https://aws.amazon.com/blogs/infrastructure-and-automation/feed/",
+    officialPageUrl:
+      "https://aws.amazon.com/blogs/infrastructure-and-automation/",
+  },
+  {
+    id: "azure-blog-rss",
+    firm: "Microsoft Azure",
+    firmType: "Infrastructure & Datacenters",
+    series: "Microsoft Azure Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Datacenters"],
+    url: "https://azure.microsoft.com/blog/feed/",
+    officialPageUrl: "https://azure.microsoft.com/en-us/blog/",
+  },
+  {
+    id: "google-cloud-rss",
+    firm: "Google Cloud",
+    firmType: "Infrastructure & Datacenters",
+    series: "Google Cloud Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Datacenters"],
+    url: "https://cloudblog.withgoogle.com/rss/",
+    officialPageUrl: "https://cloud.google.com/blog/",
+  },
+  {
+    id: "equinix-blog-rss",
+    firm: "Equinix",
+    firmType: "Infrastructure & Datacenters",
+    series: "Equinix InterConnections",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Datacenters"],
+    url: "https://blog.equinix.com/feed/",
+    officialPageUrl: "https://blog.equinix.com/",
+  },
+  {
+    id: "digital-realty-sec-edgar",
+    firm: "Digital Realty",
+    firmType: "Infrastructure & Datacenters",
+    series: "SEC Filings (DLR 8-K)",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    defaultLayers: ["Datacenters"],
+    userAgent: SEC_USER_AGENT,
+    url: "https://data.sec.gov/submissions/CIK0001297996.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001297996",
+  },
+  {
+    id: "vertiv-sec-edgar",
+    firm: "Vertiv",
+    firmType: "Infrastructure & Datacenters",
+    series: "SEC Filings (VRT 8-K)",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    defaultLayers: ["Datacenters", "Power"],
+    userAgent: SEC_USER_AGENT,
+    url: "https://data.sec.gov/submissions/CIK0001674101.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001674101",
+  },
+  {
+    id: "constellation-sec-edgar",
+    firm: "Constellation Energy",
+    firmType: "Infrastructure & Datacenters",
+    series: "SEC Filings (CEG 8-K)",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    defaultLayers: ["Power"],
+    userAgent: SEC_USER_AGENT,
+    url: "https://data.sec.gov/submissions/CIK0001868275.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001868275",
+  },
+  // --- Layer 3: Software Design (Foundation Models & AI Platforms) ---
+  {
+    id: "openai-news-rss",
+    firm: "OpenAI",
+    firmType: "Cloud & AI Labs",
+    series: "OpenAI News",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Compute"],
+    url: "https://openai.com/news/rss.xml",
+    officialPageUrl: "https://openai.com/news/",
+  },
+  {
+    id: "deepmind-blog-rss",
+    firm: "Google DeepMind",
+    firmType: "Cloud & AI Labs",
+    series: "Google DeepMind Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Compute"],
+    url: "https://deepmind.google/blog/rss.xml",
+    officialPageUrl: "https://deepmind.google/blog/",
+  },
+  {
+    id: "huggingface-blog-rss",
+    firm: "Hugging Face",
+    firmType: "Cloud & AI Labs",
+    series: "Hugging Face Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Compute"],
+    url: "https://huggingface.co/blog/feed.xml",
+    officialPageUrl: "https://huggingface.co/blog",
+  },
+  {
+    id: "databricks-blog-rss",
+    firm: "Databricks",
+    firmType: "Cloud & AI Labs",
+    series: "Databricks Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    defaultLayers: ["Compute"],
+    url: "https://www.databricks.com/feed",
+    officialPageUrl: "https://www.databricks.com/blog",
+  },
+  // --- Layer 4: Applications (Enterprise AI & Developer Apps) ---
+  {
+    id: "github-blog-rss",
+    firm: "GitHub",
+    firmType: "Applications",
+    series: "The GitHub Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    url: "https://github.blog/feed/",
+    officialPageUrl: "https://github.blog/",
+  },
+  {
+    id: "salesforce-news-rss",
+    firm: "Salesforce",
+    firmType: "Applications",
+    series: "Salesforce Newsroom",
+    contentType: "press",
+    type: "rss",
+    maxItems: 12,
+    url: "https://www.salesforce.com/news/feed/",
+    officialPageUrl: "https://www.salesforce.com/news/",
+  },
+  {
+    id: "palantir-blog-rss",
+    firm: "Palantir",
+    firmType: "Applications",
+    series: "Palantir Blog",
+    contentType: "article",
+    type: "rss",
+    maxItems: 12,
+    url: "https://blog.palantir.com/feed",
+    officialPageUrl: "https://blog.palantir.com/",
+  },
+  {
+    id: "palantir-sec-edgar",
+    firm: "Palantir",
+    firmType: "Applications",
+    series: "SEC Filings (PLTR 8-K)",
+    contentType: "filing",
+    type: "sec_json",
+    maxItems: 10,
+    userAgent: SEC_USER_AGENT,
+    url: "https://data.sec.gov/submissions/CIK0001321655.json",
+    officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001321655",
   },
 ];
 
@@ -950,6 +1171,42 @@ function parseMicronBlog(html, source) {
   return items;
 }
 
+function parseGoogleResearchBlog(html, source) {
+  const $ = cheerio.load(html);
+  const items = [...extractJsonLdItems($, source.url)];
+
+  $("a[href*='/blog/']").each((_, el) => {
+    const href = $(el).attr("href");
+    const url = resolveUrl(href, source.url);
+    if (!url || url === source.url || /\/blog\/?$/.test(url)) return;
+    if (/\/blog\/(label|page|author)\//i.test(url)) return;
+    const card = $(el).closest("article, li, div");
+    const title = cleanText(
+      $(el).find("h2, h3, h4, span").first().text() || $(el).text(),
+      200
+    );
+    const desc = cleanText(card.find("p").first().text(), 320);
+    const dateText =
+      card.find("time").first().attr("datetime") ||
+      card.find("time, [class*='date']").first().text();
+
+    if (
+      title.length >= 16 &&
+      !/read more|view all|learn more|subscribe|next|previous/i.test(title)
+    ) {
+      items.push({
+        title,
+        url,
+        publishedAt: toIsoDate(dateText),
+        summary: desc !== title ? desc : "",
+        fullText: `${title} ${desc}`,
+      });
+    }
+  });
+
+  return items;
+}
+
 async function fetchRssSource(source, rssParser) {
   const xml = await fetchWithTimeout(source.url, source.userAgent);
   const feed = await rssParser.parseString(xml);
@@ -1102,6 +1359,12 @@ async function fetchRawSourceItems(source, rssParser) {
   return fetchHtmlSource(source);
 }
 
+function getCategoryForFirmType(firmType) {
+  if (firmType === "Chip & Infra Builders") return "chip_builders";
+  if (firmType === "Cloud & AI Labs") return "cloud_labs";
+  return "financial";
+}
+
 function buildNormalizedArticle(source, item, classification, summaryCache) {
   const fullText = item.fullText || item.summary;
   const id = makeId(source.firm, item.url, item.title);
@@ -1113,10 +1376,7 @@ function buildNormalizedArticle(source, item, classification, summaryCache) {
     contentHash,
     firm: source.firm,
     firmType: source.firmType,
-    category:
-      source.firmType === "Chip & Infra Builders"
-        ? "chip_builders"
-        : "financial",
+    category: getCategoryForFirmType(source.firmType),
     series: source.series,
     sourceId: source.id,
     contentType: source.contentType,
@@ -1314,6 +1574,29 @@ async function runGeminiSummarization(allItems, fullTextById, summaryCache) {
   );
 }
 
+function pruneOldArticles(items, now = new Date(), retentionDays = RETENTION_DAYS) {
+  const cutoffMs = now.getTime() - retentionDays * 24 * 60 * 60 * 1000;
+  return items.filter((item) => {
+    if (!item.publishedAt) return true;
+    const ts = new Date(item.publishedAt).getTime();
+    if (Number.isNaN(ts)) return true;
+    return ts >= cutoffMs;
+  });
+}
+
+function computeMomentumPercentages(entry) {
+  const total = Number(entry?.total || 0);
+  if (total <= 0) {
+    return { finPct: 0, chipPct: 0, cloudPct: 0 };
+  }
+  const fin = Number(entry.fin || 0);
+  const chip = Number(entry.chip || 0);
+  const finPct = Math.round((fin / total) * 100);
+  const chipPct = Math.round((chip / total) * 100);
+  const cloudPct = Math.max(0, 100 - finPct - chipPct);
+  return { finPct, chipPct, cloudPct };
+}
+
 function compareArticlesByDate(a, b) {
   if (a.publishedAt && b.publishedAt) {
     return new Date(b.publishedAt) - new Date(a.publishedAt);
@@ -1360,7 +1643,18 @@ async function main() {
     SOURCES.map((source) => syncSource(source, rssParser, summaryCache))
   );
 
-  const { sourceStatus, allItems, fullTextById } = mergeSourceResults(results);
+  const { sourceStatus, allItems: mergedItems, fullTextById } = mergeSourceResults(results);
+  const allItems = pruneOldArticles(mergedItems);
+  const prunedCount = mergedItems.length - allItems.length;
+  if (prunedCount > 0) {
+    console.log(`\nPruned ${prunedCount} articles older than ${RETENTION_DAYS} days.`);
+  }
+
+  if (allItems.length < MIN_TOTAL_ITEMS) {
+    throw new Error(
+      `Health guard failed: collected ${allItems.length} items (minimum required: ${MIN_TOTAL_ITEMS}). Refusing to overwrite ${OUTPUT_FILE}.`
+    );
+  }
 
   // Optional Gemini summarization step (--summarize) with SHA-256 caching
   if (ENABLE_SUMMARIZE) {
@@ -1397,9 +1691,28 @@ async function main() {
   console.log("By AI Layer:", summary.byAiLayer);
 }
 
-try {
-  await main();
-} catch (err) {
-  console.error("Fatal sync error:", err);
-  process.exit(1);
+export {
+  SOURCES,
+  RETENTION_DAYS,
+  MAX_ITEMS_PER_SOURCE,
+  MIN_TOTAL_ITEMS,
+  classifyText,
+  normalizeUrlKey,
+  mergeSourceResults,
+  pruneOldArticles,
+  computeMomentumPercentages,
+  getCategoryForFirmType,
+};
+
+const isDirectRun =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun) {
+  try {
+    await main();
+  } catch (err) {
+    console.error("Fatal sync error:", err);
+    process.exit(1);
+  }
 }
