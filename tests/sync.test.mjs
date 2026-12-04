@@ -21,6 +21,7 @@ const ARTICLES_PATH = path.resolve(__dirname, "..", "data", "articles.json");
 const EXPECTED_COMPANIES = [
   "AMD",
   "AWS",
+  "Arm",
   "BlackRock",
   "Blackstone",
   "Broadcom",
@@ -34,7 +35,9 @@ const EXPECTED_COMPANIES = [
   "Google Cloud",
   "Google DeepMind",
   "Hugging Face",
+  "Intel",
   "J.P. Morgan",
+  "Marvell Technology",
   "Micron Technology",
   "Microsoft",
   "Microsoft Azure",
@@ -47,7 +50,7 @@ const EXPECTED_COMPANIES = [
 ];
 
 describe("Configured companies", () => {
-  it("tracks the exact 25 official companies across Capital & 4 AI Economy layers", () => {
+  it("tracks the exact 28 official companies across Capital & 4 AI Economy layers", () => {
     const configured = [...new Set(SOURCES.map((s) => s.firm))].sort();
     assert.deepEqual(configured, EXPECTED_COMPANIES);
   });

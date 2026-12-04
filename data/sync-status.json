@@ -1,27 +1,30 @@
 {
-  "generatedAt": "2026-12-03T14:12:22.197Z",
+  "generatedAt": "2026-12-04T06:20:26.112Z",
   "summary": {
-    "totalItems": 257,
-    "aiRelatedCount": 218,
+    "totalItems": 269,
+    "aiRelatedCount": 231,
     "byFirm": {
+      "Hugging Face": 12,
+      "Google Cloud": 12,
+      "NVIDIA": 22,
       "Databricks": 10,
+      "Morgan Stanley": 26,
+      "OpenAI": 12,
       "Salesforce": 10,
       "Equinix": 10,
-      "Hugging Face": 12,
-      "Morgan Stanley": 26,
-      "NVIDIA": 22,
-      "OpenAI": 12,
       "GitHub": 10,
-      "Google Cloud": 12,
-      "AMD": 16,
+      "AMD": 18,
       "Google DeepMind": 12,
       "AWS": 15,
       "Microsoft": 10,
+      "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
       "Microsoft Azure": 10,
+      "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
+      "Intel": 3,
       "Broadcom": 9,
       "Constellation Energy": 2,
       "Blackstone": 11,
@@ -31,10 +34,10 @@
       "Google": 12
     },
     "byAiLayer": {
-      "Datacenters": 63,
-      "Chip Development": 83,
-      "Compute": 85,
-      "Power": 20
+      "Datacenters": 67,
+      "Chip Development": 87,
+      "Compute": 93,
+      "Power": 19
     }
   },
   "sourceStatus": [
@@ -105,18 +108,6 @@
       "type": "html",
       "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
       "officialPageUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
-      "status": "empty",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
-    },
-    {
-      "id": "state-street-insights-html",
-      "firm": "State Street",
-      "series": "Featured Insights",
-      "type": "html",
-      "url": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
-      "officialPageUrl": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
@@ -262,7 +253,7 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 7,
+      "itemCount": 9,
       "filteredOut": 2,
       "error": null
     },
@@ -313,6 +304,42 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "arm-newsroom-rss",
+      "firm": "Arm",
+      "series": "Arm Newsroom",
+      "type": "rss",
+      "url": "https://newsroom.arm.com/feed",
+      "officialPageUrl": "https://newsroom.arm.com/",
+      "status": "ok",
+      "itemCount": 2,
+      "filteredOut": 4,
+      "error": null
+    },
+    {
+      "id": "marvell-ir-rss",
+      "firm": "Marvell Technology",
+      "series": "Marvell Press Releases",
+      "type": "rss",
+      "url": "https://investor.marvell.com/news-events/press-releases/rss",
+      "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
+      "status": "ok",
+      "itemCount": 5,
+      "filteredOut": 5,
+      "error": null
+    },
+    {
+      "id": "intel-ir-rss",
+      "firm": "Intel",
+      "series": "Intel Press Releases",
+      "type": "rss",
+      "url": "https://www.intc.com/news-events/press-releases/rss",
+      "officialPageUrl": "https://www.intc.com/news-events/press-releases",
+      "status": "ok",
+      "itemCount": 3,
+      "filteredOut": 9,
+      "error": null
     },
     {
       "id": "microsoft-research-rss",

@@ -1,27 +1,30 @@
 {
-  "generatedAt": "2026-12-03T14:12:22.197Z",
+  "generatedAt": "2026-12-04T06:20:26.112Z",
   "summary": {
-    "totalItems": 257,
-    "aiRelatedCount": 218,
+    "totalItems": 269,
+    "aiRelatedCount": 231,
     "byFirm": {
+      "Hugging Face": 12,
+      "Google Cloud": 12,
+      "NVIDIA": 22,
       "Databricks": 10,
+      "Morgan Stanley": 26,
+      "OpenAI": 12,
       "Salesforce": 10,
       "Equinix": 10,
-      "Hugging Face": 12,
-      "Morgan Stanley": 26,
-      "NVIDIA": 22,
-      "OpenAI": 12,
       "GitHub": 10,
-      "Google Cloud": 12,
-      "AMD": 16,
+      "AMD": 18,
       "Google DeepMind": 12,
       "AWS": 15,
       "Microsoft": 10,
+      "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
       "Microsoft Azure": 10,
+      "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
+      "Intel": 3,
       "Broadcom": 9,
       "Constellation Energy": 2,
       "Blackstone": 11,
@@ -31,10 +34,10 @@
       "Google": 12
     },
     "byAiLayer": {
-      "Datacenters": 63,
-      "Chip Development": 83,
-      "Compute": 85,
-      "Power": 20
+      "Datacenters": 67,
+      "Chip Development": 87,
+      "Compute": 93,
+      "Power": 19
     }
   },
   "sourceStatus": [
@@ -105,18 +108,6 @@
       "type": "html",
       "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
       "officialPageUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute",
-      "status": "empty",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
-    },
-    {
-      "id": "state-street-insights-html",
-      "firm": "State Street",
-      "series": "Featured Insights",
-      "type": "html",
-      "url": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
-      "officialPageUrl": "https://www.ssga.com/us/en/institutional/insights/featured-insights",
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
@@ -262,7 +253,7 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 7,
+      "itemCount": 9,
       "filteredOut": 2,
       "error": null
     },
@@ -313,6 +304,42 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+    },
+    {
+      "id": "arm-newsroom-rss",
+      "firm": "Arm",
+      "series": "Arm Newsroom",
+      "type": "rss",
+      "url": "https://newsroom.arm.com/feed",
+      "officialPageUrl": "https://newsroom.arm.com/",
+      "status": "ok",
+      "itemCount": 2,
+      "filteredOut": 4,
+      "error": null
+    },
+    {
+      "id": "marvell-ir-rss",
+      "firm": "Marvell Technology",
+      "series": "Marvell Press Releases",
+      "type": "rss",
+      "url": "https://investor.marvell.com/news-events/press-releases/rss",
+      "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
+      "status": "ok",
+      "itemCount": 5,
+      "filteredOut": 5,
+      "error": null
+    },
+    {
+      "id": "intel-ir-rss",
+      "firm": "Intel",
+      "series": "Intel Press Releases",
+      "type": "rss",
+      "url": "https://www.intc.com/news-events/press-releases/rss",
+      "officialPageUrl": "https://www.intc.com/news-events/press-releases",
+      "status": "ok",
+      "itemCount": 3,
+      "filteredOut": 9,
+      "error": null
     },
     {
       "id": "microsoft-research-rss",
@@ -533,6 +560,409 @@
   ],
   "items": [
     {
+      "id": "hugging-face-86019dc1e37d",
+      "contentHash": "39d4932da7280aa752df12fa6369e154b4554e7ab46b420b340fcac23f29b699",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "google-cloud-c7175312e8ce",
+      "contentHash": "bf4498c637e94101e4e33dc5e73590abcce026de3e74e18ca8832a3dfe0c3b3c",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "financial",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+      "publishedAt": "2026-12-03T23:55:00.000Z",
+      "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hy…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-71c8e9975c9c",
+      "contentHash": "8ab12dc28042d73c48bd7a3d07e1b8883209bcfca2a76fadfbcb5ccf7db72b09",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "publishedAt": "2026-12-03T23:53:06.000Z",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "databricks-d67fa37e8d14",
+      "contentHash": "1e67f372fd3ad9f9a4f3a7876b46aecee689e98a83af0f317aef4ab1345a207b",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+      "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+      "publishedAt": "2026-12-03T23:47:00.000Z",
+      "summary": "Every data collaboration conversation gets to clean rooms sooner or later, in executive...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-32bc2fcc7e78",
+      "contentHash": "1ec772c61d0b5adb1c6d007a88911cdf60af9588b15ee0e868434515d35eac38",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "publishedAt": "2026-12-03T23:41:53.000Z",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "morgan-stanley-0cfadb42ed70",
+      "contentHash": "1f6312585f1bd35d0871a98e2d773abf8e31c220ef467a0d4e8fbf10d5cc2fe5",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "How Inflation and AI Could Shape Consumer Spending in 2027",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/dd900a2f-0e05-4291-94c3-c8d7b19025b6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-03T23:30:00.000Z",
+      "summary": "In this episode, recorded at the annual Morgan Stanley Global Consumer & Retail Conference, our analysts discuss how U.S. households and consumer companies are navigating an uncertain economy and where AI fits into the picture.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "databricks-5078c6e92810",
+      "contentHash": "ed1b508be151a1afa6397a9e93bf3cd8a9559aa2ae6f911d84043cd754d9300f",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Beyond the semantic model: composable metrics for AI agents",
+      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+      "publishedAt": "2026-12-03T21:17:56.000Z",
+      "summary": "Traditional semantic models bring together the tables, relationships, and metrics...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "databricks-d671c19fbbde",
+      "contentHash": "3d13ec4e3a879e9127393017de96c3188e251aa7a9fd643acad6000513caf060",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Build end-to-end ML workflows with Genie Code",
+      "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+      "publishedAt": "2026-12-03T19:20:07.000Z",
+      "summary": "Building a machine learning model is only one part of putting ML into production....",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-279a7cd9a9c8",
+      "contentHash": "83cf52db9ef2f97f178a2970a3adb2b2e068073b37bbfdc07f178b9ff6b2a09f",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "summary": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result.... NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result. The compiler maps those operations…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-19217f159dc3",
+      "contentHash": "613ed7d91fa729d4395a782fccfb42b85c4515c28fec8b8d08b5f81fe38398e5",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "publishedAt": "2026-12-03T17:56:44.000Z",
+      "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most... Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most advanced infrastructure in the data…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-cb3581c404f7",
+      "contentHash": "1e49fef8778de5a6cfbb23ec485ce9e11d2857f8737f309977716f5a5602c1ac",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "publishedAt": "2026-12-03T17:43:50.000Z",
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for appl…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "google-cloud-bd40a44dfd85",
+      "contentHash": "62e02f03c564efbb0dbb81160f1c65a655f10a9c61589f29ceafa4daccb23f8b",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "financial",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How state health agencies can tackle complex workflows with Gemini",
+      "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and specific software for analyzing grants and vendor financials with agents. While ea…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "google-cloud-cd4ad7e9605b",
+      "contentHash": "a4a5b4fa1f53abdda74ae2030dad0f906eed20916272ec58df87d5523b718d28",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "financial",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center p…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "google-cloud-f22f04e5e5cd",
+      "contentHash": "a2864fe121661464a2498e189bc83c7cddaee4969f027017f7a0e5191b6d06ab",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "financial",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "Do you have a workload that needs a lot of nodes, stat? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support tickets, engage with GKE engineering teams, a…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "google-cloud-e4b7275db856",
+      "contentHash": "82906d870c6cffde86394d10be2db7d48da8453bc40242a888f2efe3f29c1664",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "financial",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+      "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale, high-dimensional datasets, and pairing…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "databricks-d66de55ce907",
+      "contentHash": "f4b5a2bc885988c3a4860a08c1df731b5883b444ba310a004c198627c530b5b8",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
+      "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-d6e3d129b097",
+      "contentHash": "10b92d0cae06bd75894833583b95ee99af998875e47764f0da838b4be9e83491",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "publishedAt": "2026-12-03T16:00:33.000Z",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "hugging-face-08728de9a26f",
+      "contentHash": "a5d33478d07abe3d163aa1e44f5c9cc69709d983cafecff311777b449cb1112f",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "nvidia-b5b1bc9b63da",
+      "contentHash": "f8eb6d5426c7c33338caa41b3cd148364a3a17ba4168bf7496e529b6a4493b7f",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "summary": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and... As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and scene context. This post introduces an ext…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "databricks-90493a3ee3c2",
+      "contentHash": "ad96ef0d7d7bb8ac15de65f3ddace1c64523bf8a5134262b99ae2333aef78b37",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Efficient column updates: add and update columns 10x faster",
+      "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+      "publishedAt": "2026-12-03T14:54:50.000Z",
+      "summary": "Data scientists and researchers want to experiment with new data and models as quickly as possible. However...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "openai-340bf7fa0d84",
+      "contentHash": "0c779bf17e4c7deefb572278c5da56273bad6e1ee46b0ac98a248b3410787563",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "databricks-7394811d5566",
       "contentHash": "20f09e2b282aa9b4747c7bebfb9ff404efe91c399522f28453918152d918d8b5",
       "firm": "Databricks",
@@ -545,6 +975,25 @@
       "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "Coding agents have become a massive productivity multiplier for software engineering. At Databricks...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "databricks-9f71784c1bbd",
+      "contentHash": "57842c026fd36714ba2424fc377d9d2b4f598d3da2fc2686b233eb11f004726e",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "A data-driven approach to AI governance",
+      "url": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
+      "publishedAt": "2026-12-03T13:42:40.000Z",
+      "summary": "AI is now a resource every company has to manage, much like compute or energy. The...",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -619,6 +1068,44 @@
       "aiLayers": [
         "Datacenters",
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "openai-965a018fbac0",
+      "contentHash": "d3f4ca997b98fff229a70a8d3f65f1589eb68c913520ef115e55e97aa514d5c8",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "openai-a5a9f6077ed6",
+      "contentHash": "4be3461a3861bc6a7be0d500750b92fa2d9de37506f61b3104eed2f091a88dd9",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -844,6 +1331,26 @@
       "isAiRelated": true
     },
     {
+      "id": "amd-36b89712f701",
+      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+      "publishedAt": "2026-12-02T18:30:00.000Z",
+      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "nvidia-374655cb0b59",
       "contentHash": "4eb205dd57e198cfd208f70b31b073a02f750a63ef2d989cd93220327240f186",
       "firm": "NVIDIA",
@@ -943,7 +1450,7 @@
     },
     {
       "id": "google-cloud-f95f1a50f291",
-      "contentHash": "4121461b435094ed95b02c65048bd357f58469f4e4df97ac1c575c67b3fadf06",
+      "contentHash": "fdbf68f882cb516fbbcfec7cd096d4196625610f4f0dc0e04dd840c81d5a7d73",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -964,7 +1471,7 @@
     },
     {
       "id": "google-cloud-e4355b221504",
-      "contentHash": "3038ce825f79552c3bce5bbc94605a6d8601bc3a1eec07a912b3959ea164c445",
+      "contentHash": "6eb64f07eb1600c2e8a7c9b9dbebd58d62d60b05ea4bed21782d83d5e4611e98",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "financial",
@@ -1015,25 +1522,6 @@
       "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
       "publishedAt": "2026-12-02T17:00:00.000Z",
       "summary": "In early 2025, Flatiron Health bet the future of its flagship Panoramic research...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "hugging-face-4313066b92d2",
-      "contentHash": "8834adc016bb55d928bdbe273101e491cd14c6818e8ac8a27a1a9fe04932c3f6",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "publishedAt": "2026-12-02T15:59:23.000Z",
-      "summary": "",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -1350,25 +1838,6 @@
       "isAiRelated": true
     },
     {
-      "id": "databricks-3d7be6f93558",
-      "contentHash": "ee882f1d59f1abfc2018af665f41baaf37d1662ead346dcf6e6efc4daa7bb3e6",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "cellcentric gets more teams building dashboards with Databricks AI/BI",
-      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
-      "publishedAt": "2026-12-01T20:05:44.000Z",
-      "summary": "cellcentric develops, manufactures and sells hydrogen fuel cell systems for heavy-duty,...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "nvidia-91dda4afed27",
       "contentHash": "1d55791f54409efb4fcc70772642d4f5f704cc48af66c0133b1299acb2ef5f08",
       "firm": "NVIDIA",
@@ -1541,25 +2010,6 @@
       "isAiRelated": true
     },
     {
-      "id": "databricks-151b2c451e13",
-      "contentHash": "2d803be7aa501cbd07cd83cf1a7a9e6cd6e3dec118896536de4ee194ffd06638",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "Make your agents experts with Databricks Marketplace skills",
-      "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
-      "publishedAt": "2026-12-01T17:06:00.000Z",
-      "summary": "Agents are only as good as what they know. Today's models can write code and query...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "google-deepmind-f9e8e5d1bb82",
       "contentHash": "8eee2ee8154ccd9cb1daa0d6210c8d584aae3eb60fa92db8582673c86cc68357",
       "firm": "Google DeepMind",
@@ -1575,102 +2025,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "google-cloud-de7fe45ddbb4",
-      "contentHash": "1b359795863fa43c434c309b9d4fac090dd4347bfa7fd87cb8bb01d8ef05ea48",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
-      "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can turn raw files from Google Cloud Storage…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "google-cloud-83a7e718437b",
-      "contentHash": "0edc1d7024ad3737c4a83ce70c8d3cc1a5323c580dea866ecf36a7540d5b7c54",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
-      "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards, we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure that AI agents answer questions the same way your business does. We see that in…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "google-cloud-45c0c553977e",
-      "contentHash": "62ea09c4745b46a4ca36bae819beaf6428f4158cc7e0e2ebbc61149a2265fdda",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
-      "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "summary": "Since we first introduced AI.AGG() in Preview, data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the GA release, we also rolled out one of t…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "google-cloud-0523c3cba7c7",
-      "contentHash": "7350cedc531a5a28bb3b4dde43bd9e0f790e2a84361f5f96f497de2d35f905fb",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
-      "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final report once the case closes. This work falls on teams that are already stretched thin. Two new reports look at what happen…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "google-cloud-9d59b94f8604",
-      "contentHash": "a08361a410e20981c73629689e74bb15c2e4bdf59b4031bf2faeabe1cb4cda88",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
-      "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more important. We’re announcing the preview…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true
     },
@@ -1706,25 +2060,6 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "publishedAt": "2026-12-01T16:30:00.000Z",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "databricks-22c2e0739f3a",
-      "contentHash": "f7268c68f9fd2c8ce8b6644ef7e8fca62457354666779f7782050cbe03f33c97",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "summary": "Every sales organization wants AI agents that find the right buyers, write the right...",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -1787,25 +2122,6 @@
       "isAiRelated": true
     },
     {
-      "id": "databricks-0f1a2da311dc",
-      "contentHash": "ab02014820f3cefa3856ed66c4e2a5e2311eb5838d1b38a82a56052d03f5e3f5",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
-      "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
-      "publishedAt": "2026-12-01T12:30:00.000Z",
-      "summary": "1. Start with the developer's taskA developer asks a coding agent to update a data...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "nvidia-da39ae967c25",
       "contentHash": "9d0af82618b534e4837847a00330c01385e68e675e04bc7fda09ab38420c8d27",
       "firm": "NVIDIA",
@@ -1840,101 +2156,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-bdfec2fad889",
-      "contentHash": "62db858d638359567ac3b195cc5fb97eca24a9dea72a1683c90ba83919eed9a5",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "publishedAt": "2026-12-01T10:00:31.000Z",
-      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being d…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-5c3c1bc118fa",
-      "contentHash": "e636ec208551c20b798078545c88c52bd12815d5f510a1df1af00804497e6399",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "publishedAt": "2026-12-01T10:00:26.000Z",
-      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Strok…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-79d8f4e5fc78",
-      "contentHash": "7dc4abdd6d6556fdd5ac52c2649817abaebb0da1ab503d1eddb3e81986cd1340",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-      "publishedAt": "2026-12-01T10:00:08.000Z",
-      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-282cc9f257fa",
-      "contentHash": "d90d0ccb6446c294e1e360117140a3dde813923ff05090e8c6f8cf3413b6f129",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Blog",
-      "sourceId": "nvidia-blog-rss",
-      "contentType": "article",
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-      "publishedAt": "2026-12-01T10:00:05.000Z",
-      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creati…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "databricks-443fea5c7e87",
-      "contentHash": "42faec4386819dded01041632468b3f7bf8c5d58cdcdac01141e84fec3fa5e34",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "Databricks wins five 2026 AWS Partner of the Year awards",
-      "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
-      "publishedAt": "2026-12-01T03:00:00.000Z",
-      "summary": "Databricks, the Data and AI company, has been named a winner in five categories of...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
       ],
       "isAiRelated": true
     },
@@ -2066,44 +2287,6 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-22b7f8a4d4df",
-      "contentHash": "1fc01598474f3b067e56bd0e972be495188d7401022ab6e2ce75ecca386a5d6c",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is... Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is on a screen and act on that unders…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "databricks-20e5edff62ad",
-      "contentHash": "99fc88d5dee8d4a9c83448fa217abfb57b056be16eddc6a0eedd1f0f66765f6d",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse",
-      "url": "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security",
-      "publishedAt": "2026-11-30T16:30:00.000Z",
-      "summary": "We are excited to welcome Empirical Security to the Databricks Ventures portfolio...",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "github-6e4a9055c92f",
       "contentHash": "c85d37ac5bbb581a08df6d5ddc57af5840f89115c2d76cc2b6ecc1fe03b052dd",
       "firm": "GitHub",
@@ -2178,6 +2361,25 @@
       "isAiRelated": true
     },
     {
+      "id": "arm-221129363e36",
+      "contentHash": "38c2d5ea9b2e123f78d00a9bf680bf78f69cadf5907834455abe8e450b6aa67e",
+      "firm": "Arm",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Arm Newsroom",
+      "sourceId": "arm-newsroom-rss",
+      "contentType": "article",
+      "title": "Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem",
+      "url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
+      "publishedAt": "2026-11-30T09:30:00.000Z",
+      "summary": "Supported by growing adoption across silicon vendors, device manufacturers, and developers, the CPU and GPU technologies in CSS for Mobile 2 CPU are enabling faster on-device AI and more immersive mobile gaming experiences. The post Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem appeared first on Arm Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "openai-41fb5865985a",
       "contentHash": "0f96335d0abcdaf9b11c9dc94159a246d89e73d06f20fc82504c2ac96e88b220",
       "firm": "OpenAI",
@@ -2197,40 +2399,21 @@
       "isAiRelated": true
     },
     {
-      "id": "openai-7ad968a4c334",
-      "contentHash": "fce1250b1e5d365b894fe31cb53ef141a13e1b1c5f88ca1ad67f653f815445c7",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
+      "id": "amd-38e57b017572",
+      "contentHash": "de78878a85a9deec7ccb757f8b43ec503e9c5fd49bff2ee4a79501bad1952843",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
       "contentType": "article",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "summarySource": "rss",
+      "title": "Collecting Logs for the AMD Manageability Solution",
+      "url": "https://www.amd.com/en/blogs/2026/Collecting_Logs_for_the_AMD_Manageability_Solution.html",
+      "publishedAt": "2026-11-29T18:30:00.000Z",
+      "summary": "Where the AMD manageability logs live — AMS, ACMS, AMA, DASH CLI logs — and exactly what to collect and send with a support request.",
+      "summarySource": "html",
       "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "openai-82e4446a8c4b",
-      "contentHash": "5a0be2ca5fd477a33ab9e94da77b0dd5400519dcde60d2ecd7bca6680839e92a",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
+        "Chip Development"
       ],
       "isAiRelated": true
     },
@@ -2326,25 +2509,6 @@
       "isAiRelated": true
     },
     {
-      "id": "hugging-face-e46cde51c866",
-      "contentHash": "e6bcc86c01bcb3f945208e94c5a4e833ffc03ac54a5359e0b4fd9870e0fce176",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "publishedAt": "2026-11-26T11:37:17.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "morgan-stanley-8bc2206dbe1d",
       "contentHash": "e6fa0c9e8dafb6534d57e44f36bafe153910525b9cf6d046caa8118b4515378e",
       "firm": "Morgan Stanley",
@@ -2359,27 +2523,6 @@
       "summary": "Our Head of U.S. Thematic Research Michelle Weaver discusses how inflation and AI are affecting consumer spending this holiday season.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
-    },
-    {
-      "id": "nvidia-c86ac6aa98c1",
-      "contentHash": "9d1dcbac2e668b7d9f1cc83d6653bbd184638a9ca76dd8cdacd18ecc062e8977",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
-      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-      "publishedAt": "2026-11-25T19:30:00.000Z",
-      "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and... Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and NVIDIA Blackwell data center GPUs, Flash…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Datacenters",
-        "Compute"
-      ],
       "isAiRelated": true
     },
     {
@@ -2473,25 +2616,6 @@
       "isAiRelated": true
     },
     {
-      "id": "nvidia-41891fd616f7",
-      "contentHash": "6e1b903725a2435654a6e6efc6e9cfd1ca53ffae2fa75f7fea6fbb8d649fa1a8",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
-      "publishedAt": "2026-11-24T18:44:05.000Z",
-      "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world... Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world foundation model that generates vi…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "amd-d63430da7a4b",
       "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
       "firm": "AMD",
@@ -2507,6 +2631,25 @@
       "summarySource": "html",
       "aiLayers": [
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "arm-0f269cfd3769",
+      "contentHash": "1ee18144ced018affb9cde37657c151e98285f151125eab3b7e4d2d5817b4fe6",
+      "firm": "Arm",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Arm Newsroom",
+      "sourceId": "arm-newsroom-rss",
+      "contentType": "article",
+      "title": "Scaling physical AI: Five takeaways from Moor Insights & Strategy",
+      "url": "https://newsroom.arm.com/blog/scaling-physical-ai-moor-insights-strategy",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "summary": "A new Arm commissioned research explores how shared robotics capabilities, integrated compute, and industry collaboration can reduce engineering complexity and help scale physical AI. The post Scaling physical AI: Five takeaways from Moor Insights & Strategy appeared first on Arm Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -2540,25 +2683,6 @@
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "publishedAt": "2026-11-24T13:07:53.000Z",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true
-    },
-    {
-      "id": "openai-5e283d5f15f8",
-      "contentHash": "bad4182b79a1ed7fc00a6364024458588d6d6f6e2da7b7d566e8577e0e9b57e6",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "publishedAt": "2026-11-24T13:00:00.000Z",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -3368,6 +3492,26 @@
       "isAiRelated": true
     },
     {
+      "id": "marvell-technology-466155f25a70",
+      "contentHash": "f6db4e42bd47d1d47b772fb2a1ca1707bc8e98579c9f182fb3aadbf0b4226e39",
+      "firm": "Marvell Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Marvell Press Releases",
+      "sourceId": "marvell-ir-rss",
+      "contentType": "press",
+      "title": "Marvell and Penguin Solutions Collaborate to Address Data Center AI Memory and Accelerate Inference at Scale",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1044/marvell-and-penguin-solutions-collaborate-to-address-data-center-ai-memory-and-accelerate-inference-at-scale",
+      "publishedAt": "2026-11-16T14:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "j-p-morgan-399ddec50c99",
       "contentHash": "531bad0638641706d5a6b7eaae1e09f2edfa4cdbbc4c2fa4154b3b6332005a16",
       "firm": "J.P. Morgan",
@@ -3403,6 +3547,25 @@
         "Chip Development",
         "Compute",
         "Power"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "marvell-technology-9d8d0ec00142",
+      "contentHash": "ae18bcb487c073544284f1afa3c6c47715f0b5d9a09df83768f7a9edd3276931",
+      "firm": "Marvell Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Marvell Press Releases",
+      "sourceId": "marvell-ir-rss",
+      "contentType": "press",
+      "title": "Marvell Scales Connectivity to Address AI Infrastructure's Next Bottleneck at Supercomputing 2026",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1043/marvell-scales-connectivity-to-address-ai-infrastructures-next-bottleneck-at-supercomputing-2026",
+      "publishedAt": "2026-11-13T14:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -3498,6 +3661,25 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "intel-6da7b70421f6",
+      "contentHash": "f141848cc22d3f02f8140802422983ba0c05c32cdc87dba0ea25a8add7cbf952",
+      "firm": "Intel",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Intel Press Releases",
+      "sourceId": "intel-ir-rss",
+      "contentType": "press",
+      "title": "Intel, RadixArk Collaborate to Advance Open AI Inference on Intel Platforms",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1787/intel-radixark-collaborate-to-advance-open-ai-inference-on",
+      "publishedAt": "2026-11-12T20:30:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -4232,25 +4414,6 @@
       "isAiRelated": true
     },
     {
-      "id": "morgan-stanley-be80dbc216ef",
-      "contentHash": "8774f0109033a106d870df405328c9b2df8bb98dac5285cfe0484de76c76b271",
-      "firm": "Morgan Stanley",
-      "firmType": "Investment Bank",
-      "category": "financial",
-      "series": "Thoughts on the Market",
-      "sourceId": "ms-thoughts-rss",
-      "contentType": "podcast",
-      "title": "How Digital Assets Are Rewiring Financial Markets",
-      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/a1d9d29a-a423-4891-847d-5334c306b074.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
-      "publishedAt": "2026-10-29T21:00:00.000Z",
-      "summary": "Our Head of Digital Asset Strategy Amy Oldenburg joins Global Digital Asset Strategist Felix Stratmann discuss how tokenization, regulation, and the convergence of traditional and digital finance could reshape global markets.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Power"
-      ],
-      "isAiRelated": true
-    },
-    {
       "id": "microsoft-292ae8313360",
       "contentHash": "5e311a322aa8be9d7068f66928d7fa8622cacfae905a86356b16a9226727229e",
       "firm": "Microsoft",
@@ -4342,6 +4505,25 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "intel-32d318016a94",
+      "contentHash": "0ad3ec2525d6f54a365f1eb972dbac622bc93c2e4c10e2601d881855abef6133",
+      "firm": "Intel",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Intel Press Releases",
+      "sourceId": "intel-ir-rss",
+      "contentType": "press",
+      "title": "Intel and Oracle Plan Expanded Collaboration to Support Enterprise and Agentic AI on Oracle Cloud Infrastructure",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1785/intel-and-oracle-plan-expanded-collaboration-to-support",
+      "publishedAt": "2026-10-27T16:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -4622,6 +4804,25 @@
       "isAiRelated": false
     },
     {
+      "id": "marvell-technology-6735a7ec8672",
+      "contentHash": "dcbb655c6ddf10d88e47eb7487e33853448e679a15e111548276e4fe69c53c51",
+      "firm": "Marvell Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Marvell Press Releases",
+      "sourceId": "marvell-ir-rss",
+      "contentType": "press",
+      "title": "Marvell, Microsoft and Oracle Establish OCP Working Group to Standardize Data Center Hardware Security",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1038/marvell-microsoft-and-oracle-establish-ocp-working-group-to-standardize-data-center-hardware-security",
+      "publishedAt": "2026-10-13T13:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "broadcom-2a3160eca696",
       "contentHash": "8d2326191d67cffed93bbb7e7860aa95a0906771492141a421e4d625d0fd4632",
       "firm": "Broadcom",
@@ -4657,6 +4858,25 @@
       "aiLayers": [
         "Datacenters",
         "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "marvell-technology-3a6120257c5e",
+      "contentHash": "37ac62632a2177fdb58aeeba33b5faf0673dcf238a433a7b1e5de9bfd4d20cb3",
+      "firm": "Marvell Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Marvell Press Releases",
+      "sourceId": "marvell-ir-rss",
+      "contentType": "press",
+      "title": "ADDING and REPLACING Marvell Unveils Second-generation Structera X, Industry-first Six-channel CXL 3.2 Memory Expanders for AI Inference",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1037/adding-and-replacing-marvell-unveils-second-generation-structera-x-industry-first-six-channel-cxl-3-2-memory-expanders-for-ai-inference",
+      "publishedAt": "2026-10-12T13:05:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true
     },
@@ -4732,6 +4952,25 @@
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true
+    },
+    {
+      "id": "marvell-technology-e174afb939fe",
+      "contentHash": "951e574426a522610bd39b47d74724918c715a80dc68c751bc623997ec5325da",
+      "firm": "Marvell Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Marvell Press Releases",
+      "sourceId": "marvell-ir-rss",
+      "contentType": "press",
+      "title": "Marvell to Showcase Open AI Infrastructure Solutions at OCP Global Summit 2026",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1036/marvell-to-showcase-open-ai-infrastructure-solutions-at-ocp-global-summit-2026",
+      "publishedAt": "2026-10-08T13:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
         "Compute"
       ],
       "isAiRelated": true
@@ -5037,6 +5276,25 @@
       "isAiRelated": false
     },
     {
+      "id": "intel-0f1f152ce746",
+      "contentHash": "c6c5ccf0cdad327efae1420089e155898c1ed2aa746fd9f28f90f34d6edb4b06",
+      "firm": "Intel",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Intel Press Releases",
+      "sourceId": "intel-ir-rss",
+      "contentType": "press",
+      "title": "Intel Foundry and ASML Collaborate to Accelerate Industry Readiness for High NA EUV",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1781/intel-foundry-and-asml-collaborate-to-accelerate-industry",
+      "publishedAt": "2026-09-08T06:03:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true
+    },
+    {
       "id": "blackrock-df8837c8a93e",
       "contentHash": "f9719730cb25affaaa4a39f5fd8d592d566db604beda9e45e0c9a136c13e4232",
       "firm": "BlackRock",
@@ -5089,6 +5347,23 @@
       "aiLayers": [
         "Chip Development"
       ],
+      "isAiRelated": true
+    },
+    {
+      "id": "google-4d0e10683625",
+      "contentHash": "a458e842a1aa3b7819a35dc3167331722f9e8f6f5aff2390d7efad67cabe1d16",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "publishedAt": null,
+      "summary": "December 3, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
       "isAiRelated": true
     },
     {
@@ -5277,23 +5552,6 @@
       "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": true
-    },
-    {
-      "id": "google-81512b31432c",
-      "contentHash": "8dcdc4c1a6058056417b2122a9b5cf3c962f9af7935161bff077159087c544c7",
-      "firm": "Google",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Google Research Blog",
-      "sourceId": "google-research-html",
-      "contentType": "article",
-      "title": "Bringing foundational models to the front lines of TB screening",
-      "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
-      "publishedAt": null,
-      "summary": "October 23, 2026",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": false
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
