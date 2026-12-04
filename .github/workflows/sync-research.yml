@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -28,6 +32,7 @@ jobs:
       - name: Sync official research feeds
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SEC_IDENTITY: ${{ secrets.SEC_IDENTITY }}
         run: |
           if [ -n "$GEMINI_API_KEY" ]; then
             npm run sync:ai
@@ -50,5 +55,6 @@ jobs:
             echo "No new research items to commit."
           else
             git commit -m "chore(data): daily official research sync"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
             git push
           fi

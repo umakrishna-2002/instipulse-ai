@@ -21,8 +21,22 @@ const ENABLE_SUMMARIZE = process.argv.includes("--summarize");
 
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
-const SEC_USER_AGENT =
-  "InstitutionalResearchTracker/1.0 (contact@institutional-research.org)";
+const SEC_FALLBACK_IDENTITY = "AI-Economy-Wire/1.0 (set SEC_IDENTITY env)";
+let secFallbackWarned = false;
+
+/**
+ * SEC EDGAR requires a real "Name email@domain" identity. Resolved at request time
+ * (after .env is loaded) from SEC_IDENTITY, with a clean, clearly-labelled fallback.
+ */
+function getSecUserAgent(env = process.env) {
+  const identity = String(env.SEC_IDENTITY || "").trim();
+  if (identity) return identity;
+  if (!secFallbackWarned && env === process.env) {
+    secFallbackWarned = true;
+    console.warn("[SEC] SEC_IDENTITY not set; using fallback identity (may be rate-limited).");
+  }
+  return SEC_FALLBACK_IDENTITY;
+}
 
 /**
  * Minimal zero-dependency .env loader (does not overwrite existing env vars).
@@ -74,6 +88,7 @@ const SOURCES = [
     series: "Weekly Market Recap",
     contentType: "briefing",
     type: "html",
+    latestOnly: true,
     url: "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
     parser: parseJpmWeeklyRecap,
   },
@@ -104,6 +119,7 @@ const SOURCES = [
     series: "Weekly Commentary",
     contentType: "briefing",
     type: "html",
+    latestOnly: true,
     url: "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
     parser: parseBlackRockWeekly,
   },
@@ -172,9 +188,10 @@ const SOURCES = [
     firm: "Blackstone",
     firmType: "Private Equity",
     series: "SEC Filings (BX 8-K)",
+    companyName: "Blackstone Inc.",
+    ticker: "BX",
     contentType: "filing",
     type: "sec_json",
-    userAgent: SEC_USER_AGENT,
     url: "https://data.sec.gov/submissions/CIK0001393818.json",
     officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001393818",
   },
@@ -448,11 +465,12 @@ const SOURCES = [
     firm: "Digital Realty",
     firmType: "Infrastructure & Datacenters",
     series: "SEC Filings (DLR 8-K)",
+    companyName: "Digital Realty Trust, Inc.",
+    ticker: "DLR",
     contentType: "filing",
     type: "sec_json",
     maxItems: 10,
     defaultLayers: ["Datacenters"],
-    userAgent: SEC_USER_AGENT,
     url: "https://data.sec.gov/submissions/CIK0001297996.json",
     officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001297996",
   },
@@ -461,11 +479,12 @@ const SOURCES = [
     firm: "Vertiv",
     firmType: "Infrastructure & Datacenters",
     series: "SEC Filings (VRT 8-K)",
+    companyName: "Vertiv Holdings Co",
+    ticker: "VRT",
     contentType: "filing",
     type: "sec_json",
     maxItems: 10,
     defaultLayers: ["Datacenters", "Power"],
-    userAgent: SEC_USER_AGENT,
     url: "https://data.sec.gov/submissions/CIK0001674101.json",
     officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001674101",
   },
@@ -474,11 +493,12 @@ const SOURCES = [
     firm: "Constellation Energy",
     firmType: "Infrastructure & Datacenters",
     series: "SEC Filings (CEG 8-K)",
+    companyName: "Constellation Energy Corp.",
+    ticker: "CEG",
     contentType: "filing",
     type: "sec_json",
     maxItems: 10,
     defaultLayers: ["Power"],
-    userAgent: SEC_USER_AGENT,
     url: "https://data.sec.gov/submissions/CIK0001868275.json",
     officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001868275",
   },
@@ -570,10 +590,11 @@ const SOURCES = [
     firm: "Palantir",
     firmType: "Applications",
     series: "SEC Filings (PLTR 8-K)",
+    companyName: "Palantir Technologies Inc.",
+    ticker: "PLTR",
     contentType: "filing",
     type: "sec_json",
     maxItems: 10,
-    userAgent: SEC_USER_AGENT,
     url: "https://data.sec.gov/submissions/CIK0001321655.json",
     officialPageUrl: "https://www.sec.gov/edgar/browse/?CIK=0001321655",
   },
@@ -752,11 +773,40 @@ function cleanText(raw, maxLen = 360) {
   return `${stripped.slice(0, maxLen - 1).trimEnd()}…`;
 }
 
-function toIsoDate(value) {
-  if (!value) return null;
-  const parsed = new Date(value);
-  if (Number.isNaN(parsed.getTime())) return null;
+const MAX_FUTURE_MS = 2 * 24 * 60 * 60 * 1000;
+
+/**
+ * Parse a date only when it is unambiguous: Date objects / timestamps, or strings
+ * that contain an explicit 4-digit year. Year-less strings like "Nov 3" (which V8
+ * parses as 2001) or "5 min read" return null (= unknown).
+ */
+function toIsoDate(value, now = Date.now()) {
+  if (value === null || value === undefined || value === "") return null;
+  let parsed;
+  if (value instanceof Date || typeof value === "number") {
+    parsed = new Date(value);
+  } else {
+    const str = String(value).trim();
+    if (!/\b(?:19|20)\d{2}\b/.test(str)) return null;
+    parsed = new Date(str);
+  }
+  const ts = parsed.getTime();
+  if (Number.isNaN(ts)) return null;
+  if (ts > now + MAX_FUTURE_MS) return null;
   return parsed.toISOString();
+}
+
+function dedupeByUrl(items) {
+  const seen = new Set();
+  const out = [];
+  for (const item of items) {
+    if (!item?.url) continue;
+    const key = normalizeUrlKey(item.url);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
+  }
+  return out;
 }
 
 function resolveUrl(href, baseUrl) {
@@ -810,7 +860,11 @@ async function fetchWithTimeout(url, customUserAgent) {
 /**
  * Extract JSON-LD articles/news if embedded in the HTML page.
  */
+const JSON_LD_ARTICLE_TYPES =
+  /\b(?:Article|NewsArticle|Report|BlogPosting|TechArticle|ScholarlyArticle)\b/i;
+
 function extractJsonLdItems($, baseUrl) {
+  const pageKey = normalizeUrlKey(String(baseUrl || ""));
   const results = [];
   $('script[type="application/ld+json"]').each((_, el) => {
     try {
@@ -825,13 +879,13 @@ function extractJsonLdItems($, baseUrl) {
         const type = Array.isArray(node["@type"])
           ? node["@type"].join(",")
           : String(node["@type"] || "");
-        if (/Article|NewsArticle|Report|BlogPosting|WebPage/i.test(type)) {
+        if (JSON_LD_ARTICLE_TYPES.test(type)) {
           const title = cleanText(node.headline || node.name, 200);
           const url = resolveUrl(
             node.url || node.mainEntityOfPage?.["@id"] || baseUrl,
             baseUrl
           );
-          if (title && title.length > 10 && url) {
+          if (title && title.length > 10 && url && normalizeUrlKey(url) !== pageKey) {
             const summary = cleanText(node.description || "");
             results.push({
               title,
@@ -1396,18 +1450,32 @@ async function fetchRssSource(source, rssParser) {
 async function fetchHtmlSource(source) {
   const html = await fetchWithTimeout(source.url, source.userAgent);
   const parsed = source.parser(html, source);
-  return parsed.slice(0, MAX_ITEMS_PER_SOURCE);
+  return dedupeByUrl(parsed).slice(0, source.maxItems || MAX_ITEMS_PER_SOURCE);
+}
+
+function cikFromUrl(url) {
+  const match = /CIK(\d{1,10})\.json/i.exec(String(url || ""));
+  return match ? match[1] : "";
 }
 
 async function fetchSecJsonSource(source) {
-  const raw = await fetchWithTimeout(source.url, source.userAgent);
-  const data = JSON.parse(raw);
+  const raw = await fetchWithTimeout(source.url, getSecUserAgent());
+  return buildSecItems(JSON.parse(raw), source);
+}
+
+function buildSecItems(data, source) {
   const recent = data?.filings?.recent;
   if (!recent || !Array.isArray(recent.form)) return [];
 
-  const cikNumeric = String(Number(data.cik || "1393818"));
+  const cikNumeric = Number(data.cik || cikFromUrl(source.url));
+  if (!Number.isFinite(cikNumeric) || cikNumeric <= 0) {
+    throw new Error(`Missing CIK for SEC source ${source.id}`);
+  }
+  const companyName = source.companyName || source.firm;
+  const tickerTag = source.ticker ? ` (${source.ticker})` : "";
+  const limit = source.maxItems || MAX_ITEMS_PER_SOURCE;
   const items = [];
-  for (let i = 0; i < recent.form.length && items.length < 15; i += 1) {
+  for (let i = 0; i < recent.form.length && items.length < limit; i += 1) {
     const form = recent.form[i];
     if (form !== "8-K" && form !== "10-Q" && form !== "10-K") continue;
     const accession = recent.accessionNumber?.[i];
@@ -1423,8 +1491,8 @@ async function fetchSecJsonSource(source) {
       Array.isArray(itemsCode) && itemsCode.length > 0
         ? `Items ${itemsCode.join(", ")}`
         : desc || "Current Report";
-    const title = `Blackstone Inc. (BX) Form ${form} — ${itemLabel}`;
-    const summary = `Official SEC EDGAR filing (${form}) filed by Blackstone Inc. on ${filingDate}. Accession: ${accession}.`;
+    const title = `${companyName}${tickerTag} Form ${form} — ${itemLabel}`;
+    const summary = `Official SEC EDGAR filing (${form}) filed by ${companyName} on ${filingDate}. Accession: ${accession}.`;
 
     items.push({
       title,
@@ -1452,7 +1520,7 @@ async function loadSummaryCache() {
 async function summarizeWithGemini(item, fullText, apiKey, model) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model
-  )}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  )}:generateContent`;
 
   const prompt = [
     "You are an institutional financial research editor.",
@@ -1470,7 +1538,7 @@ async function summarizeWithGemini(item, fullText, apiKey, model) {
     const res = await fetch(endpoint, {
       method: "POST",
       signal: controller.signal,
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: {
@@ -1482,7 +1550,8 @@ async function summarizeWithGemini(item, fullText, apiKey, model) {
 
     if (!res.ok) {
       const errBody = await res.text().catch(() => "");
-      throw new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 160)}`);
+      const safeBody = errBody.split(apiKey).join("[redacted]").slice(0, 160);
+      throw new Error(`Gemini HTTP ${res.status}: ${safeBody}`);
     }
 
     const json = await res.json();
@@ -1511,10 +1580,18 @@ async function fetchRawSourceItems(source, rssParser) {
   return fetchHtmlSource(source);
 }
 
+const CATEGORY_BY_FIRM_TYPE = {
+  "Asset Manager": "financial",
+  "Investment Bank": "financial",
+  "Private Equity": "financial",
+  "Chip & Infra Builders": "chip_builders",
+  "Cloud & AI Labs": "cloud_labs",
+  "Infrastructure & Datacenters": "infrastructure",
+  Applications: "applications",
+};
+
 function getCategoryForFirmType(firmType) {
-  if (firmType === "Chip & Infra Builders") return "chip_builders";
-  if (firmType === "Cloud & AI Labs") return "cloud_labs";
-  return "financial";
+  return CATEGORY_BY_FIRM_TYPE[firmType] || "other";
 }
 
 function buildNormalizedArticle(source, item, classification, summaryCache) {
@@ -1720,11 +1797,7 @@ async function runGeminiSummarization(allItems, fullTextById, summaryCache) {
 
   if (geminiSummarizedNow > 0) {
     await fs.mkdir(DATA_DIR, { recursive: true });
-    await fs.writeFile(
-      CACHE_FILE,
-      JSON.stringify(summaryCache, null, 2),
-      "utf8"
-    );
+    await writeJsonAtomic(CACHE_FILE, summaryCache);
   }
   console.log(
     `[--summarize] Done: ${geminiSummarizedNow} newly summarized, ${geminiCacheHits} reused from SHA-256 cache.`
@@ -1734,8 +1807,10 @@ async function runGeminiSummarization(allItems, fullTextById, summaryCache) {
 function pruneOldArticles(items, now = new Date(), retentionDays = RETENTION_DAYS) {
   const cutoffMs = now.getTime() - retentionDays * 24 * 60 * 60 * 1000;
   return items.filter((item) => {
-    if (!item.publishedAt) return true;
-    const ts = new Date(item.publishedAt).getTime();
+    // Undated items (publishedAt = unknown) age out by when we first saw them.
+    const ref = item.publishedAt || item.firstSeenAt;
+    if (!ref) return true;
+    const ts = new Date(ref).getTime();
     if (Number.isNaN(ts)) return true;
     return ts >= cutoffMs;
   });
@@ -1760,7 +1835,73 @@ function compareArticlesByDate(a, b) {
   }
   if (a.publishedAt) return -1;
   if (b.publishedAt) return 1;
+  const seenDiff = new Date(b.firstSeenAt || 0) - new Date(a.firstSeenAt || 0);
+  if (seenDiff) return seenDiff;
   return a.firm.localeCompare(b.firm);
+}
+
+async function writeJsonAtomic(file, data) {
+  const tmp = `${file}.${process.pid}.tmp`;
+  await fs.writeFile(tmp, JSON.stringify(data, null, 2), "utf8");
+  try {
+    await fs.rename(tmp, file);
+  } catch (err) {
+    await fs.rm(tmp, { force: true });
+    throw err;
+  }
+}
+
+async function loadPreviousArticles(file = OUTPUT_FILE) {
+  try {
+    const data = JSON.parse(await fs.readFile(file, "utf8"));
+    return Array.isArray(data.items) ? data.items : [];
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Merge freshly fetched items with previously stored history.
+ * - Fresh items win (by id, then by normalized URL) and inherit firstSeenAt.
+ * - Previous items are kept for every still-configured source, except
+ *   latestOnly sources that fetched successfully this run (only the newest issue stays).
+ */
+function mergeWithHistory(freshItems, previousItems, sourceStatus, sources = SOURCES, now = new Date()) {
+  const nowIso = now.toISOString();
+  const configured = new Map(sources.map((s) => [s.id, s]));
+  const okIds = new Set(sourceStatus.filter((s) => s.status === "ok").map((s) => s.id));
+  const prevById = new Map(previousItems.map((p) => [p.id, p]));
+
+  const seenIds = new Set();
+  const seenUrls = new Set();
+  const merged = [];
+  const add = (item) => {
+    const urlKey = item.url ? normalizeUrlKey(item.url) : null;
+    if (seenIds.has(item.id) || (urlKey && seenUrls.has(urlKey))) return;
+    seenIds.add(item.id);
+    if (urlKey) seenUrls.add(urlKey);
+    merged.push(item);
+  };
+
+  for (const item of freshItems) {
+    add({ ...item, firstSeenAt: prevById.get(item.id)?.firstSeenAt || nowIso });
+  }
+
+  let retained = 0;
+  for (const prev of previousItems) {
+    const source = configured.get(prev.sourceId);
+    if (!source) continue;
+    if (source.latestOnly && okIds.has(source.id)) continue;
+    const before = merged.length;
+    add({
+      ...prev,
+      category: getCategoryForFirmType(source.firmType),
+      firstSeenAt: prev.firstSeenAt || prev.publishedAt || nowIso,
+    });
+    if (merged.length > before) retained += 1;
+  }
+
+  return { items: merged, retainedCount: retained };
 }
 
 function computeSummaryStats(allItems) {
@@ -1792,6 +1933,7 @@ function computeSummaryStats(allItems) {
 async function main() {
   await loadDotEnv();
   const summaryCache = await loadSummaryCache();
+  const previousItems = await loadPreviousArticles();
   const rssParser = new Parser();
 
   console.log(`Syncing ${SOURCES.length} official sources...`);
@@ -1800,18 +1942,31 @@ async function main() {
     SOURCES.map((source) => syncSource(source, rssParser, summaryCache))
   );
 
-  const { sourceStatus, allItems: mergedItems, fullTextById } = mergeSourceResults(results);
+  const { sourceStatus, allItems: freshItems, fullTextById } = mergeSourceResults(results);
+
+  // Guard on *fresh* items so retained history can't mask a broken sync.
+  if (freshItems.length < MIN_TOTAL_ITEMS) {
+    throw new Error(
+      `Health guard failed: fetched ${freshItems.length} fresh items (minimum required: ${MIN_TOTAL_ITEMS}). Refusing to overwrite ${OUTPUT_FILE}.`
+    );
+  }
+
+  const { items: mergedItems } = mergeWithHistory(freshItems, previousItems, sourceStatus);
   const allItems = pruneOldArticles(mergedItems);
   const prunedCount = mergedItems.length - allItems.length;
   if (prunedCount > 0) {
     console.log(`\nPruned ${prunedCount} articles older than ${RETENTION_DAYS} days.`);
   }
-
-  if (allItems.length < MIN_TOTAL_ITEMS) {
-    throw new Error(
-      `Health guard failed: collected ${allItems.length} items (minimum required: ${MIN_TOTAL_ITEMS}). Refusing to overwrite ${OUTPUT_FILE}.`
-    );
+  const retainedBySource = new Map();
+  const freshIds = new Set(freshItems.map((i) => i.id));
+  for (const item of allItems) {
+    if (!freshIds.has(item.id)) {
+      retainedBySource.set(item.sourceId, (retainedBySource.get(item.sourceId) || 0) + 1);
+    }
   }
+  for (const s of sourceStatus) s.retainedCount = retainedBySource.get(s.id) || 0;
+  const retainedTotal = [...retainedBySource.values()].reduce((a, b) => a + b, 0);
+  console.log(`Kept ${allItems.length - retainedTotal} fresh + ${retainedTotal} retained historical items.`);
 
   // Optional Gemini summarization step (--summarize) with SHA-256 caching
   if (ENABLE_SUMMARIZE) {
@@ -1838,8 +1993,8 @@ async function main() {
   };
 
   await fs.mkdir(DATA_DIR, { recursive: true });
-  await fs.writeFile(OUTPUT_FILE, JSON.stringify(payload, null, 2), "utf8");
-  await fs.writeFile(STATUS_FILE, JSON.stringify(statusPayload, null, 2), "utf8");
+  await writeJsonAtomic(OUTPUT_FILE, payload);
+  await writeJsonAtomic(STATUS_FILE, statusPayload);
 
   console.log(`\nWrote ${allItems.length} total items to ${OUTPUT_FILE}`);
   console.log(`Wrote sync status to ${STATUS_FILE}`);
@@ -1860,6 +2015,13 @@ export {
   pruneOldArticles,
   computeMomentumPercentages,
   getCategoryForFirmType,
+  toIsoDate,
+  dedupeByUrl,
+  extractJsonLdItems,
+  buildSecItems,
+  mergeWithHistory,
+  getSecUserAgent,
+  writeJsonAtomic,
 };
 
 const isDirectRun =

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:20:26.112Z",
+  "generatedAt": "2026-12-04T11:22:02.805Z",
   "summary": {
     "totalItems": 269,
     "aiRelatedCount": 231,
@@ -51,7 +51,8 @@
       "status": "ok",
       "itemCount": 25,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "jpm-weekly-recap-html",
@@ -63,7 +64,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "ms-thoughts-rss",
@@ -75,7 +77,8 @@
       "status": "ok",
       "itemCount": 25,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "ms-ideas-html",
@@ -87,7 +90,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackrock-weekly-html",
@@ -99,7 +103,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackrock-bii-html",
@@ -111,7 +116,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "fidelity-outlook-2027-html",
@@ -123,7 +129,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 1,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "fidelity-ai-boom-html",
@@ -135,7 +142,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "fidelity-insights-hub-html",
@@ -147,7 +155,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 24,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackstone-podcast-rss",
@@ -159,7 +168,8 @@
       "status": "ok",
       "itemCount": 4,
       "filteredOut": 9,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackstone-sec-edgar",
@@ -169,9 +179,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001393818.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001393818",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 25,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackstone-insights-html",
@@ -183,7 +194,8 @@
       "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden"
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 0
     },
     {
       "id": "blackstone-press-html",
@@ -195,7 +207,8 @@
       "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden"
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 0
     },
     {
       "id": "nvidia-blog-rss",
@@ -207,7 +220,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "nvidia-dev-rss",
@@ -219,7 +233,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "amd-ir-rss",
@@ -231,7 +246,8 @@
       "status": "ok",
       "itemCount": 9,
       "filteredOut": 1,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "amd-tech-articles-html",
@@ -243,7 +259,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "amd-blogs-html",
@@ -253,9 +270,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 8,
       "filteredOut": 2,
-      "error": null
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ir-rss",
@@ -267,7 +285,8 @@
       "status": "ok",
       "itemCount": 9,
       "filteredOut": 1,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -279,7 +298,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "micron-ir-rss",
@@ -291,7 +311,8 @@
       "status": "ok",
       "itemCount": 7,
       "filteredOut": 3,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "micron-blog-html",
@@ -303,7 +324,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "arm-newsroom-rss",
@@ -315,7 +337,8 @@
       "status": "ok",
       "itemCount": 2,
       "filteredOut": 4,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "marvell-ir-rss",
@@ -327,7 +350,8 @@
       "status": "ok",
       "itemCount": 5,
       "filteredOut": 5,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "intel-ir-rss",
@@ -339,7 +363,8 @@
       "status": "ok",
       "itemCount": 3,
       "filteredOut": 9,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "microsoft-research-rss",
@@ -351,7 +376,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "google-research-html",
@@ -363,7 +389,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "aws-ml-rss",
@@ -375,7 +402,8 @@
       "status": "ok",
       "itemCount": 15,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "aws-infra-rss",
@@ -387,7 +415,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "azure-blog-rss",
@@ -399,7 +428,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "google-cloud-rss",
@@ -411,7 +441,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "equinix-blog-rss",
@@ -423,7 +454,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -433,9 +465,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001297996.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001297996",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "vertiv-sec-edgar",
@@ -445,9 +478,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001674101.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001674101",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "constellation-sec-edgar",
@@ -457,9 +491,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001868275.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001868275",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "openai-news-rss",
@@ -471,7 +506,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "deepmind-blog-rss",
@@ -483,7 +519,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "huggingface-blog-rss",
@@ -495,7 +532,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "databricks-blog-rss",
@@ -507,7 +545,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "github-blog-rss",
@@ -519,7 +558,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "salesforce-news-rss",
@@ -531,7 +571,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "palantir-blog-rss",
@@ -543,7 +584,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "palantir-sec-edgar",
@@ -553,9 +595,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001321655.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001321655",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     }
   ]
 }

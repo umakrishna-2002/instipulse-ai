@@ -13,7 +13,15 @@ import {
   pruneOldArticles,
   mergeSourceResults,
   computeMomentumPercentages,
+  getCategoryForFirmType,
+  toIsoDate,
+  dedupeByUrl,
+  extractJsonLdItems,
+  buildSecItems,
+  mergeWithHistory,
+  getSecUserAgent,
 } from "../scripts/sync.mjs";
+import * as cheerio from "cheerio";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ARTICLES_PATH = path.resolve(__dirname, "..", "data", "articles.json");
@@ -118,19 +126,20 @@ describe("AI 4-layer classification", () => {
 });
 
 describe("90-day pruning & URL deduplication", () => {
-  it("prunes articles older than 90 days while keeping recent and undated items", () => {
+  it("prunes by publishedAt, and ages out undated items by firstSeenAt", () => {
     const now = new Date("2026-12-02T00:00:00.000Z");
     const items = [
       { id: "recent", publishedAt: "2026-11-15T00:00:00.000Z" },
       { id: "boundary", publishedAt: "2026-09-03T00:00:00.000Z" },
       { id: "old", publishedAt: "2026-08-01T00:00:00.000Z" },
-      { id: "undated", publishedAt: null },
+      { id: "undated-new", publishedAt: null, firstSeenAt: "2026-11-30T00:00:00.000Z" },
+      { id: "undated-old", publishedAt: null, firstSeenAt: "2026-07-01T00:00:00.000Z" },
     ];
 
     const kept = pruneOldArticles(items, now, RETENTION_DAYS);
     assert.deepEqual(
       kept.map((i) => i.id),
-      ["recent", "boundary", "undated"]
+      ["recent", "boundary", "undated-new"]
     );
   });
 
@@ -211,6 +220,10 @@ describe("data/articles.json schema validity", () => {
       for (const layer of item.aiLayers) {
         assert.ok(validLayers.has(layer), `Unexpected AI layer: ${layer}`);
       }
+      if (item.contentType === "filing" && item.firm !== "Blackstone") {
+        assert.ok(!/Blackstone/.test(item.title), `Mislabeled filing: ${item.firm} — ${item.title}`);
+      }
+      assert.equal(typeof item.firstSeenAt, "string", `Missing firstSeenAt: ${item.title}`);
       if (item.publishedAt) {
         const ts = Date.parse(item.publishedAt);
         assert.ok(!Number.isNaN(ts), `Invalid publishedAt: ${item.publishedAt}`);
@@ -220,5 +233,161 @@ describe("data/articles.json schema validity", () => {
         );
       }
     }
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Pipeline fixes (#1–#5)
+// ---------------------------------------------------------------------------
+
+const VRT_SOURCE = SOURCES.find((s) => s.id === "vertiv-sec-edgar");
+
+function fakeSecData(n, cik = 1674101) {
+  const arr = (fn) => Array.from({ length: n }, (_, i) => fn(i));
+  return {
+    cik: String(cik),
+    filings: {
+      recent: {
+        form: arr(() => "8-K"),
+        accessionNumber: arr((i) => `0001-26-${String(i).padStart(6, "0")}`),
+        primaryDocument: arr((i) => `doc${i}.htm`),
+        filingDate: arr(() => "2026-11-20"),
+        primaryDocDescription: arr(() => "8-K"),
+        items: arr(() => ""),
+      },
+    },
+  };
+}
+
+describe("SEC filings use each source's own identity", () => {
+  it("labels Vertiv filings as Vertiv (VRT), never Blackstone, and respects maxItems", () => {
+    const items = buildSecItems(fakeSecData(20), VRT_SOURCE);
+    assert.equal(items.length, VRT_SOURCE.maxItems);
+    for (const it of items) {
+      assert.match(it.title, /^Vertiv Holdings Co \(VRT\) Form 8-K/);
+      assert.ok(!/Blackstone/.test(`${it.title} ${it.summary}`));
+      assert.match(it.url, /\/edgar\/data\/1674101\//);
+    }
+  });
+
+  it("derives CIK from the URL when missing and throws when it cannot", () => {
+    const data = fakeSecData(2);
+    delete data.cik;
+    assert.match(buildSecItems(data, VRT_SOURCE)[0].url, /\/data\/1674101\//);
+    assert.throws(() => buildSecItems(data, { ...VRT_SOURCE, url: "https://x/none.json" }), /Missing CIK/);
+  });
+
+  it("every sec_json source declares companyName + ticker and no hard-coded userAgent", () => {
+    for (const s of SOURCES) {
+      assert.equal(s.userAgent, undefined, `${s.id} hard-codes userAgent`);
+      if (s.type === "sec_json") {
+        assert.ok(s.companyName && s.ticker, `${s.id} missing companyName/ticker`);
+      }
+    }
+  });
+});
+
+describe("Category grouping", () => {
+  it("only capital firms are 'financial'", () => {
+    const cat = (firm) => getCategoryForFirmType(SOURCES.find((s) => s.firm === firm).firmType);
+    assert.equal(cat("Equinix"), "infrastructure");
+    assert.equal(cat("Vertiv"), "infrastructure");
+    assert.equal(cat("GitHub"), "applications");
+    assert.equal(cat("Palantir"), "applications");
+    assert.equal(cat("Blackstone"), "financial");
+    assert.equal(cat("NVIDIA"), "chip_builders");
+    assert.equal(getCategoryForFirmType("Unknown"), "other");
+  });
+});
+
+describe("mergeWithHistory", () => {
+  const sources = [
+    { id: "weekly", firmType: "Asset Manager", latestOnly: true },
+    { id: "feed", firmType: "Investment Bank" },
+    { id: "broken", firmType: "Private Equity" },
+  ];
+  const now = new Date("2026-12-04T00:00:00.000Z");
+  const prev = [
+    { id: "w-old", sourceId: "weekly", url: "https://a.com/weekly", firstSeenAt: "2026-11-27T00:00:00.000Z" },
+    { id: "f-old", sourceId: "feed", url: "https://a.com/f1", firstSeenAt: "2026-11-01T00:00:00.000Z" },
+    { id: "f-keep", sourceId: "feed", url: "https://a.com/f0", firstSeenAt: "2026-10-01T00:00:00.000Z" },
+    { id: "b-old", sourceId: "broken", url: "https://a.com/b1" },
+    { id: "gone", sourceId: "removed-source", url: "https://a.com/gone" },
+    { id: "stale-label", sourceId: "feed", url: "https://a.com/f2", title: "old" },
+  ];
+  const fresh = [
+    { id: "w-new", sourceId: "weekly", url: "https://a.com/weekly" },
+    { id: "f-old", sourceId: "feed", url: "https://a.com/f1" },
+    { id: "f-new", sourceId: "feed", url: "https://a.com/f2/", title: "new" },
+  ];
+  const status = [
+    { id: "weekly", status: "ok" },
+    { id: "feed", status: "ok" },
+    { id: "broken", status: "error" },
+  ];
+  const { items } = mergeWithHistory(fresh, prev, status, sources, now);
+  const ids = items.map((i) => i.id);
+
+  it("latestOnly source keeps only the newest issue", () => {
+    assert.ok(ids.includes("w-new"));
+    assert.ok(!ids.includes("w-old"));
+  });
+  it("preserves history for errored sources and older items of OK sources", () => {
+    assert.ok(ids.includes("b-old"));
+    assert.ok(ids.includes("f-keep"));
+  });
+  it("fresh copy wins over a stale same-URL copy", () => {
+    assert.ok(!ids.includes("stale-label"));
+    assert.equal(items.find((i) => i.id === "f-new").title, "new");
+  });
+  it("drops items from removed sources and preserves firstSeenAt", () => {
+    assert.ok(!ids.includes("gone"));
+    assert.equal(items.find((i) => i.id === "f-old").firstSeenAt, "2026-11-01T00:00:00.000Z");
+    assert.equal(items.find((i) => i.id === "w-new").firstSeenAt, now.toISOString());
+  });
+});
+
+describe("Date parsing", () => {
+  const now = Date.parse("2026-12-04T00:00:00.000Z");
+  it("rejects year-less and non-date strings", () => {
+    assert.equal(toIsoDate("Nov 3", now), null);
+    assert.equal(toIsoDate("5 min read", now), null);
+    assert.equal(toIsoDate("", now), null);
+  });
+  it("parses ISO and RFC-822 dates", () => {
+    assert.equal(toIsoDate("2026-11-20", now), "2026-11-20T00:00:00.000Z");
+    assert.equal(toIsoDate("Fri, 20 Nov 2026 10:00:00 GMT", now), "2026-11-20T10:00:00.000Z");
+  });
+  it("rejects far-future dates", () => {
+    assert.equal(toIsoDate("2030-01-01", now), null);
+  });
+});
+
+describe("HTML extraction", () => {
+  it("ignores JSON-LD WebPage nodes and the listing page itself", () => {
+    const html = `<script type="application/ld+json">${JSON.stringify([
+      { "@type": "WebPage", name: "Insights hub listing page", url: "https://x.com/hub" },
+      { "@type": "NewsArticle", headline: "AI datacenter capex surges", url: "https://x.com/hub" },
+      { "@type": "NewsArticle", headline: "Real article about chips", url: "https://x.com/a1" },
+    ])}</script>`;
+    const items = extractJsonLdItems(cheerio.load(html), "https://x.com/hub");
+    assert.deepEqual(items.map((i) => i.url), ["https://x.com/a1"]);
+  });
+
+  it("dedupes links before slicing so duplicates don't consume slots", () => {
+    const raw = [];
+    for (let i = 0; i < 15; i += 1) {
+      raw.push({ url: `https://x.com/p${i}` }, { url: `https://x.com/P${i}/` });
+    }
+    const out = dedupeByUrl(raw).slice(0, 10);
+    assert.equal(out.length, 10);
+    assert.equal(new Set(out.map((i) => i.url.toLowerCase())).size, 10);
+  });
+});
+
+describe("SEC identity", () => {
+  it("uses SEC_IDENTITY when set and falls back cleanly", () => {
+    assert.equal(getSecUserAgent({ SEC_IDENTITY: "  Jane Doe jane@example.com " }), "Jane Doe jane@example.com");
+    assert.match(getSecUserAgent({}), /SEC_IDENTITY/);
   });
 });

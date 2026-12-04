@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:20:26.112Z",
+  "generatedAt": "2026-12-04T11:22:02.805Z",
   "summary": {
     "totalItems": 269,
     "aiRelatedCount": 231,
@@ -51,7 +51,8 @@
       "status": "ok",
       "itemCount": 25,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "jpm-weekly-recap-html",
@@ -63,7 +64,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "ms-thoughts-rss",
@@ -75,7 +77,8 @@
       "status": "ok",
       "itemCount": 25,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "ms-ideas-html",
@@ -87,7 +90,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackrock-weekly-html",
@@ -99,7 +103,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackrock-bii-html",
@@ -111,7 +116,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "fidelity-outlook-2027-html",
@@ -123,7 +129,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 1,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "fidelity-ai-boom-html",
@@ -135,7 +142,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "fidelity-insights-hub-html",
@@ -147,7 +155,8 @@
       "status": "ok",
       "itemCount": 1,
       "filteredOut": 24,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackstone-podcast-rss",
@@ -159,7 +168,8 @@
       "status": "ok",
       "itemCount": 4,
       "filteredOut": 9,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackstone-sec-edgar",
@@ -169,9 +179,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001393818.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001393818",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 25,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "blackstone-insights-html",
@@ -183,7 +194,8 @@
       "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden"
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 0
     },
     {
       "id": "blackstone-press-html",
@@ -195,7 +207,8 @@
       "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden"
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 0
     },
     {
       "id": "nvidia-blog-rss",
@@ -207,7 +220,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "nvidia-dev-rss",
@@ -219,7 +233,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "amd-ir-rss",
@@ -231,7 +246,8 @@
       "status": "ok",
       "itemCount": 9,
       "filteredOut": 1,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "amd-tech-articles-html",
@@ -243,7 +259,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "amd-blogs-html",
@@ -253,9 +270,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 8,
       "filteredOut": 2,
-      "error": null
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ir-rss",
@@ -267,7 +285,8 @@
       "status": "ok",
       "itemCount": 9,
       "filteredOut": 1,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -279,7 +298,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "micron-ir-rss",
@@ -291,7 +311,8 @@
       "status": "ok",
       "itemCount": 7,
       "filteredOut": 3,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "micron-blog-html",
@@ -303,7 +324,8 @@
       "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered)."
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 0
     },
     {
       "id": "arm-newsroom-rss",
@@ -315,7 +337,8 @@
       "status": "ok",
       "itemCount": 2,
       "filteredOut": 4,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "marvell-ir-rss",
@@ -327,7 +350,8 @@
       "status": "ok",
       "itemCount": 5,
       "filteredOut": 5,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "intel-ir-rss",
@@ -339,7 +363,8 @@
       "status": "ok",
       "itemCount": 3,
       "filteredOut": 9,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "microsoft-research-rss",
@@ -351,7 +376,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "google-research-html",
@@ -363,7 +389,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "aws-ml-rss",
@@ -375,7 +402,8 @@
       "status": "ok",
       "itemCount": 15,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "aws-infra-rss",
@@ -387,7 +415,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "azure-blog-rss",
@@ -399,7 +428,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "google-cloud-rss",
@@ -411,7 +441,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "equinix-blog-rss",
@@ -423,7 +454,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -433,9 +465,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001297996.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001297996",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "vertiv-sec-edgar",
@@ -445,9 +478,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001674101.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001674101",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "constellation-sec-edgar",
@@ -457,9 +491,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001868275.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001868275",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "openai-news-rss",
@@ -471,7 +506,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "deepmind-blog-rss",
@@ -483,7 +519,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "huggingface-blog-rss",
@@ -495,7 +532,8 @@
       "status": "ok",
       "itemCount": 12,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "databricks-blog-rss",
@@ -507,7 +545,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "github-blog-rss",
@@ -519,7 +558,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "salesforce-news-rss",
@@ -531,7 +571,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "palantir-blog-rss",
@@ -543,7 +584,8 @@
       "status": "ok",
       "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "palantir-sec-edgar",
@@ -553,9 +595,10 @@
       "url": "https://data.sec.gov/submissions/CIK0001321655.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001321655",
       "status": "ok",
-      "itemCount": 15,
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": null
+      "error": null,
+      "retainedCount": 0
     }
   ],
   "items": [
@@ -576,14 +619,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-c7175312e8ce",
       "contentHash": "bf4498c637e94101e4e33dc5e73590abcce026de3e74e18ca8832a3dfe0c3b3c",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -595,7 +639,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-71c8e9975c9c",
@@ -614,7 +659,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-d67fa37e8d14",
@@ -633,7 +679,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-32bc2fcc7e78",
@@ -653,7 +700,8 @@
         "Chip Development",
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-0cfadb42ed70",
@@ -672,7 +720,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-5078c6e92810",
@@ -691,7 +740,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-d671c19fbbde",
@@ -710,7 +760,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-279a7cd9a9c8",
@@ -729,7 +780,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-19217f159dc3",
@@ -750,7 +802,8 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-cb3581c404f7",
@@ -769,14 +822,15 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-bd40a44dfd85",
       "contentHash": "62e02f03c564efbb0dbb81160f1c65a655f10a9c61589f29ceafa4daccb23f8b",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -788,14 +842,15 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-cd4ad7e9605b",
       "contentHash": "a4a5b4fa1f53abdda74ae2030dad0f906eed20916272ec58df87d5523b718d28",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -807,14 +862,15 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-f22f04e5e5cd",
       "contentHash": "a2864fe121661464a2498e189bc83c7cddaee4969f027017f7a0e5191b6d06ab",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -827,14 +883,15 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-e4b7275db856",
       "contentHash": "82906d870c6cffde86394d10be2db7d48da8453bc40242a888f2efe3f29c1664",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -846,7 +903,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-d66de55ce907",
@@ -865,7 +923,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-d6e3d129b097",
@@ -884,7 +943,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-08728de9a26f",
@@ -903,7 +963,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-b5b1bc9b63da",
@@ -922,7 +983,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-90493a3ee3c2",
@@ -941,7 +1003,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-340bf7fa0d84",
@@ -960,7 +1023,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-7394811d5566",
@@ -979,7 +1043,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-9f71784c1bbd",
@@ -998,14 +1063,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-cfe6fc87323e",
       "contentHash": "8448585e720da6cafc30d0dc3cedcbdb7d33362c6d51c5792bc496ce7f45f309",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1015,14 +1081,15 @@
       "summary": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction, and securely get work done.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-b2e574fada4a",
       "contentHash": "184ec12b8c2a7283aacb5002378df0fab80756563ddc8aecc6e67efa80c905b2",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1032,14 +1099,15 @@
       "summary": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-d4a2f160cbc3",
       "contentHash": "7974eb31c6a1766e73f76bfecbeed4e81057f1e084bc3507164886dcd8b38c6d",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1049,14 +1117,15 @@
       "summary": "Key Takeaways This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this year turned to AI agents to help them find gifts and score deals. One in five shoppers started their Cyber Week journey inside […]",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-1e905c47df20",
       "contentHash": "151e71c8db87e9ad585d39e915fca99d156f6caa617f308cc3c9bd7a633c4bf5",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -1069,7 +1138,8 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-965a018fbac0",
@@ -1088,7 +1158,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-a5a9f6077ed6",
@@ -1107,7 +1178,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-f09e74bdce63",
@@ -1126,7 +1198,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-cb14e10d2f31",
@@ -1147,7 +1220,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-5be13e6b92b6",
@@ -1167,7 +1241,8 @@
         "Chip Development",
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-47af5bf736b1",
@@ -1186,7 +1261,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-94ec0f9dfbf3",
@@ -1205,14 +1281,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-aa6e420d9122",
       "contentHash": "58fa5981f18212ed3b09185e82b96279e943c5f79913ea559947097277c39615",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1222,14 +1299,15 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-9d006bf8bb27",
       "contentHash": "f53cdda8f52188aaee9bd0dd341396b05c4fb38c83145e78a6b29b90163d82cf",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1239,14 +1317,15 @@
       "summary": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we’ve listened. We’ve talked with customers, worked with developers and ISV […]",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-49ff83c980ad",
       "contentHash": "0102a63e9b06b65c542b94f9b2a2d8574086ce22b84bed6822e31cae378362f5",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1256,14 +1335,15 @@
       "summary": "The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows. Sales, marketing, and revenue operations teams can update records by voice and delegate work across ChatGPT and Slack, with existing Salesforce permissions and approvals built in. SAN FRANCISCO, December 2, 202…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-11ca104c9421",
       "contentHash": "3b6787fc1cb9cf6e6aece9ebabe53f9cb6240564e63669c2cd70f5f1cd62421e",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1273,7 +1353,8 @@
       "summary": "Subscription & support revenue growth accelerates Y/Y, excluding Informatica; Raises midpoint of FY27 revenue guidance by $75M, $175M in CC",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-49662196012f",
@@ -1292,7 +1373,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-d25a6c8968b9",
@@ -1311,14 +1393,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-725f7d3eb08e",
       "contentHash": "51a799cf0d9bf4aef56f95165d7890a927ab4a7f9db7c3a5123be439b4354f2c",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -1328,7 +1411,8 @@
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-36b89712f701",
@@ -1348,7 +1432,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-374655cb0b59",
@@ -1367,14 +1452,15 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-380bd2daecff",
       "contentHash": "9080a7badeb048e2cf7d9beb6fc43ceec521f6843e328719df98692bf8b293ac",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1384,7 +1470,8 @@
       "summary": "AI is being adopted widely by individuals, but businesses still struggle with full agentic transformation. Models can’t run an enterprise on their own, and businesses require deterministic systems like data, rules, workflows, permissions, and governance. Salesforce brings the two together, pairing AI reasoning with trusted systems so agents can understand h…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-bd08719af978",
@@ -1404,14 +1491,15 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-0d2e8839f053",
       "contentHash": "f1f2fe6719a5e7eab02675e0990222c0d59a9c39e03103d0055c9b61061e5d22",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1425,14 +1513,15 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-f4e678981dbd",
       "contentHash": "5dadddfd01f957333d18fcadb7ae1c02473e7c7925b7790b0b94a5b2988fde9e",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1446,14 +1535,15 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-f95f1a50f291",
-      "contentHash": "fdbf68f882cb516fbbcfec7cd096d4196625610f4f0dc0e04dd840c81d5a7d73",
+      "contentHash": "1a846fb0c7a543eafda69641bf955cff62c0f1a8903c66e6647014da80643693",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1467,14 +1557,15 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-e4355b221504",
-      "contentHash": "6eb64f07eb1600c2e8a7c9b9dbebd58d62d60b05ea4bed21782d83d5e4611e98",
+      "contentHash": "4215502ad80764a0d6cea61bc90e990c3c0c85436b710abb59e923b296212f27",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1487,14 +1578,15 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-8560aa07dbb9",
       "contentHash": "1ff84a8825123ef37f92f84060154d8b67a8708f73f1ad3e5ec1a0ec1c7755ec",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1507,7 +1599,8 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-1995ce233ca7",
@@ -1526,7 +1619,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-e2055fb9d380",
@@ -1546,7 +1640,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-082c6c4a8548",
@@ -1565,14 +1660,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-16bf053e94d1",
       "contentHash": "8b0d5906589c9f35be55316f031a197077d45beb52ce86242a243cc1d8d9a5cd",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1585,14 +1681,15 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-854cbe0cd4d4",
       "contentHash": "4f4360bdf08c09b1b66b1a3409d78aaea2a20d457bb619e614aa21b1623b5607",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -1604,7 +1701,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-87bed17176b3",
@@ -1623,7 +1721,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-56d5aa4643f9",
@@ -1642,7 +1741,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-8e7ed16eda30",
@@ -1661,7 +1761,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-63ec9ba06851",
@@ -1680,7 +1781,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-dc75590e12a8",
@@ -1699,7 +1801,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-01c53dffc55f",
@@ -1718,7 +1821,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-b3926db6aeec",
@@ -1737,7 +1841,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-4923a9f365fc",
@@ -1756,7 +1861,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-a8e9b8d186e3",
@@ -1775,7 +1881,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-8336594271c1",
@@ -1795,7 +1902,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-06ed179a49db",
@@ -1814,7 +1922,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-90e340c791b3",
@@ -1835,7 +1944,8 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-91dda4afed27",
@@ -1854,7 +1964,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-d3ebfb8cb97f",
@@ -1873,7 +1984,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-ba103dfd34d3",
@@ -1892,7 +2004,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-a949acb76fc0",
@@ -1911,14 +2024,15 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-779026d6880b",
       "contentHash": "2898f617da340ecb6f3759a6c8a436eff4eeaac29d503715b087f9309357cc85",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -1928,7 +2042,8 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-5a8a86c4de2a",
@@ -1947,7 +2062,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-210f8dbece08",
@@ -1967,14 +2083,15 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-cloud-6090899a540b",
       "contentHash": "7d159484336971bc328554a3964edf9b52eef3597642e9a1385584dd51fae48e",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
@@ -1987,7 +2104,8 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-6bc31f178507",
@@ -2007,7 +2125,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-f9e8e5d1bb82",
@@ -2026,7 +2145,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-91559b5c168e",
@@ -2045,7 +2165,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-ff341499e12e",
@@ -2064,7 +2185,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-8567b7ddda6b",
@@ -2083,14 +2205,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "salesforce-28ba5ae29650",
       "contentHash": "7baea6ba16745956435539b4a0e9a822c3d12000f741eb90e63510d7eb5389f6",
       "firm": "Salesforce",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
@@ -2100,14 +2223,15 @@
       "summary": "Giving back has been part of Salesforce’s DNA since its founding, thanks to its visionary 1-1-1 model, which commits 1% of the company’s equity, 1% of its product, and 1% of employee time back to communities. Twenty-seven years in, that commitment has grown into nearly $1 billion in grants, 65,700 nonprofits empowered with Salesforce technology […]",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-61c9481e9ee8",
       "contentHash": "81d7e1b0bc57111273cdb6a1471c52cf5cad41a0c4b20c0ec4aba15cc6c4495b",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -2119,7 +2243,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-da39ae967c25",
@@ -2138,7 +2263,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "nvidia-f4942c6b5797",
@@ -2157,7 +2283,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-99a2d14bbd75",
@@ -2176,7 +2303,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-56a635c35a79",
@@ -2195,7 +2323,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-dd4a94d49a62",
@@ -2212,7 +2341,8 @@
       "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-1140a8619117",
@@ -2231,7 +2361,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-1cae5b8b3bba",
@@ -2250,14 +2381,15 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-2cef31db93ec",
       "contentHash": "5a03982a9b0434495b965d1d9bb45340e532139dac34a39434650e78fb750e2e",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -2267,7 +2399,8 @@
       "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-850acffab0bf",
@@ -2284,14 +2417,15 @@
       "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it r…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-6e4a9055c92f",
       "contentHash": "c85d37ac5bbb581a08df6d5ddc57af5840f89115c2d76cc2b6ecc1fe03b052dd",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -2301,7 +2435,8 @@
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-e594541a3686",
@@ -2320,7 +2455,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-a2cca6bcba6b",
@@ -2339,7 +2475,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-ec49fef56a07",
@@ -2358,7 +2495,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "arm-221129363e36",
@@ -2377,7 +2515,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "openai-41fb5865985a",
@@ -2396,7 +2535,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-38e57b017572",
@@ -2415,7 +2555,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-668683e44f52",
@@ -2434,7 +2575,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-11-29T18:30:00.000Z"
     },
     {
       "id": "morgan-stanley-74e20894d761",
@@ -2451,7 +2593,8 @@
       "summary": "Morgan Stanley Wealth Management's “What Should I Do With My Money?” is back with a new season tackling more advanced topics like founder liquidity and accessing private markets. In this excerpt, client Gus and his longtime advisor Erik explain how they used an exchange fund to diversify his family's concentrated stock position while deferring taxes, and wh…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-6580f86234ce",
@@ -2470,7 +2613,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-8d3219efa910",
@@ -2487,7 +2631,8 @@
       "summary": "This Thanksgiving weekend, our Global Head of Fixed Income Research Andrew Sheets talks about the origins of the holiday, what investors should be grateful for and the outlook for the year ahead.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "hugging-face-dbaaa7338b13",
@@ -2506,7 +2651,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-8bc2206dbe1d",
@@ -2523,14 +2669,15 @@
       "summary": "Our Head of U.S. Thematic Research Michelle Weaver discusses how inflation and AI are affecting consumer spending this holiday season.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-bf3aa09cf353",
       "contentHash": "7d2ba11fc67a6954b35db15e1ac8b23b4cfa2e918062ad9effb49d135b4a1005",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -2540,14 +2687,15 @@
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-c4e572b75ddf",
       "contentHash": "1b061cbdd13cbb741dc78e9dd46a4a47d9ed4ed8b596ea5cd3bfe6a3060a58dd",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -2557,14 +2705,15 @@
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-15c4e240dd45",
       "contentHash": "5dd1c58737fd09105efd8145b3073f676f9f2e383e01b81ff24b3e28e44a7a3e",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -2576,7 +2725,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-f1f9eb91882d",
@@ -2593,14 +2743,15 @@
       "summary": "When stocks fall, investors often turn to government bonds. Our Global Head of Macro Strategy Matthew Hornbach looks at whether the market's favorite hedge has lost its appeal.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "palantir-c55d7dad908b",
       "contentHash": "004038eb1682ce29a2621311fcd7a3d73215756180239089ca7c8de2b92d6dd0",
       "firm": "Palantir",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Palantir Blog",
       "sourceId": "palantir-blog-rss",
       "contentType": "article",
@@ -2613,7 +2764,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-d63430da7a4b",
@@ -2632,7 +2784,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "arm-0f269cfd3769",
@@ -2651,14 +2804,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-e7177b05201d",
       "contentHash": "e1e7162a57f3a49ab545a6f50de23ee3e3cfa7df9eb98996af9469334bdc7a03",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -2668,7 +2822,8 @@
       "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-8f0e4af36808",
@@ -2687,14 +2842,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-048481f0185b",
       "contentHash": "8ebbd45f7f581c3dc4ead067586c9162b4c1444bbf8bc195d8c53e896058e50d",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -2706,7 +2862,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-b125012a20e3",
@@ -2723,7 +2880,8 @@
       "summary": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-0f27ddeb8005",
@@ -2744,7 +2902,8 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-bdb8b78ea19b",
@@ -2763,14 +2922,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-c78b46ca8c75",
       "contentHash": "bac13d32b793fd1fad3756be2db5845a4a1266fc184ceb9e973d7a6db4dfc443",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -2782,7 +2942,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-fa990d6cc715",
@@ -2799,7 +2960,8 @@
       "summary": "Last week was an ugly one for U.S. stocks, with the S&P500 falling 8.6%. Since the market peak on October 6th, the S&P has fallen by 11.6%, its biggest decline since the “Liberation Day” selloff of April 2025. By convention, a decline in a stock market index of 10% or more constitutes a “correction” while a decline of 20% or more is defined as a “bear marke…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-39c6aa4ab247",
@@ -2816,7 +2978,8 @@
       "summary": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-7468aba41a2c",
@@ -2833,7 +2996,8 @@
       "summary": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-498193acd944",
@@ -2853,7 +3017,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-8d931f96a1f5",
@@ -2870,7 +3035,8 @@
       "summary": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the extensions work and follows a platform team through a quarter of running a shared Slurm cluster with them.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-2599ad39bb30",
@@ -2889,7 +3055,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-b8493f2e3cc0",
@@ -2909,7 +3076,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-89f2640ff74f",
@@ -2926,7 +3094,8 @@
       "summary": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-5feb6911e9b2",
@@ -2943,7 +3112,8 @@
       "summary": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-ece96c11b26e",
@@ -2962,7 +3132,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-198de4024b64",
@@ -2982,7 +3153,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-d396a7dc27ee",
@@ -2999,7 +3171,8 @@
       "summary": "Kimi Code CLI v2.7.0 adds a native Amazon Bedrock provider, so you can connect the open source coding agent to models like Kimi K3.1 Pro using your standard AWS credential chain (named profiles or SSO) instead of a separate API key. This post shows how to configure the provider and send your first request.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-e135d652abcb",
@@ -3016,7 +3189,8 @@
       "summary": "Amazon Bedrock AgentCore payments now supports AWS Marketplace, so agents can discover and buy x402-enabled products, APIs, data, and content and pay in USD on the developer's AWS bill, with no stablecoin wallets or API keys. This post walks through a research agent that finds a tool, pays per request through AWS Billing, and answers with sources.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-71f3a6cd4d84",
@@ -3033,7 +3207,8 @@
       "summary": "When hundreds of agents serve thousands of developers, governance cannot be an afterthought. The BMW Group shares the practices and patterns its R&D teams use to build, govern, and operate AI agents at enterprise scale without sacrificing speed, quality, or compliance.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "aws-e4582611f293",
@@ -3050,7 +3225,8 @@
       "summary": "Most sellers do not need another AI product to learn. They need the tools and information they already use brought together, so they can see what is happening in their business and act on it.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-5e19e002c3d7",
@@ -3072,14 +3248,15 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-0d0476b81439",
       "contentHash": "ecb9baaf7ede8758fdc18d242bc14495161e450f3dcc88e706b39b368c6816b5",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -3091,14 +3268,15 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-91135ad55a1a",
       "contentHash": "e7637b955969f099a1dd5e07a50b1ba48696ddfa2a5a0255c0f02be659a0d99d",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -3108,7 +3286,8 @@
       "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-30f8ba18bd7c",
@@ -3127,7 +3306,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-ee24a36e9add",
@@ -3146,7 +3326,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-97717106add2",
@@ -3166,7 +3347,8 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-efbcd952d71c",
@@ -3185,7 +3367,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-05f65fdd70c3",
@@ -3204,7 +3387,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-d6b92e7d8fb4",
@@ -3225,14 +3409,15 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-b967aae7bf18",
       "contentHash": "3d60e215548fe4ad964b70f2d82e73b3ff373d54425781613bab1521ab2b74ad",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -3244,14 +3429,15 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-3afc2891e284",
       "contentHash": "e5aae05c3a368b7ce5ad04ee5a88791cfaeeca71fd6f2aa225a906dde1056da5",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -3265,14 +3451,15 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-0c66acf3588b",
       "contentHash": "a210aacf014efa4763090f5aab802af3f392dc5cbf2380c69cb27c06df720b4c",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -3285,14 +3472,15 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-f8e76bda6fc1",
       "contentHash": "e2528e0aace437e1ad09976cccfc0884a2a9a2261c1b571993a44006c6b33323",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -3302,14 +3490,15 @@
       "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-9e90df1abe1c",
       "contentHash": "58b16d2e5eb257bb658e4b966e868136231fe4ffc71d6e7213cbf728027c0ddd",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -3319,14 +3508,15 @@
       "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-bcc6d857b149",
       "contentHash": "2d0916f4bcfeb95f708b1573e10a2de237a4a99a3a086b9dd66809328badbb48",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -3338,14 +3528,15 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-ae3f42a5aaa2",
       "contentHash": "839d76a832cf97a92239df6e0088fccb8b5753264b71c48d8e0ad59981826b99",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -3358,14 +3549,15 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-41acb29cd0a5",
       "contentHash": "0cd8a20ed0d4e2012879c0c3edaf924c59eb207a2e66322be760b4c3107ab408",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -3377,7 +3569,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-281a7e704469",
@@ -3394,14 +3587,15 @@
       "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more. The post Can AI help build a healthier future? appeared first on Microsoft Rese…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-75253d4e7ebd",
       "contentHash": "566261bc24bf174608a4a71a31f4bc20c6f116893b45dc8d174ca6c759e40ab1",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -3414,7 +3608,8 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-67f9ac580dcc",
@@ -3433,7 +3628,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-ea0c2e226b28",
@@ -3453,7 +3649,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-222836758bae",
@@ -3470,7 +3667,8 @@
       "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The post TokenEconomizer: Learning from Experie…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-7f9cb3be913b",
@@ -3489,7 +3687,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "marvell-technology-466155f25a70",
@@ -3509,7 +3708,8 @@
         "Datacenters",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-399ddec50c99",
@@ -3526,7 +3726,8 @@
       "summary": "I am not a technophobe. I grew up enthralled by the science fiction of Star Trek and the science reality of Apollo 11. I am equally fascinated by the inner workings of the cell and the outer workings of the universe. And, although I wear an analog watch, run without earbuds, write with a fountain pen and read books made of paper rather than pixels, I do so,…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-7d6d2bc125ad",
@@ -3548,7 +3749,8 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "marvell-technology-9d8d0ec00142",
@@ -3567,14 +3769,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "github-924f68f221ea",
       "contentHash": "4f984fbd1350157cde2759ae05669585e1311db5b6b7ac70863598d61d736577",
       "firm": "GitHub",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "The GitHub Blog",
       "sourceId": "github-blog-rss",
       "contentType": "article",
@@ -3584,27 +3787,29 @@
       "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "vertiv-d489d8750ed8",
-      "contentHash": "fbc8c4bc9e32226355c539bbe4ec75073db3494ee41f95b142d07487a1339264",
+      "id": "vertiv-dc59eb42d7a6",
+      "contentHash": "d31b6507893a8e902510d3ae84f404518df085a4d54c0cbe273145840e4f8c14",
       "firm": "Vertiv",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (VRT 8-K)",
       "sourceId": "vertiv-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Vertiv Holdings Co (VRT) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-11-13. Accession: 0001628280-26-073564.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Vertiv Holdings Co on 2026-11-13. Accession: 0001628280-26-073564.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-7c844490a68e",
@@ -3626,7 +3831,8 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-21642e0ad887",
@@ -3643,7 +3849,8 @@
       "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-076c7af49f82",
@@ -3662,7 +3869,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "intel-6da7b70421f6",
@@ -3681,7 +3889,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-07692c3ef26f",
@@ -3700,14 +3909,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-92880381a3e9",
       "contentHash": "b0c8777f03e4593171d9c20b405b580edafa46e90df0a47a73423cf743e0402a",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -3720,7 +3930,8 @@
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-aff543e31bd2",
@@ -3741,7 +3952,8 @@
         "Compute",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-c557ff7349d1",
@@ -3760,14 +3972,15 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "equinix-be2a09c9ed90",
       "contentHash": "624fd833b3f24400d4c8250e397655fb9f1b7a9ac811fc514d1bcd6b7b6827fe",
       "firm": "Equinix",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Equinix InterConnections",
       "sourceId": "equinix-blog-rss",
       "contentType": "article",
@@ -3779,7 +3992,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-947753257c91",
@@ -3800,7 +4014,8 @@
         "Chip Development",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-3ae531c6b29b",
@@ -3817,7 +4032,8 @@
       "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model could quietly download and run attacker code,…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-939f82355f69",
@@ -3836,7 +4052,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-e5d76f29c308",
@@ -3855,7 +4072,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-2c30670f0298",
@@ -3874,7 +4092,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-deepmind-3655fe8b408a",
@@ -3893,7 +4112,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-bc498e146faf",
@@ -3913,7 +4133,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-60788f880fb6",
@@ -3932,7 +4153,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-ac30817d91ac",
@@ -3951,45 +4173,48 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "constellation-energy-684aa784bf7c",
-      "contentHash": "27cabbb7d4e0e6445d436b84e5bdcc3ca8e2c93dda10863d82b5836095dacc7d",
+      "id": "constellation-energy-e18b7c83d20d",
+      "contentHash": "119c8deb0eae5a3b6990c6ee18ed4b6bf242ec4eb4b86f2991421c4746b965c2",
       "firm": "Constellation Energy",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (CEG 8-K)",
       "sourceId": "constellation-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "title": "Constellation Energy Corp. (CEG) Form 10-Q — 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
       "publishedAt": "2026-11-09T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-11-09. Accession: 0001868275-26-000119.",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Constellation Energy Corp. on 2026-11-09. Accession: 0001868275-26-000119.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "constellation-energy-82eaf0849a29",
-      "contentHash": "0ee466d3361f3f4e768f234ca1de06adec1f3777ed6379658d6c4c490b560992",
+      "id": "constellation-energy-3d02731d4908",
+      "contentHash": "e4c3eb8a52ee1de3cfd735e86e5aded0338eee27435da57c233bcdefc258d219",
       "firm": "Constellation Energy",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (CEG 8-K)",
       "sourceId": "constellation-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Constellation Energy Corp. (CEG) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm",
       "publishedAt": "2026-11-09T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-11-09. Accession: 0001868275-26-000116.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Constellation Energy Corp. on 2026-11-09. Accession: 0001868275-26-000116.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-e7fbf9213587",
@@ -4006,14 +4231,15 @@
       "summary": "For investors, the U.S. election was only one part of a much bigger equation. Our Global Head of Fixed Income Andrew Sheets discusses the balance of risks after the midterm results.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-846186f3a833",
       "contentHash": "ca72ec38b8c614bac2c34b5f18abf957d4da3021431cde3c72459897a85b80f5",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -4026,7 +4252,8 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-524cf1aba83d",
@@ -4043,7 +4270,8 @@
       "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-11-06. Accession: 0001193125-26-451802.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-ecbe48b8ec29",
@@ -4064,7 +4292,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-1e5df0e49def",
@@ -4083,14 +4312,15 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-bc956aca0f83",
       "contentHash": "52a5a1031c90a1eb962e114044390bb43af2d24f2c2e269770c4e2e3d1cdcbc6",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -4102,7 +4332,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-816384180ea5",
@@ -4119,14 +4350,15 @@
       "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-generated code meets it for every input, and uses tests where proofs aren't pra…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-c89daaebf28b",
       "contentHash": "e8803f2e62dee54e7613a6d212531b063c5b6f4677bd39a3c7800f103e4ff3e9",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -4140,7 +4372,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-04ba32087333",
@@ -4159,14 +4392,15 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-azure-0e54c3fe54f8",
       "contentHash": "586d1f574df64b8a52e03e0db07f7a6194670855745f0fe7177fd5c1e86c76ba",
       "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "Microsoft Azure Blog",
       "sourceId": "azure-blog-rss",
       "contentType": "article",
@@ -4178,7 +4412,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-f3ec3edf7e94",
@@ -4198,7 +4433,8 @@
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-122459f52df2",
@@ -4217,7 +4453,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-7f25f3bcafa9",
@@ -4234,7 +4471,8 @@
       "summary": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership, and why solving difficult problems requires curiosity, judgment, agility—and an understanding of the rules. The post Learn the rules: The hacker mindset appeared first on Microsoft Research.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-ed3ca8852c77",
@@ -4251,24 +4489,26 @@
       "summary": "More than 85,000 companies use Ramp to manage their business spend, giving it a unique view into where corporate dollars are actually going. Co-founder and co-CEO Eric Glyman shares what that data reveals about AI, including where AI spending is taking off and why the companies using it most are hiring more, not less. He also explains why he bets on \"spiky\"…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "palantir-e07add04d08a",
-      "contentHash": "ca33f285a2c1f3c7b898f25dbcf9321cd5975db88c230c600cffb65134a88c74",
+      "id": "palantir-ac9b7f141d8f",
+      "contentHash": "49078134e1d552e8292bfe906bf6c7af3d78064e0851d75ddbf60f0b09f07579",
       "firm": "Palantir",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "SEC Filings (PLTR 8-K)",
       "sourceId": "palantir-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "title": "Palantir Technologies Inc. (PLTR) Form 10-Q — 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
       "publishedAt": "2026-11-03T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-11-03. Accession: 0001321655-26-000048.",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Palantir Technologies Inc. on 2026-11-03. Accession: 0001321655-26-000048.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-b1a9a51397b7",
@@ -4285,7 +4525,8 @@
       "summary": "Stephen Grambling explains how changes in booking habits could redirect billions in travel industry spending.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-e7fc50461fd9",
@@ -4302,7 +4543,8 @@
       "summary": "This article, while nominally titled “Notes on the Week Ahead”, usually detours almost immediately into other issues. However, since we’ve entered what Chairman Warsh describes as an “information-rich” period, it is worth taking a look at just what markets are likely to learn from the data and events of the next few days.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-7119800ce05d",
@@ -4319,24 +4561,26 @@
       "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-11-02. Accession: 0001193125-26-443854.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "palantir-fd6c9c3adff5",
-      "contentHash": "458586e1a970398b39901608b49a9ea3411b909a054eaed9b9cf6f498599cb3b",
+      "id": "palantir-e9c030015c87",
+      "contentHash": "79f17a679c55248c2cd3fea5775e9a05ded720614f0d73572df300e7a914551e",
       "firm": "Palantir",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "SEC Filings (PLTR 8-K)",
       "sourceId": "palantir-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Palantir Technologies Inc. (PLTR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm",
       "publishedAt": "2026-11-02T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-11-02. Accession: 0001321655-26-000045.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Palantir Technologies Inc. on 2026-11-02. Accession: 0001321655-26-000045.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-1f4d461efcda",
@@ -4356,7 +4600,8 @@
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-1adb4e12516c",
@@ -4373,45 +4618,48 @@
       "summary": "Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used for evaluation under any circumstances. The post From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence appeared first on Microsof…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-7192979e9249",
-      "contentHash": "8910288deb121e90749396a08a7d3062bbef219ca912510d3874a8708e21818c",
+      "id": "digital-realty-f2ae2f0f1c2d",
+      "contentHash": "07a0ba7b58de096d179fe5d346acd358ace3f9b6af20aa0dd7d358cfb8721c6b",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526441892/d170330d8k.htm",
       "publishedAt": "2026-10-30T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-30. Accession: 0001193125-26-441892.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Digital Realty Trust, Inc. on 2026-10-30. Accession: 0001193125-26-441892.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-79bff85e237e",
-      "contentHash": "c5e91d4f17b1679415d4c50d55d64c2209c4a4842c390571d3f74cf1b692b37a",
+      "id": "digital-realty-3cf52d861797",
+      "contentHash": "7717087467506a0d0b130b995393d73975497bef97be035e885b5d652bde951a",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 10-Q — 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926120710/dlr-20260930x10q.htm",
       "publishedAt": "2026-10-30T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-10-30. Accession: 0001104659-26-120710.",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Digital Realty Trust, Inc. on 2026-10-30. Accession: 0001104659-26-120710.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-292ae8313360",
@@ -4428,66 +4676,70 @@
       "summary": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. The post Microsoft Research Focus – Edition #97 appeared first on Microsoft Research.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-fce3638338e3",
-      "contentHash": "c2ef6666d558bfdef4e7e79c40585865ca8ab359abf6714a3da56ed3ca9e8992",
+      "id": "digital-realty-47cdfde1667b",
+      "contentHash": "b7f987586e8fa6fb8a0fea979bd7504951c39070281f83e4524562f5907eeb0a",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-20261029x8k.htm",
       "publishedAt": "2026-10-29T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-29. Accession: 0001104659-26-120212.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Digital Realty Trust, Inc. on 2026-10-29. Accession: 0001104659-26-120212.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "vertiv-f04bbe9edd47",
-      "contentHash": "9d599148a72d6b15196156e0e53d8fa299d87ed9d708df0b89e5bbfb1c879662",
+      "id": "vertiv-e03a8516977e",
+      "contentHash": "4e2d9a2b77fbfbccbd6f321c9aedac883c27399d25ec024d2428143ba00aab06",
       "firm": "Vertiv",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (VRT 8-K)",
       "sourceId": "vertiv-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 10-Q — 10-Q",
+      "title": "Vertiv Holdings Co (VRT) Form 10-Q — 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
       "publishedAt": "2026-10-28T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Blackstone Inc. on 2026-10-28. Accession: 0001628280-26-067893.",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Vertiv Holdings Co on 2026-10-28. Accession: 0001628280-26-067893.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "vertiv-8ff9d5688e80",
-      "contentHash": "11affcfd9ae2ed8d4ccc9a57876ff3f95df779213733a5216afcadad8082be51",
+      "id": "vertiv-968ead8942b6",
+      "contentHash": "cd341e577a6c8613ee955d7debf03dc07b4bf041f623dbf0d5723767f470ce2c",
       "firm": "Vertiv",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (VRT 8-K)",
       "sourceId": "vertiv-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Vertiv Holdings Co (VRT) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
       "publishedAt": "2026-10-28T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-28. Accession: 0001628280-26-067707.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Vertiv Holdings Co on 2026-10-28. Accession: 0001628280-26-067707.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-d0f309d097fe",
@@ -4506,7 +4758,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "intel-32d318016a94",
@@ -4525,7 +4778,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-87f7017c82ca",
@@ -4544,7 +4798,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-16cc46e7439b",
@@ -4563,7 +4818,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-6d0299cd5a66",
@@ -4580,7 +4836,8 @@
       "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-27. Accession: 0001193125-26-434438.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-dbfcbd715764",
@@ -4597,27 +4854,29 @@
       "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-27. Accession: 0001193125-26-432970.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "vertiv-4027d39f668e",
-      "contentHash": "80e0d2c157981eda429890abe5a648e0d5a1d2d6d542d2fcaa753344fa370c89",
+      "id": "vertiv-584d910942cc",
+      "contentHash": "caed05df0969c482b73f511497f017982601ee0a5fb1b7a6842b92858364f88e",
       "firm": "Vertiv",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (VRT 8-K)",
       "sourceId": "vertiv-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Vertiv Holdings Co (VRT) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
       "publishedAt": "2026-10-27T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-27. Accession: 0001628280-26-067393.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Vertiv Holdings Co on 2026-10-27. Accession: 0001628280-26-067393.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-8c46cd330de0",
@@ -4637,7 +4896,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-aaa914045bcd",
@@ -4654,27 +4914,29 @@
       "summary": "The housing market is haunted. It’s haunted by the legacy of too-easy monetary policy for well over a decade which allowed prices to vault higher in the post-pandemic boom. It’s haunted by tariffs and immigration policies that are simultaneously raising the cost of home-building and limiting population growth and, thus, the demand for new housing. And it’s…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "vertiv-a8e7e8163437",
-      "contentHash": "2e434cd7f98d784715e7f2a330b152fb110be837ee6acabc1a3b760820de7b77",
+      "id": "vertiv-2d6140268d60",
+      "contentHash": "9294b71ea078b4b325d933092ae1950a312c39f962b9ae2b689fc4c1c583594b",
       "firm": "Vertiv",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (VRT 8-K)",
       "sourceId": "vertiv-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Vertiv Holdings Co (VRT) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067127/vrt-20261026.htm",
       "publishedAt": "2026-10-26T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-26. Accession: 0001628280-26-067127.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Vertiv Holdings Co on 2026-10-26. Accession: 0001628280-26-067127.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "microsoft-41dd53f9f94e",
@@ -4691,7 +4953,8 @@
       "summary": "Flint-interactive gives AI agents a language for creating interactive visualizations. Click a chart, filter data, highlight related content, and explore beyond the view the author originally chose. The post Flint-interactive: A language for creating interactive data visualizations appeared first on Microsoft Research.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-b8087492e191",
@@ -4708,7 +4971,8 @@
       "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-22. Accession: 0001193125-26-428297.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-8bf47bcfd422",
@@ -4727,7 +4991,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-f0bc727d729e",
@@ -4746,7 +5011,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-90b3cd044de8",
@@ -4765,7 +5031,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-09a1290e903c",
@@ -4784,7 +5051,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-4749d9e46def",
@@ -4801,7 +5069,8 @@
       "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-15. Accession: 0001193125-26-422888.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "marvell-technology-6735a7ec8672",
@@ -4820,7 +5089,8 @@
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-2a3160eca696",
@@ -4839,7 +5109,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-2aceb66051f5",
@@ -4859,7 +5130,8 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "marvell-technology-3a6120257c5e",
@@ -4878,7 +5150,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-bf002f79d202",
@@ -4898,7 +5171,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-0f425094bd5a",
@@ -4915,26 +5189,28 @@
       "summary": "This has been a year of distinct seasons for financial markets. The first quarter was dominated by the joint U.S./Israeli attack on Iran and its aftermath. The second was about booming tech earnings. The third quarter saw a sharp rise in long-term interest rates due, in part, to new leadership at the Federal Reserve. In the fourth quarter, the focus will be…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-0efe9ac0b75e",
-      "contentHash": "b0ec7b4bd916842ad821acc571eed6f97de351e9473484b4becda75c4780b112",
+      "id": "digital-realty-cdf2208a2da4",
+      "contentHash": "60b9adba208b475438e898df9309e75b23c7495ac849b5c9165e8e2b731fc8b7",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526419168/d368817d8k.htm",
       "publishedAt": "2026-10-09T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-09. Accession: 0001193125-26-419168.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Digital Realty Trust, Inc. on 2026-10-09. Accession: 0001193125-26-419168.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-0acf7221b445",
@@ -4954,7 +5230,8 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "marvell-technology-e174afb939fe",
@@ -4973,71 +5250,75 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-0c0dfffb2ce8",
-      "contentHash": "2f4d7bb153e4009ec599a93649c5da82c56c59e2bb6560c75bf0d4c2f6183467",
+      "id": "digital-realty-6af0f5e9db2b",
+      "contentHash": "ae72fc570b9dafa2a9fd96a47dfe6c1f7d9dd6a265b44c4d4eb783e9db86ef7a",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526415815/d106844d8k.htm",
       "publishedAt": "2026-10-06T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-06. Accession: 0001193125-26-415815.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Digital Realty Trust, Inc. on 2026-10-06. Accession: 0001193125-26-415815.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-5f39be768629",
-      "contentHash": "c523b8c6693a29e2ec4ba8153f99c73363a1c78f43adc1fd6302ba38d0d57ac2",
+      "id": "digital-realty-5f3f91ea3918",
+      "contentHash": "e88378483564f790c65019e109d3ea42f2d97acca868626f989a0b8b8b73e436",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526415814/d191285d8k.htm",
       "publishedAt": "2026-10-06T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-06. Accession: 0001193125-26-415814.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Digital Realty Trust, Inc. on 2026-10-06. Accession: 0001193125-26-415814.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "digital-realty-5a39e2dce018",
-      "contentHash": "376be68859de2a6c82cbab64920b23a470410d28e78e720c60f622d5bd11f74a",
+      "id": "digital-realty-365a12500c42",
+      "contentHash": "cd2e742287142b175f981d648b542c06e0a1bfdd3a2ff6ca75d99c9833acd30d",
       "firm": "Digital Realty",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (DLR 8-K)",
       "sourceId": "digital-realty-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Digital Realty Trust, Inc. (DLR) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526414921/d178810d8k.htm",
       "publishedAt": "2026-10-06T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-10-06. Accession: 0001193125-26-414921.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Digital Realty Trust, Inc. on 2026-10-06. Accession: 0001193125-26-414921.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "palantir-70b9c034a53a",
       "contentHash": "4a03d0e7a1f35bcf335d0363f18a1514fe4689678a7424d11de620fc04912be9",
       "firm": "Palantir",
       "firmType": "Applications",
-      "category": "financial",
+      "category": "applications",
       "series": "Palantir Blog",
       "sourceId": "palantir-blog-rss",
       "contentType": "article",
@@ -5049,7 +5330,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-78d1c102e7d0",
@@ -5068,7 +5350,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "broadcom-88cc9d164e27",
@@ -5087,7 +5370,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-b89a4e002aac",
@@ -5107,7 +5391,8 @@
         "Datacenters",
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "amd-fd2958afcc5f",
@@ -5127,27 +5412,29 @@
         "Chip Development",
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "vertiv-b07ce2e1376f",
-      "contentHash": "ef73f19ab54f6b65a8f554b06a318f362d69d96d6e649516c8027cb6950dcb11",
+      "id": "vertiv-2082f7e1865a",
+      "contentHash": "30d27d2f776c595b6cc30abe82b34b768aa9ebc3afba57776b228ad2712ce233",
       "firm": "Vertiv",
       "firmType": "Infrastructure & Datacenters",
-      "category": "financial",
+      "category": "infrastructure",
       "series": "SEC Filings (VRT 8-K)",
       "sourceId": "vertiv-sec-edgar",
       "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "title": "Vertiv Holdings Co (VRT) Form 8-K — 8-K",
       "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026063311/vrt-20260924.htm",
       "publishedAt": "2026-09-24T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-09-24. Accession: 0001628280-26-063311.",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Vertiv Holdings Co on 2026-09-24. Accession: 0001628280-26-063311.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters",
         "Power"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-b8f953c58fdf",
@@ -5166,7 +5453,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackstone-6004c57b7ff7",
@@ -5183,7 +5471,8 @@
       "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-09-22. Accession: 0001193125-26-398100.",
       "summarySource": "sec_json",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-f20e0b9851af",
@@ -5200,7 +5489,8 @@
       "summary": "On balance, I don’t believe that the Federal Reserve should have raised interest rates last week. However, I must confess that there was one reference in Chairman Warsh’s press conference that left me distinctly uneasy. He noted that year-over-year inflation rates, as measured by the core personal consumption expenditure (PCE) deflator and the core consumer…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-c60d2a5e91a3",
@@ -5219,7 +5509,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "micron-technology-b0bcfbe3abf8",
@@ -5239,7 +5530,8 @@
         "Chip Development",
         "Datacenters"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-bddc4d66bba6",
@@ -5256,7 +5548,8 @@
       "summary": "In the Broadway musical, Fiddler on the Roof, Tevye, the well-meaning patriarch of a poor family, has to make some tough choices in a complicated time. Tevye, (who always reminded me of my father-in-law, Bill), has trouble deciding and three times during the play the music comes to a halt as he wanders through a long soliloquy of “on the other hand’s”. The…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-6619d1f2d82a",
@@ -5273,7 +5566,8 @@
       "summary": "The era of low growth, low inflation and super-low interest rates that followed the Great Financial Crisis was christened by Mohamed El-Erian as “The New Normal”. While this episode largely came to an end with the post-pandemic growth and inflation surge, real interest rates had generally remained below the levels that prevailed in the decades before the fi…",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "intel-0f1f152ce746",
@@ -5292,7 +5586,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "blackrock-df8837c8a93e",
@@ -5309,7 +5604,8 @@
       "summary": "2026 saw markets catch up with the new macro regime. Our forthcoming Global Outlook tackles the big questions facing investors in 2027. As we approach 2027, investors face big questions about what comes next – for AI, the global economy and financial markets.",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "fidelity-71bb1f88905d",
@@ -5328,7 +5624,8 @@
       "aiLayers": [
         "Compute"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "fidelity-2a2a8d34528c",
@@ -5347,7 +5644,8 @@
       "aiLayers": [
         "Chip Development"
       ],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-4d0e10683625",
@@ -5364,7 +5662,8 @@
       "summary": "December 3, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-f18af0067fee",
@@ -5381,7 +5680,8 @@
       "summary": "November 30, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-de1d2a375ed9",
@@ -5398,7 +5698,8 @@
       "summary": "November 25, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-589e5aecb51e",
@@ -5415,7 +5716,8 @@
       "summary": "November 23, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-82d67abbf508",
@@ -5432,7 +5734,8 @@
       "summary": "November 20, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-d0d8378d4e0a",
@@ -5449,7 +5752,8 @@
       "summary": "November 19, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-327c271a9bc5",
@@ -5466,7 +5770,8 @@
       "summary": "November 13, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-79085f816949",
@@ -5483,7 +5788,8 @@
       "summary": "November 11, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-a66238fc0dec",
@@ -5500,7 +5806,8 @@
       "summary": "November 9, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-2a45e8339518",
@@ -5517,7 +5824,8 @@
       "summary": "November 5, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-df8c8b16faaf",
@@ -5534,7 +5842,8 @@
       "summary": "November 4, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-aed92ccc592f",
@@ -5551,7 +5860,8 @@
       "summary": "October 27, 2026",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": true
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
@@ -5568,7 +5878,8 @@
       "summary": "Browse our Weekly Market Recap for a summary of the latest U.S. stock market headlines and insights, including an update on the S&P 500 returns.",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "morgan-stanley-626f67bba153",
@@ -5585,7 +5896,8 @@
       "summary": "",
       "summarySource": "html",
       "aiLayers": [],
-      "isAiRelated": false
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     }
   ]
 }

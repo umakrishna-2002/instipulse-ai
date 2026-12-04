@@ -19,6 +19,47 @@ const FORMAT_LABELS = {
 
 const CAPITAL_TYPES = new Set(["Asset Manager", "Investment Bank", "Private Equity"]);
 
+const AI_LAYER_TO_TAB = {
+  "Chip Development": "chips",
+  Datacenters: "infra",
+  Power: "infra",
+  Compute: "software",
+};
+
+const CATEGORY_TO_TAB = {
+  financial: "capital",
+  chip_builders: "chips",
+  infrastructure: "infra",
+  cloud_labs: "software",
+  applications: "apps",
+};
+
+function readStorage(key, fallback) {
+  try {
+    const value = localStorage.getItem(key);
+    return value === null ? fallback : value;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeStorage(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Storage unavailable or blocked; continue without persisting.
+  }
+}
+
+function loadSavedIds() {
+  try {
+    const parsed = JSON.parse(readStorage(STORAGE_SAVED, "[]"));
+    return new Set(Array.isArray(parsed) ? parsed : []);
+  } catch {
+    return new Set();
+  }
+}
+
 const state = {
   items: [],
   sourceStatus: [],
@@ -29,30 +70,48 @@ const state = {
   showFilings: false,
   days: "ALL",
   query: "",
-  saved: new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || "[]")),
+  saved: loadSavedIds(),
   activeItem: null,
 };
 
 const $ = (id) => document.getElementById(id);
 
 function classifyLayers(item) {
-  if (CAPITAL_TYPES.has(item.firmType)) return ["capital"];
-  if (item.firmType === "Chip & Infra Builders") return ["chips"];
-  if (item.firmType === "Infrastructure & Datacenters") return ["infra"];
-  if (item.firmType === "Cloud & AI Labs") return ["software"];
-  if (item.firmType === "Applications") return ["apps"];
-  return ["capital"];
+  const layers = [];
+  const addLayer = (layer) => {
+    if (layer && !layers.includes(layer)) layers.push(layer);
+  };
+
+  if (CAPITAL_TYPES.has(item.firmType)) addLayer("capital");
+  else if (item.firmType === "Chip & Infra Builders") addLayer("chips");
+  else if (item.firmType === "Infrastructure & Datacenters") addLayer("infra");
+  else if (item.firmType === "Cloud & AI Labs") addLayer("software");
+  else if (item.firmType === "Applications") addLayer("apps");
+  else if (CATEGORY_TO_TAB[item.category]) addLayer(CATEGORY_TO_TAB[item.category]);
+
+  if (Array.isArray(item.aiLayers)) {
+    for (const tag of item.aiLayers) {
+      addLayer(AI_LAYER_TO_TAB[tag]);
+    }
+  }
+
+  return layers.length > 0 ? layers : ["capital"];
 }
 
 function primaryLayer(item) {
   return item._layers[0] || "capital";
 }
 
+function parseTimestamp(iso) {
+  if (!iso) return null;
+  const ts = new Date(iso).getTime();
+  return Number.isNaN(ts) ? null : ts;
+}
+
 function formatDate(iso) {
-  if (!iso) return "—";
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return "—";
-  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  const ts = parseTimestamp(iso);
+  if (ts === null) return "—";
+  return new Date(ts).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 }
 
 function escapeHtml(str) {
@@ -76,7 +135,7 @@ function safeUrl(rawUrl) {
 function toggleSave(id) {
   if (state.saved.has(id)) state.saved.delete(id);
   else state.saved.add(id);
-  localStorage.setItem(STORAGE_SAVED, JSON.stringify([...state.saved]));
+  writeStorage(STORAGE_SAVED, JSON.stringify([...state.saved]));
   render();
   if (state.activeItem && state.activeItem.id === id) {
     updateDrawerSaveBtn();
@@ -96,8 +155,10 @@ function matchesFormat(item) {
 }
 
 function matchesDateRange(item, now) {
-  if (state.days === "ALL" || !item.publishedAt) return true;
-  const ageDays = (now - new Date(item.publishedAt).getTime()) / 86400000;
+  if (state.days === "ALL") return true;
+  const ts = parseTimestamp(item.publishedAt);
+  if (ts === null) return false;
+  const ageDays = (now - ts) / 86400000;
   return ageDays <= Number(state.days);
 }
 
@@ -111,13 +172,22 @@ function getFilteredItems() {
   const now = Date.now();
   const q = state.query.trim().toLowerCase();
 
-  return state.items.filter((item) => {
-    if (!matchesLayer(item)) return false;
-    if (state.firms.size > 0 && !state.firms.has(item.firm)) return false;
-    if (!matchesFormat(item)) return false;
-    if (!matchesDateRange(item, now)) return false;
-    return matchesQuery(item, q);
-  });
+  return state.items
+    .filter((item) => {
+      if (!matchesLayer(item)) return false;
+      if (state.firms.size > 0 && !state.firms.has(item.firm)) return false;
+      if (!matchesFormat(item)) return false;
+      if (!matchesDateRange(item, now)) return false;
+      return matchesQuery(item, q);
+    })
+    .sort((a, b) => {
+      const ta = parseTimestamp(a.publishedAt);
+      const tb = parseTimestamp(b.publishedAt);
+      if (ta === null && tb === null) return 0;
+      if (ta === null) return 1;
+      if (tb === null) return -1;
+      return tb - ta;
+    });
 }
 
 function updateLayerCounts() {
@@ -141,7 +211,7 @@ function renderCardHtml(item, isHero = false, isLead = false) {
   const meta = LAYER_META[pLayer] || LAYER_META.capital;
   const isSaved = state.saved.has(item.id);
   const cls = getCardClass(isHero, isLead);
-  const summary = item.aiSummary || item.summary || "No summary available. Click to read the full primary dispatch.";
+  const summary = item.summary || "No summary available. Click to read the full primary dispatch.";
 
   return `
     <article class="${cls} accent-${pLayer}" data-id="${escapeHtml(item.id)}">
@@ -273,7 +343,7 @@ function openDrawer(item) {
     <span>•</span>
     <span>${FORMAT_LABELS[item.contentType] || item.contentType}</span>
   `;
-  $("drawerSummary").textContent = item.aiSummary || item.summary || "No summary excerpt available for this dispatch.";
+  $("drawerSummary").textContent = item.summary || "No summary excerpt available for this dispatch.";
   $("drawerReadLink").href = safeUrl(item.url);
   updateDrawerSaveBtn();
   $("drawerBackdrop").hidden = false;
@@ -365,7 +435,7 @@ function renderHealthDialog() {
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
-  localStorage.setItem(STORAGE_THEME, theme);
+  writeStorage(STORAGE_THEME, theme);
   $("themeBtn").textContent = theme === "dark" ? "Light" : "Dark";
 }
 
@@ -542,10 +612,11 @@ function bindEvents() {
 }
 
 async function init() {
-  applyTheme(localStorage.getItem(STORAGE_THEME) || "light");
+  applyTheme(readStorage(STORAGE_THEME, "light"));
   bindEvents();
   try {
     const res = await fetch("./data/articles.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.generatedAt = data.generatedAt;
     state.sourceStatus = data.sourceStatus || [];
