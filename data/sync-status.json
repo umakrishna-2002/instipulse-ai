@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T11:22:02.805Z",
+  "generatedAt": "2026-12-04T14:20:15.783Z",
   "summary": {
-    "totalItems": 269,
-    "aiRelatedCount": 231,
+    "totalItems": 270,
+    "aiRelatedCount": 232,
     "byFirm": {
       "Hugging Face": 12,
       "Google Cloud": 12,
@@ -12,15 +12,15 @@
       "OpenAI": 12,
       "Salesforce": 10,
       "Equinix": 10,
-      "GitHub": 10,
       "AMD": 18,
+      "GitHub": 10,
+      "Microsoft Azure": 11,
       "Google DeepMind": 12,
       "AWS": 15,
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
-      "Microsoft Azure": 10,
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
@@ -34,7 +34,7 @@
       "Google": 12
     },
     "byAiLayer": {
-      "Datacenters": 67,
+      "Datacenters": 68,
       "Chip Development": 87,
       "Compute": 93,
       "Power": 19
@@ -282,11 +282,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 0
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 9
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -429,7 +429,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "google-cloud-rss",

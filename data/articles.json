@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T11:22:02.805Z",
+  "generatedAt": "2026-12-04T14:20:15.783Z",
   "summary": {
-    "totalItems": 269,
-    "aiRelatedCount": 231,
+    "totalItems": 270,
+    "aiRelatedCount": 232,
     "byFirm": {
       "Hugging Face": 12,
       "Google Cloud": 12,
@@ -12,15 +12,15 @@
       "OpenAI": 12,
       "Salesforce": 10,
       "Equinix": 10,
-      "GitHub": 10,
       "AMD": 18,
+      "GitHub": 10,
+      "Microsoft Azure": 11,
       "Google DeepMind": 12,
       "AWS": 15,
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
-      "Microsoft Azure": 10,
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
@@ -34,7 +34,7 @@
       "Google": 12
     },
     "byAiLayer": {
-      "Datacenters": 67,
+      "Datacenters": 68,
       "Chip Development": 87,
       "Compute": 93,
       "Power": 19
@@ -282,11 +282,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 0
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 9
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -429,7 +429,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "google-cloud-rss",
@@ -1202,6 +1202,27 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-36b89712f701",
+      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "morgan-stanley-cb14e10d2f31",
       "contentHash": "9bf44097d6b70aa785543f86d1ee294e4b6b8ce28b5a37327b48a2f3b3e19ad6",
       "firm": "Morgan Stanley",
@@ -1415,27 +1436,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-36b89712f701",
-      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
-      "publishedAt": "2026-12-02T18:30:00.000Z",
-      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "nvidia-374655cb0b59",
       "contentHash": "4eb205dd57e198cfd208f70b31b073a02f750a63ef2d989cd93220327240f186",
       "firm": "NVIDIA",
@@ -1495,6 +1495,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "microsoft-azure-21ed44022e87",
+      "contentHash": "ef4157c9f9cd1fa2947283aafb194ff0131ccb537fdeaffc7c52f210f8b2488f",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T14:20:15.773Z"
+    },
+    {
       "id": "google-cloud-0d2e8839f053",
       "contentHash": "f1f2fe6719a5e7eab02675e0990222c0d59a9c39e03103d0055c9b61061e5d22",
       "firm": "Google Cloud",
@@ -1540,7 +1560,7 @@
     },
     {
       "id": "google-cloud-f95f1a50f291",
-      "contentHash": "1a846fb0c7a543eafda69641bf955cff62c0f1a8903c66e6647014da80643693",
+      "contentHash": "23c35a62db84455e0e1ff88f05c7baf6d13197132c1404b31a75e0b387cf201c",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1562,7 +1582,7 @@
     },
     {
       "id": "google-cloud-e4355b221504",
-      "contentHash": "4215502ad80764a0d6cea61bc90e990c3c0c85436b710abb59e923b296212f27",
+      "contentHash": "ac8888244419396cd01b5bcd2700710d5a296009e9db108581560ab70dd4065b",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1779,6 +1799,47 @@
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "summarySource": "rss",
       "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-5a8a86c4de2a",
+      "contentHash": "697275812e8ff36635361ab00bb65cc470adf8109a17715d3b458d0fd2b02eef",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "AMD Versal™ RF Series: Shrink the System, Not the RF Performance",
+      "url": "https://www.amd.com/en/blogs/2026/amd-versal-rf-series-shrink-the-system-not-the-rf.html",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Shrink RF system size without sacrificing capability. AMD Versal™ RF Series combines integrated RF and signal processing for SWaP-optimized designs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-210f8dbece08",
+      "contentHash": "64d7a65374b947ed23a3760bc43fa181160f8700867cf15be0defb303908f99f",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Accelerating Data Movement Between Storage and AI Compute",
+      "url": "https://www.amd.com/en/blogs/by-author/accelerating-data-movement-between-storage-and-ai-compute-.html",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Faster Storage-to-GPU Data Movement for AI | AMD See how AMD Pensando™ Pollara 400 AI NIC and Salina DPU keep GPUs fed with data, offload the CPU, and…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
         "Compute"
       ],
       "isAiRelated": true,
@@ -2046,47 +2107,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-5a8a86c4de2a",
-      "contentHash": "697275812e8ff36635361ab00bb65cc470adf8109a17715d3b458d0fd2b02eef",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "AMD Versal™ RF Series: Shrink the System, Not the RF Performance",
-      "url": "https://www.amd.com/en/blogs/2026/amd-versal-rf-series-shrink-the-system-not-the-rf.html",
-      "publishedAt": "2026-12-01T18:30:00.000Z",
-      "summary": "Shrink RF system size without sacrificing capability. AMD Versal™ RF Series combines integrated RF and signal processing for SWaP-optimized designs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-210f8dbece08",
-      "contentHash": "64d7a65374b947ed23a3760bc43fa181160f8700867cf15be0defb303908f99f",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Accelerating Data Movement Between Storage and AI Compute",
-      "url": "https://www.amd.com/en/blogs/by-author/accelerating-data-movement-between-storage-and-ai-compute-.html",
-      "publishedAt": "2026-12-01T18:30:00.000Z",
-      "summary": "Faster Storage-to-GPU Data Movement for AI | AMD See how AMD Pensando™ Pollara 400 AI NIC and Salina DPU keep GPUs fed with data, offload the CPU, and…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-cloud-6090899a540b",
       "contentHash": "7d159484336971bc328554a3964edf9b52eef3597642e9a1385584dd51fae48e",
       "firm": "Google Cloud",
@@ -2287,6 +2307,46 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-1140a8619117",
+      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Scaling Private Research AI with AMD and Liqid",
+      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-1cae5b8b3bba",
+      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "hugging-face-99a2d14bbd75",
       "contentHash": "789813bf24be38f733b513a9b964d8e52717a17f9450390d6781ef2e06c9bea7",
       "firm": "Hugging Face",
@@ -2341,46 +2401,6 @@
       "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-1140a8619117",
-      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Scaling Private Research AI with AMD and Liqid",
-      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
-      "publishedAt": "2026-11-30T18:30:00.000Z",
-      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-1cae5b8b3bba",
-      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
-      "publishedAt": "2026-11-30T18:30:00.000Z",
-      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
@@ -2549,7 +2569,7 @@
       "contentType": "article",
       "title": "Collecting Logs for the AMD Manageability Solution",
       "url": "https://www.amd.com/en/blogs/2026/Collecting_Logs_for_the_AMD_Manageability_Solution.html",
-      "publishedAt": "2026-11-29T18:30:00.000Z",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "summary": "Where the AMD manageability logs live — AMS, ACMS, AMA, DASH CLI logs — and exactly what to collect and send with a support request.",
       "summarySource": "html",
       "aiLayers": [
@@ -2729,6 +2749,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-d63430da7a4b",
+      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
+      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "morgan-stanley-f1f9eb91882d",
       "contentHash": "7b73510acf3c456211ceb8bb73659193427f1dafcce9937fbeed16c3a943d100",
       "firm": "Morgan Stanley",
@@ -2763,26 +2803,6 @@
       "aiLayers": [
         "Chip Development",
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-d63430da7a4b",
-      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
-      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
-      "publishedAt": "2026-11-24T18:30:00.000Z",
-      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
@@ -3290,6 +3310,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-efbcd952d71c",
+      "contentHash": "7d3e9ffe737067ea624a32f8994d67c54ccb497eee8d6196cb4e658de6f8002c",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Bringing Enterprise Knowledge to AI with Cohere Compass, advanced by AMD",
+      "url": "https://www.amd.com/en/blogs/2026/bringing-enterprise-knowledge-to-ai-with-cohere-compass.html",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "summary": "AMD and Cohere connect AI to enterprise knowledge with private search and retrieval, supporting data control and evolving AI workflows",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "google-deepmind-30f8ba18bd7c",
       "contentHash": "46a972ded223acfda9904505ee6e5b5f5e6c1fba8ade29567ddf127decaa0341",
       "firm": "Google DeepMind",
@@ -3345,26 +3385,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-efbcd952d71c",
-      "contentHash": "7d3e9ffe737067ea624a32f8994d67c54ccb497eee8d6196cb4e658de6f8002c",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Bringing Enterprise Knowledge to AI with Cohere Compass, advanced by AMD",
-      "url": "https://www.amd.com/en/blogs/2026/bringing-enterprise-knowledge-to-ai-with-cohere-compass.html",
-      "publishedAt": "2026-11-18T18:30:00.000Z",
-      "summary": "AMD and Cohere connect AI to enterprise knowledge with private search and retrieval, supporting data control and evolving AI workflows",
-      "summarySource": "html",
-      "aiLayers": [
         "Chip Development"
       ],
       "isAiRelated": true,
