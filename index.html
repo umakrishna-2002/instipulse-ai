@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self';" />
-  <title>THE AI ECONOMY WIRE — Institutional &amp; Infrastructure Intelligence</title>
+  <title>CapStack</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -18,12 +18,7 @@
 <body>
   <header class="masthead">
     <div class="masthead-left">
-      <div class="masthead-kicker">
-        <span>PRIMARY SOURCES ONLY</span>
-        <span>•</span>
-        <span id="issueMeta">LOADING WIRE…</span>
-      </div>
-      <h1 class="masthead-title">The AI Economy Wire</h1>
+      <h1 class="masthead-title">CapStack</h1>
     </div>
     <div class="masthead-right">
       <div class="search-box">
@@ -31,7 +26,6 @@
           aria-label="Search dispatches" />
         <button id="searchClear" class="search-clear" type="button" hidden>×</button>
       </div>
-      <button id="healthBtn" class="btn-outline" type="button">Sources</button>
       <button id="themeBtn" class="btn-outline" type="button">Dark</button>
     </div>
   </header>
@@ -39,42 +33,42 @@
   <div class="filter-bar-wrap">
     <div class="filter-bar">
       <nav class="layer-pills" id="layerPills" aria-label="AI Economy Layers">
-        <button type="button" class="layer-pill active" data-layer="all">
+        <button type="button" class="layer-pill active" data-layer="home">
+          <span>Home</span>
+        </button>
+        <button type="button" class="layer-pill" data-layer="all">
           <span>All Wire</span>
-          <span class="layer-count" id="cnt-all">0</span>
         </button>
         <button type="button" class="layer-pill" data-layer="capital">
           <span class="layer-dot dot-capital"></span>
           <span>Capital &amp; Research</span>
-          <span class="layer-count" id="cnt-capital">0</span>
         </button>
         <button type="button" class="layer-pill" data-layer="chips">
           <span class="layer-dot dot-chips"></span>
           <span>L1 · Chips</span>
-          <span class="layer-count" id="cnt-chips">0</span>
         </button>
         <button type="button" class="layer-pill" data-layer="infra">
           <span class="layer-dot dot-infra"></span>
           <span>L2 · Infra &amp; Power</span>
-          <span class="layer-count" id="cnt-infra">0</span>
         </button>
         <button type="button" class="layer-pill" data-layer="software">
           <span class="layer-dot dot-software"></span>
           <span>L3 · Software</span>
-          <span class="layer-count" id="cnt-software">0</span>
         </button>
         <button type="button" class="layer-pill" data-layer="apps">
           <span class="layer-dot dot-apps"></span>
           <span>L4 · Applications</span>
-          <span class="layer-count" id="cnt-apps">0</span>
+        </button>
+        <button type="button" class="layer-pill" data-layer="filings">
+          <span class="layer-dot dot-filings"></span>
+          <span>SEC Filings</span>
         </button>
         <button type="button" class="layer-pill" data-layer="saved">
           <span>Saved</span>
-          <span class="layer-count" id="cnt-saved">0</span>
         </button>
       </nav>
 
-      <div class="filter-controls">
+      <div id="filterControls" class="filter-controls" hidden>
         <div class="popover-anchor">
           <button id="companyPickerBtn" class="btn-outline" type="button">
             Companies <span id="companyBadge"></span> ▾
@@ -104,10 +98,6 @@
           </div>
         </div>
 
-        <button id="filingsToggleBtn" class="btn-outline" type="button" title="Toggle SEC 8-K filings in the main stream">
-          8-K Filings: Off
-        </button>
-
         <fieldset class="seg-group" aria-label="Date range">
           <button type="button" class="seg-btn active" data-days="ALL">All</button>
           <button type="button" class="seg-btn" data-days="7">7D</button>
@@ -123,6 +113,26 @@
       <button id="resetAllBtn" class="link-btn" type="button">Reset all filters ×</button>
     </div>
 
+    <section id="homeSection">
+      <div class="section-head">
+        <h2>Latest Queue · Across Firms</h2>
+        <div class="section-head-actions">
+          <span id="homeSub">12 newest dispatches · max 2 per firm</span>
+          <button id="viewAllWireBtn" class="link-btn" type="button">Browse All Wire →</button>
+        </div>
+      </div>
+      <div id="homeLeads" class="bento-leads"></div>
+      <div id="homeGrid" class="bento-grid"></div>
+    </section>
+
+    <section id="filingsSection" hidden>
+      <div class="section-head">
+        <h2>SEC Form 8-K Filings</h2>
+        <span id="filingsCountLabel">0 filings</span>
+      </div>
+      <div id="filingsGrid" class="filings-grid"></div>
+    </section>
+
     <section id="heroSection" hidden>
       <div class="section-head">
         <h2>Front Page · Lead Dispatches</h2>
@@ -131,7 +141,7 @@
       <div id="heroGrid" class="hero-grid"></div>
     </section>
 
-    <section>
+    <section id="feedSection" hidden>
       <div class="section-head">
         <h2 id="feedHeading">Latest Wire</h2>
         <span id="feedCountLabel">0 dispatches</span>
@@ -139,11 +149,6 @@
       <div id="feedGrid" class="feed-grid"></div>
     </section>
   </main>
-
-  <footer class="footer">
-    <span>The AI Economy Wire · Zero-cost official primary sources</span>
-    <span id="footerSync">Synced: —</span>
-  </footer>
 
   <!-- Slide-Over Quick-Read Drawer -->
   <div id="drawerBackdrop" class="drawer-backdrop" hidden>
@@ -165,15 +170,6 @@
       </div>
     </dialog>
   </div>
-
-  <!-- Source Health Dialog -->
-  <dialog id="healthDialog" class="health-dialog">
-    <div class="drawer-top">
-      <strong class="health-title">OFFICIAL SOURCE HEALTH</strong>
-      <button id="healthCloseBtn" class="btn-outline" type="button">Close ×</button>
-    </div>
-    <div id="healthList" class="health-list"></div>
-  </dialog>
 
   <script type="module" src="./app.js"></script>
 </body>

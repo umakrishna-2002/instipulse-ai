@@ -1,26 +1,28 @@
 {
-  "generatedAt": "2026-12-04T14:20:15.783Z",
+  "generatedAt": "2026-12-05T07:03:02.032Z",
   "summary": {
-    "totalItems": 270,
-    "aiRelatedCount": 232,
+    "totalItems": 334,
+    "aiRelatedCount": 278,
     "byFirm": {
-      "Hugging Face": 12,
-      "Google Cloud": 12,
-      "NVIDIA": 22,
-      "Databricks": 10,
-      "Morgan Stanley": 26,
-      "OpenAI": 12,
-      "Salesforce": 10,
+      "Databricks": 13,
+      "Morgan Stanley": 27,
+      "Meta": 25,
+      "Salesforce": 12,
+      "NVIDIA": 24,
+      "Google Cloud": 18,
+      "OpenAI": 14,
+      "AWS": 16,
+      "Hugging Face": 13,
+      "Oracle": 18,
+      "AMD": 21,
       "Equinix": 10,
-      "AMD": 18,
       "GitHub": 10,
-      "Microsoft Azure": 11,
       "Google DeepMind": 12,
-      "AWS": 15,
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
+      "Microsoft Azure": 10,
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
@@ -29,15 +31,15 @@
       "Constellation Energy": 2,
       "Blackstone": 11,
       "Digital Realty": 7,
+      "Google": 13,
       "BlackRock": 1,
-      "Fidelity": 2,
-      "Google": 12
+      "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 68,
-      "Chip Development": 87,
-      "Compute": 93,
-      "Power": 19
+      "Datacenters": 91,
+      "Chip Development": 101,
+      "Compute": 117,
+      "Power": 21
     }
   },
   "sourceStatus": [
@@ -78,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "ms-ideas-html",
@@ -234,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "amd-ir-rss",
@@ -270,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 8,
-      "filteredOut": 2,
+      "itemCount": 9,
+      "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 3
     },
     {
       "id": "broadcom-ir-rss",
@@ -282,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 9
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -390,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "aws-ml-rss",
@@ -401,6 +403,45 @@
       "officialPageUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "status": "ok",
       "itemCount": 15,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 1
+    },
+    {
+      "id": "meta-engineering-rss",
+      "firm": "Meta",
+      "series": "Engineering at Meta",
+      "type": "rss",
+      "url": "https://engineering.fb.com/feed/",
+      "officialPageUrl": "https://engineering.fb.com/",
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "meta-newsroom-rss",
+      "firm": "Meta",
+      "series": "Meta Newsroom",
+      "type": "rss",
+      "url": "https://about.fb.com/news/feed/",
+      "officialPageUrl": "https://about.fb.com/news/",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "meta-sec-edgar",
+      "firm": "Meta",
+      "series": "SEC Filings (META 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001326801.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001326801",
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
       "error": null,
       "retainedCount": 0
@@ -429,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "google-cloud-rss",
@@ -440,6 +481,32 @@
       "officialPageUrl": "https://cloud.google.com/blog/",
       "status": "ok",
       "itemCount": 12,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 6
+    },
+    {
+      "id": "oracle-oci-rss",
+      "firm": "Oracle",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "type": "rss",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/rss",
+      "officialPageUrl": "https://blogs.oracle.com/cloud-infrastructure/",
+      "status": "ok",
+      "itemCount": 12,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "oracle-sec-edgar",
+      "firm": "Oracle",
+      "series": "SEC Filings (ORCL 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439",
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
       "error": null,
       "retainedCount": 0
@@ -507,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "deepmind-blog-rss",
@@ -533,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "databricks-blog-rss",
@@ -546,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 3
     },
     {
       "id": "github-blog-rss",
@@ -572,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "palantir-blog-rss",

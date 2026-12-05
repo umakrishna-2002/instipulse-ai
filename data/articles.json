@@ -1,26 +1,28 @@
 {
-  "generatedAt": "2026-12-04T14:20:15.783Z",
+  "generatedAt": "2026-12-05T07:03:02.032Z",
   "summary": {
-    "totalItems": 270,
-    "aiRelatedCount": 232,
+    "totalItems": 334,
+    "aiRelatedCount": 278,
     "byFirm": {
-      "Hugging Face": 12,
-      "Google Cloud": 12,
-      "NVIDIA": 22,
-      "Databricks": 10,
-      "Morgan Stanley": 26,
-      "OpenAI": 12,
-      "Salesforce": 10,
+      "Databricks": 13,
+      "Morgan Stanley": 27,
+      "Meta": 25,
+      "Salesforce": 12,
+      "NVIDIA": 24,
+      "Google Cloud": 18,
+      "OpenAI": 14,
+      "AWS": 16,
+      "Hugging Face": 13,
+      "Oracle": 18,
+      "AMD": 21,
       "Equinix": 10,
-      "AMD": 18,
       "GitHub": 10,
-      "Microsoft Azure": 11,
       "Google DeepMind": 12,
-      "AWS": 15,
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
+      "Microsoft Azure": 10,
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
@@ -29,15 +31,15 @@
       "Constellation Energy": 2,
       "Blackstone": 11,
       "Digital Realty": 7,
+      "Google": 13,
       "BlackRock": 1,
-      "Fidelity": 2,
-      "Google": 12
+      "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 68,
-      "Chip Development": 87,
-      "Compute": 93,
-      "Power": 19
+      "Datacenters": 91,
+      "Chip Development": 101,
+      "Compute": 117,
+      "Power": 21
     }
   },
   "sourceStatus": [
@@ -78,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "ms-ideas-html",
@@ -234,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "amd-ir-rss",
@@ -270,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 8,
-      "filteredOut": 2,
+      "itemCount": 9,
+      "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 3
     },
     {
       "id": "broadcom-ir-rss",
@@ -282,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 9
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -390,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "aws-ml-rss",
@@ -401,6 +403,45 @@
       "officialPageUrl": "https://aws.amazon.com/blogs/machine-learning/",
       "status": "ok",
       "itemCount": 15,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 1
+    },
+    {
+      "id": "meta-engineering-rss",
+      "firm": "Meta",
+      "series": "Engineering at Meta",
+      "type": "rss",
+      "url": "https://engineering.fb.com/feed/",
+      "officialPageUrl": "https://engineering.fb.com/",
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "meta-newsroom-rss",
+      "firm": "Meta",
+      "series": "Meta Newsroom",
+      "type": "rss",
+      "url": "https://about.fb.com/news/feed/",
+      "officialPageUrl": "https://about.fb.com/news/",
+      "status": "ok",
+      "itemCount": 10,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "meta-sec-edgar",
+      "firm": "Meta",
+      "series": "SEC Filings (META 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001326801.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001326801",
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
       "error": null,
       "retainedCount": 0
@@ -429,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "google-cloud-rss",
@@ -440,6 +481,32 @@
       "officialPageUrl": "https://cloud.google.com/blog/",
       "status": "ok",
       "itemCount": 12,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 6
+    },
+    {
+      "id": "oracle-oci-rss",
+      "firm": "Oracle",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "type": "rss",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/rss",
+      "officialPageUrl": "https://blogs.oracle.com/cloud-infrastructure/",
+      "status": "ok",
+      "itemCount": 12,
+      "filteredOut": 0,
+      "error": null,
+      "retainedCount": 0
+    },
+    {
+      "id": "oracle-sec-edgar",
+      "firm": "Oracle",
+      "series": "SEC Filings (ORCL 8-K)",
+      "type": "sec_json",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439",
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
       "error": null,
       "retainedCount": 0
@@ -507,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "deepmind-blog-rss",
@@ -533,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "databricks-blog-rss",
@@ -546,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 3
     },
     {
       "id": "github-blog-rss",
@@ -572,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "palantir-blog-rss",
@@ -602,6 +669,465 @@
     }
   ],
   "items": [
+    {
+      "id": "databricks-4eaac5604753",
+      "contentHash": "358606984ca916f56254d7eba9d7a8f8898da1c2b30e4a80b95b81ab767e2213",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Fair and adaptive admission control for multi-tenant systems",
+      "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+      "publishedAt": "2026-12-04T21:20:00.000Z",
+      "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "morgan-stanley-f929b8854da7",
+      "contentHash": "81ae023e8fd100c66ae5aedc29c33a24196aa9a44a4a90b587d2503e8ec66dfd",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Fixed Income Enters 2027 on Firmer Footing",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/754e8e14-d6bc-4f95-a687-1f03bfa5c53b.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-04T21:00:00.000Z",
+      "summary": "After a year that tested every asset class, our Global Head of Fixed Income Research Andrew Sheets lays out a constructive view for bonds in 2027.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "meta-b30c7b5a5e43",
+      "contentHash": "06391f55f0fcc79deb021d93e95954627db0dda87226b7235b41ff6a7b785df2",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "publishedAt": "2026-12-04T18:56:54.000Z",
+      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating e…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "databricks-e6a311c012a4",
+      "contentHash": "5232a9cc656ad722018319f5d8481a69178f97f49bb50a41fdca924b1b2dd46a",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How to read Unity Catalog Iceberg tables on GCP",
+      "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+      "publishedAt": "2026-12-04T18:10:00.000Z",
+      "summary": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "salesforce-21ba2b931c01",
+      "contentHash": "fa79eeece40c070ed249349c6779ba546cba2049ae5666914a4998c4cb3bc307",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "2026 World Tour NY Keynote in Under 5 Minutes",
+      "url": "https://www.salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes/",
+      "publishedAt": "2026-12-04T18:00:31.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "databricks-0641e33ba5e5",
+      "contentHash": "de8ef43ab79aff427eae2231f9b4756b089da3e7b209931b64c43a181863c326",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+      "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "nvidia-d4e34e5254a7",
+      "contentHash": "2edba3e233c82fa9269400b05dde88b842c135ffdc719d72058cc8fe293d7237",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "publishedAt": "2026-12-04T17:49:23.000Z",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,... When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint, precision, and inference engine, then tuning the k…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-6e484b799d37",
+      "contentHash": "684a69c50f04523870019df641cb74c676b6d11589fe02e448d3dcb81f0bb49d",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "A guide to improve your brand safety",
+      "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to:…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-5f3ad0b20593",
+      "contentHash": "9262162e0766682e59b7a2cdca370c25df6f0b26331ac06a0a82a2658b24f4ca",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for distributed training. Furthermore, their process…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-4a26a2d81d67",
+      "contentHash": "2e5db365dbadd265209275bb3d885abc1a4695a0b7e0137c9f9722b583a1d790",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a national digital transformation agenda. An…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "59b2df770e5bd8934f03a7d20d7a5c67525c35ed064b85e20101a62177a2088c",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-731dcfca3a89",
+      "contentHash": "2d35e35fded8e68dad7706c21040244260f1dd48d74d53b12a069b33f6b1686c",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "With Gemini, you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your account…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "nvidia-f97b5ac1c97a",
+      "contentHash": "1bb78584eccb6dff4bb2e216dd91937ff5010ca87224ae14952dc4bb2ad1133c",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at... In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at scale? This post introduces Tensor Flop…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "openai-05e05a049ffc",
+      "contentHash": "92751a3d1032c8c0dead9a7f9ff86df651cbeec470101c33866cb0f46824b223",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "salesforce-0be544da04b7",
+      "contentHash": "5c256b707f3dc0fefccbcb61c1b7773ecbfd968f91594fad6d3081b21fee3082",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Don’t vibe code your CRM — vibe code with it",
+      "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "aws-d1fc12d92af4",
+      "contentHash": "2c80df41728ffe0c4bd9949ad0c34100a0de762bb470531ead5ca9d925f94d48",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "publishedAt": "2026-12-04T15:47:36.000Z",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "hugging-face-eb42677aeb7a",
+      "contentHash": "a7268938caca926613b7511d00749e55d9b081ec6930a035e22b82f7e6c66c9f",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "meta-bf139979e8ec",
+      "contentHash": "93c4222bf3a77072b2fc31d7ca03dedf0158dcd46e1f3e18c03213d66b6332cc",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+      "publishedAt": "2026-12-04T15:00:37.000Z",
+      "summary": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months. The post Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-936d96c1c0e1",
+      "contentHash": "19bb384ad36c378dfe17cb69113d079c3e9a0ffac92c8e176f4d4af379917267",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "From Cloud Controls to Business Confidence – A practical OCI maturity model",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/from-cloud-controls-to-business-confidence",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "summary": "Cloud maturity is not a once-a-year checklist. It is the ability to make sound decisions repeatedly: protecting critical data, recovering important services, operating efficiently, and investing in the changes that matter most to the business. Oracle’s Well-Architected Framework for Oracle Cloud Infrastructure provides a useful structure for that conversati…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-08670081c300",
+      "contentHash": "b26b835b2ca8c61686e4b14283a1c9adf7c2a26ff8325f49dcd06ff731b298a6",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Deploying ClickHouse on Oracle Kubernetes Engine with OCI Block Volume, Object Storage, and Automated Storage Tiering",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/clickhouse-oke-block-object-tiering",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "summary": "ClickHouse is an open-source, column-oriented database designed for high-performance analytical workloads. Its MergeTree storage engine supports configurable storage policies that determine where data is stored and how it moves between storage tiers. Oracle Cloud Infrastructure (OCI) provides persistent block storage and scalable object storage that custome…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-a04dad88b62b",
+      "contentHash": "3b54fc6b26673d7dc78725d51a4133e0587237ced73e6e4abfbe4d23bb4b3af4",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Console AI in Practice: Assess security risk before making a change",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/console-ai-assess-security-risk-before-a-change",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "summary": "Console AI brings a conversational way to work with Oracle Cloud Infrastructure (OCI) into the Console. Ask about your environment, assess the impact of a change, review and approve the proposed action, and verify the result, all within your existing OCI permissions. Building on our launch announcement, this three-part Console AI in Practice series explores…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "meta-6b562faaaa51",
+      "contentHash": "2367fea35c0c4ebed0bc57d5556df6a0c889ec02aa726e8a3c8ba4ee0cda1f2c",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+      "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+      "publishedAt": "2026-12-04T10:00:25.000Z",
+      "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out one-to-one messaging. Today we’re taking the…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "openai-c6f72add9024",
+      "contentHash": "0e9fb6786eda78217daa194965fb922906ef41ad1723c059d22f25e6b6073e6b",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
     {
       "id": "hugging-face-86019dc1e37d",
       "contentHash": "39d4932da7280aa752df12fa6369e154b4554e7ab46b420b340fcac23f29b699",
@@ -724,6 +1250,27 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-91ba0f9c285b",
+      "contentHash": "d458eb34c25f6013c0ec12ebe45cc446ea6a4eb5efd0d81e91fadd5b27da86e2",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "From cloud training to local inference: edge AI for healthcare and life sciences with OCI and MLflow",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/edge-ai-for-healthcare-and-life-sciences",
+      "publishedAt": "2026-12-03T23:24:00.000Z",
+      "summary": "Healthcare and life sciences organizations generate data wherever care, research, and production take place – from imaging departments and diagnostic laboratories to research facilities and pharmaceutical manufacturing lines. Some AI applications need to process that data locally. An imaging application developed by the implementing organization may flag ac…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "databricks-5078c6e92810",
       "contentHash": "ed1b508be151a1afa6397a9e93bf3cd8a9559aa2ae6f911d84043cd754d9300f",
       "firm": "Databricks",
@@ -762,6 +1309,67 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-e2afc8fde7a0",
+      "contentHash": "61e883a789d26ed84781e285a3103c1d104ff8f0ac3d6354c87774761df567be",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Increasing Inference Capacity with Pebble and AMD",
+      "url": "https://www.amd.com/en/blogs/2026/increasing-inference-capacity-with-pebble-and-amd.html",
+      "publishedAt": "2026-12-03T18:30:00.000Z",
+      "summary": "See how Pebble Sonar tuned GPU power caps and added an inference replica to increase throughput on AMD Instinct™ MI350X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "amd-3b13dd29fafb",
+      "contentHash": "3eb65706b1d4fb2ee34736c98fcf135e7e7c6f42e48b086591a9f05eaa6f5380",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+      "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+      "publishedAt": "2026-12-03T18:30:00.000Z",
+      "summary": "Day 0 support for Qwen4 35B A3B has landed for AMD Ryzen™ AI Max Agentic PCs and Radeon ™ GPUs. Learn how to setup and run locally today.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "amd-45e451eb508f",
+      "contentHash": "5afcc8260a1c8a4f0266ae80ad88f805c20d8f17bd43e232c7561e0ff8e93e6e",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Day 0 support for Qwen 4.0 on AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html",
+      "publishedAt": "2026-12-03T18:30:00.000Z",
+      "summary": "Run Qwen4-35B-A3B on AMD Instinct™ MI350X and MI355X with day-zero vLLM and ATOM support, and faster serving with MXFP4 and FlyDSL.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "nvidia-279a7cd9a9c8",
@@ -824,6 +1432,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-63aff1201243",
+      "contentHash": "cbd13658994aef4d12c7dfd6186f1a792fb3ae8d3b423c9f944b9c338e3eaa64",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+      "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
+      "publishedAt": "2026-12-03T17:00:21.000Z",
+      "summary": "Messenger Kids is moving from a standalone app to an experience within Messenger, giving parents more control and insight. The post New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "google-cloud-bd40a44dfd85",
@@ -905,6 +1531,29 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-cloud-cc381632977b",
+      "contentHash": "bc72561684e0d5ed5596c345e00d06142580eccbf14c18f5226d56b403c970f3",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Data Cloud",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability: Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically re…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "databricks-d66de55ce907",
@@ -1005,6 +1654,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-48118f9d6d17",
+      "contentHash": "5fcdc78a691599a2a3f25e843a5fe7fa3bc346af929eb603240352c7c2240f8b",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "publishedAt": "2026-12-03T14:00:27.000Z",
+      "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "openai-340bf7fa0d84",
@@ -1196,27 +1863,6 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-36b89712f701",
-      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
         "Compute"
       ],
       "isAiRelated": true,
@@ -1436,6 +2082,63 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-36b89712f701",
+      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+      "publishedAt": "2026-12-02T18:30:00.000Z",
+      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-3694e8aaaea2",
+      "contentHash": "ea61027071974b56eb27e6b3d2570cdd0ff3ea30881e4b67cadfbca6f5215a69",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Build Your Facebook Dating Profile With Instagram",
+      "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+      "publishedAt": "2026-12-02T18:00:51.000Z",
+      "summary": "You can now connect Instagram to your Facebook Dating Profile, so your profile represents you even better. The post Build Your Facebook Dating Profile With Instagram appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "meta-5b8992523d26",
+      "contentHash": "e6cd4115273dc2d9d7608d4fb87229078499f16ed808da134590976bf13a946c",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "publishedAt": "2026-12-02T18:00:15.000Z",
+      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly [...] Read More... The post…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "nvidia-374655cb0b59",
       "contentHash": "4eb205dd57e198cfd208f70b31b073a02f750a63ef2d989cd93220327240f186",
       "firm": "NVIDIA",
@@ -1495,26 +2198,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "microsoft-azure-21ed44022e87",
-      "contentHash": "ef4157c9f9cd1fa2947283aafb194ff0131ccb537fdeaffc7c52f210f8b2488f",
-      "firm": "Microsoft Azure",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Microsoft Azure Blog",
-      "sourceId": "azure-blog-rss",
-      "contentType": "article",
-      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T14:20:15.773Z"
-    },
-    {
       "id": "google-cloud-0d2e8839f053",
       "contentHash": "f1f2fe6719a5e7eab02675e0990222c0d59a9c39e03103d0055c9b61061e5d22",
       "firm": "Google Cloud",
@@ -1560,7 +2243,7 @@
     },
     {
       "id": "google-cloud-f95f1a50f291",
-      "contentHash": "23c35a62db84455e0e1ff88f05c7baf6d13197132c1404b31a75e0b387cf201c",
+      "contentHash": "1a846fb0c7a543eafda69641bf955cff62c0f1a8903c66e6647014da80643693",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1582,7 +2265,7 @@
     },
     {
       "id": "google-cloud-e4355b221504",
-      "contentHash": "ac8888244419396cd01b5bcd2700710d5a296009e9db108581560ab70dd4065b",
+      "contentHash": "4215502ad80764a0d6cea61bc90e990c3c0c85436b710abb59e923b296212f27",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1643,6 +2326,47 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-524a724dd270",
+      "contentHash": "be10519635a3e9e3ff7ad3d63b2305c83b71ba7d85c378fc1d311304fff76a2a",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Bringing adaptive AI to the tactical edge with Scaleout and Oracle",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/adaptive-ai-tactical-edge-scaleout-oracle",
+      "publishedAt": "2026-12-02T16:30:00.000Z",
+      "summary": "This blog post is included in our Oracle Defense Ecosystem member spotlight series and is written in collaboration with Salman Toor, CTO & Co-founder of Scaleout Defense and government organizations increasingly rely on sensors, unmanned systems, distributed platforms, and AI-enabled analysis to support mission operations. However, mission-critical data may…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-d8b4940aa276",
+      "contentHash": "4f86f6ebb04aa65d1d435e37a80f738a796f5db950b5dc177f8eea09586543b7",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Balancing Application Latency and Batch Processing on OCI Compute – Oracle Linux 10",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/oci-compute-latency-batch-processing-oracle-linux10",
+      "publishedAt": "2026-12-02T15:30:00.000Z",
+      "summary": "Introduction Background processing can finish quickly while making interactive requests slower. When both workloads share a virtual machine, operators must balance application responsiveness against batch completion deadlines. This case study compares systemd CPU quotas, quota enforcement periods, and relative CPU weights on an Oracle Linux 10 – x86 virtual…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "nvidia-e2055fb9d380",
       "contentHash": "4e9addf665d8b11f19410d32b1264c7a877b22ce1c7b8ea55dd6a35a183781e1",
       "firm": "NVIDIA",
@@ -1682,6 +2406,70 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "oracle-5a6dd87ce3d1",
+      "contentHash": "417fa4cd48d04b990e540d8f715d7096938fac198e14fb3f454947fd30d88997",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Multimodal Analysis on Oracle Cloud Infrastructure",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/multimodal-cdss-oci",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "summary": "Overview Clinical imaging review gains value when teams can compare a study with similar patients. A radiologist may need to find prior examinations with similar imaging characteristics, then refine the results by age, sex, diagnosis, laboratory values, treatment history, or outcomes. PACS and EHR platforms rarely support this combined search across image c…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-5a4a314e8019",
+      "contentHash": "2c64e01faf65fa7bd6d1c0330cc42019a3bc5e94f5bcfe0ad1ad01829d319c3f",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Sovereign tokens: Building a verifiable chain of custody for AI inference",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/sovereign-ai-inference-chain-of-custody",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "summary": "As AI moves into production, infrastructure teams are measuring success in cost per token and response time. For federal agencies and organizations handling sensitive information, another question matters: Can you establish which model and hardware processed a request, under which policy, and how its data was protected along the way? Answering that question…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-f9c9a2b1d9e6",
+      "contentHash": "bcddd34b8bf8dbc228d31552372429f8f16eb6530663e115578e43a5deaa008a",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "OCI and Cohere Expand Confidential AI on NVIDIA Blackwell",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/confidential-ai-oci-cohere-nvidia-blackwell",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "summary": "Larger models with verifiable data protection and cloud deployment choices for enterprise AI are now available Cohere is expanding Model Vault Encrypted on Oracle Cloud Infrastructure (OCI) using NVIDIA Blackwell GPUs, extending confidential AI inference to larger models and more demanding enterprise workloads. The planned integration will support up to eig…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "google-cloud-16bf053e94d1",
@@ -1799,47 +2587,6 @@
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "summarySource": "rss",
       "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-5a8a86c4de2a",
-      "contentHash": "697275812e8ff36635361ab00bb65cc470adf8109a17715d3b458d0fd2b02eef",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "AMD Versal™ RF Series: Shrink the System, Not the RF Performance",
-      "url": "https://www.amd.com/en/blogs/2026/amd-versal-rf-series-shrink-the-system-not-the-rf.html",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Shrink RF system size without sacrificing capability. AMD Versal™ RF Series combines integrated RF and signal processing for SWaP-optimized designs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-210f8dbece08",
-      "contentHash": "64d7a65374b947ed23a3760bc43fa181160f8700867cf15be0defb303908f99f",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Accelerating Data Movement Between Storage and AI Compute",
-      "url": "https://www.amd.com/en/blogs/by-author/accelerating-data-movement-between-storage-and-ai-compute-.html",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Faster Storage-to-GPU Data Movement for AI | AMD See how AMD Pensando™ Pollara 400 AI NIC and Salina DPU keep GPUs fed with data, offload the CPU, and…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
         "Compute"
       ],
       "isAiRelated": true,
@@ -2009,6 +2756,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-caed066afcdd",
+      "contentHash": "5644b4e6b2da924fcad0fa42eeab3610f0fa3b2552eca77aca36a466d76822e0",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Oracle Break Glass for Fusion Cloud: Access and Key Governance Together",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/oracle-break-glass-fusion-access-and-key-controls",
+      "publishedAt": "2026-12-01T21:00:00.000Z",
+      "summary": "Oracle Fusion Cloud Applications protect customer data through controls built into the service. That secure-by-default foundation applies whether or not a customer uses Oracle Break Glass. For eligible Fusion Cloud environments, Oracle Break Glass is an optional customer-control capability for organizations that need greater participation in specified gover…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "nvidia-91dda4afed27",
       "contentHash": "1d55791f54409efb4fcc70772642d4f5f704cc48af66c0133b1299acb2ef5f08",
       "firm": "NVIDIA",
@@ -2030,7 +2797,7 @@
     },
     {
       "id": "nvidia-d3ebfb8cb97f",
-      "contentHash": "141e1a28e46cadad7e8543f7d2a9f986dc990436907e2c7b9467ee0d319dcdf2",
+      "contentHash": "fa4ba6f1b680dfbefc6839eb15733a500e4b66c55299e602025ea6546a1c9de4",
       "firm": "NVIDIA",
       "firmType": "Chip & Infra Builders",
       "category": "chip_builders",
@@ -2040,7 +2807,7 @@
       "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
       "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
       "publishedAt": "2026-12-01T19:40:00.000Z",
-      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space... Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space economy is projected to reach $1.8 trillio…",
+      "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,... The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand, growing satellite constellations collect more imager…",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
@@ -2103,6 +2870,47 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-5a8a86c4de2a",
+      "contentHash": "697275812e8ff36635361ab00bb65cc470adf8109a17715d3b458d0fd2b02eef",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "AMD Versal™ RF Series: Shrink the System, Not the RF Performance",
+      "url": "https://www.amd.com/en/blogs/2026/amd-versal-rf-series-shrink-the-system-not-the-rf.html",
+      "publishedAt": "2026-12-01T18:30:00.000Z",
+      "summary": "Shrink RF system size without sacrificing capability. AMD Versal™ RF Series combines integrated RF and signal processing for SWaP-optimized designs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-210f8dbece08",
+      "contentHash": "64d7a65374b947ed23a3760bc43fa181160f8700867cf15be0defb303908f99f",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Accelerating Data Movement Between Storage and AI Compute",
+      "url": "https://www.amd.com/en/blogs/by-author/accelerating-data-movement-between-storage-and-ai-compute-.html",
+      "publishedAt": "2026-12-01T18:30:00.000Z",
+      "summary": "Faster Storage-to-GPU Data Movement for AI | AMD See how AMD Pensando™ Pollara 400 AI NIC and Salina DPU keep GPUs fed with data, offload the CPU, and…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
@@ -2189,6 +2997,27 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-f9d9c47f1c95",
+      "contentHash": "2f19a6b6d5b0c0226f4e70b24f3ada2d3f597c71f76c28eb8c57fbb0c5071d6e",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Scaling fine-grained OCI authorization with ephemeral RPST: a practical approach",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/oci-fine-grained-authorization-ephemeral-rpst",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "summary": "Introduction Recently, I worked with a customer on a security architecture challenge involving a SaaS platform that needed to provision and manage Oracle Cloud Infrastructure (OCI) resources on behalf of its customers. The platform is designed to operate within OCI across multiple tenancies, with its own identity provider, authentication mechanisms, users,…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "openai-ff341499e12e",
       "contentHash": "8e8708d83d527fca9bb8a8b98647a6a130c836397538058f60b24cb0dbc83fab",
       "firm": "OpenAI",
@@ -2245,6 +3074,44 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-e23af518da0f",
+      "contentHash": "06141ee923f4c60167cf29716b50053be280ee856b91edb921c4236f6fb593ce",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "New Ways to Find, Start, and Join Communities on Threads",
+      "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+      "publishedAt": "2026-12-01T15:00:37.000Z",
+      "summary": "We’re launching new ways to find, start, and join communities on Threads, making it easier to find your people. The post New Ways to Find, Start, and Join Communities on Threads appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-d8c515dcbf81",
+      "contentHash": "202d90dded2726dcbdf039297b0f4a704c69552e249b038faedd2e9ca09de974",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Oracle Cloud Infrastructure Blog",
+      "sourceId": "oracle-oci-rss",
+      "contentType": "article",
+      "title": "Oracle Named a Leader in the IDC MarketScape: Worldwide Unified AI Platforms 2026 Vendor Assessment",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/eai-leader-idc-marketscape-unified-ai-platforms",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "summary": "Two IDC MarketScape Recognitions as a Leader, One Focus: Running AI in Production CIOs and business leaders need a clear path from building AI agents to running them successfully in production, with strong observability and governance. We continue to invest in OCI Enterprise AI to support that path, bringing together model access, enterprise data connection…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "equinix-61c9481e9ee8",
@@ -2307,46 +3174,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-1140a8619117",
-      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Scaling Private Research AI with AMD and Liqid",
-      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-1cae5b8b3bba",
-      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "hugging-face-99a2d14bbd75",
       "contentHash": "789813bf24be38f733b513a9b964d8e52717a17f9450390d6781ef2e06c9bea7",
       "firm": "Hugging Face",
@@ -2401,6 +3228,46 @@
       "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "summarySource": "rss",
       "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-1140a8619117",
+      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Scaling Private Research AI with AMD and Liqid",
+      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
+      "publishedAt": "2026-11-30T18:30:00.000Z",
+      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-1cae5b8b3bba",
+      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
+      "publishedAt": "2026-11-30T18:30:00.000Z",
+      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
@@ -2559,6 +3426,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-d50724aff65a",
+      "contentHash": "fff5ea39a6fa9c51d96cb2269688ea1a490cbb8f41574e769867deb639bdf6c1",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+      "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+      "publishedAt": "2026-11-30T06:28:34.000Z",
+      "summary": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of pop culture. The post ‘KING’ Shah Rukh Khan at House of Instagram: Storytelling L…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "amd-38e57b017572",
       "contentHash": "de78878a85a9deec7ccb757f8b43ec503e9c5fd49bff2ee4a79501bad1952843",
       "firm": "AMD",
@@ -2569,7 +3454,7 @@
       "contentType": "article",
       "title": "Collecting Logs for the AMD Manageability Solution",
       "url": "https://www.amd.com/en/blogs/2026/Collecting_Logs_for_the_AMD_Manageability_Solution.html",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "publishedAt": "2026-11-29T18:30:00.000Z",
       "summary": "Where the AMD manageability logs live — AMS, ACMS, AMA, DASH CLI logs — and exactly what to collect and send with a support request.",
       "summarySource": "html",
       "aiLayers": [
@@ -2653,6 +3538,24 @@
       "aiLayers": [],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-d3559b773161",
+      "contentHash": "5a88e19fdfeabc8e9c4c5911d7d5df298fcaa055260afa578029569d471ba713",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+      "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+      "publishedAt": "2026-11-27T12:33:00.000Z",
+      "summary": "Instagram for TV will soon be available in India, bringing content from your favorite creators to the big screen in your home so you can enjoy watching them with friends. The post Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "hugging-face-dbaaa7338b13",
@@ -2749,26 +3652,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-d63430da7a4b",
-      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
-      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "morgan-stanley-f1f9eb91882d",
       "contentHash": "7b73510acf3c456211ceb8bb73659193427f1dafcce9937fbeed16c3a943d100",
       "firm": "Morgan Stanley",
@@ -2803,6 +3686,26 @@
       "aiLayers": [
         "Chip Development",
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-d63430da7a4b",
+      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
+      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
+      "publishedAt": "2026-11-24T18:30:00.000Z",
+      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
@@ -2884,6 +3787,42 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-81f53ae9e5cb",
+      "contentHash": "75d85c85cde56a3debc5f13e823e32c32b25d0a5a6254714d0947f8eee059248",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "publishedAt": "2026-11-24T06:00:40.000Z",
+      "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "meta-6545a955591d",
+      "contentHash": "84cd622e496106314d39b0b174671f12bb165fbb5ea369b3fa5a0356182a7191",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+      "publishedAt": "2026-11-24T06:00:04.000Z",
+      "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "aws-b125012a20e3",
@@ -2982,6 +3921,24 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-ad152c92961e",
+      "contentHash": "8888612220b4496183f0f195f3b016e3b1233adf9f6c6727ab44bbde672ac065",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Meta Platforms, Inc. on 2026-11-23. Accession: 0001628280-26-075541.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "aws-39c6aa4ab247",
@@ -3195,6 +4152,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-3aed12e7c7fb",
+      "contentHash": "5dfe5088f1306d7d12ea9862aece9cc32ab682345e35bb50d2375fc81399ccc6",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-11-20. Accession: 0001193125-26-470351.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "aws-e135d652abcb",
       "contentHash": "f93e444074c10c0cedfb6fac54c40d31ed6db65414043fc989e35540b906fec7",
       "firm": "AWS",
@@ -3310,26 +4287,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-efbcd952d71c",
-      "contentHash": "7d3e9ffe737067ea624a32f8994d67c54ccb497eee8d6196cb4e658de6f8002c",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Bringing Enterprise Knowledge to AI with Cohere Compass, advanced by AMD",
-      "url": "https://www.amd.com/en/blogs/2026/bringing-enterprise-knowledge-to-ai-with-cohere-compass.html",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "summary": "AMD and Cohere connect AI to enterprise knowledge with private search and retrieval, supporting data control and evolving AI workflows",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-deepmind-30f8ba18bd7c",
       "contentHash": "46a972ded223acfda9904505ee6e5b5f5e6c1fba8ade29567ddf127decaa0341",
       "firm": "Google DeepMind",
@@ -3391,6 +4348,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-efbcd952d71c",
+      "contentHash": "7d3e9ffe737067ea624a32f8994d67c54ccb497eee8d6196cb4e658de6f8002c",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Bringing Enterprise Knowledge to AI with Cohere Compass, advanced by AMD",
+      "url": "https://www.amd.com/en/blogs/2026/bringing-enterprise-knowledge-to-ai-with-cohere-compass.html",
+      "publishedAt": "2026-11-18T18:30:00.000Z",
+      "summary": "AMD and Cohere connect AI to enterprise knowledge with private search and retrieval, supporting data control and evolving AI workflows",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "google-deepmind-05f65fdd70c3",
       "contentHash": "347b2db692ea50a2295a06f50d5ae664fa2d77e4958bf5b882e14e3e9565e221",
       "firm": "Google DeepMind",
@@ -3409,6 +4386,42 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-43c321bd8437",
+      "contentHash": "f6849191fbdbc059740c1b152a7c9d1dc058ec062b5fa74ba9db65a8df227749",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+      "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
+      "publishedAt": "2026-11-18T17:00:00.000Z",
+      "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate ranking model improvements like architectural advancements and training optimizations efficiently across…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "meta-7fbb10e5ebc6",
+      "contentHash": "1ee702f62f63af31ed53e6d1ab4bb66d7b3042b85ae26984dba5cd1daee079ac",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
+      "url": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
+      "publishedAt": "2026-11-18T16:59:38.000Z",
+      "summary": "As ML ecosystems grow to a large number of production models, the bottleneck is no longer inventing new techniques to improve these models, but rather shipping them reliably and efficiently across a fragmented model space, creating a rising tide that lifts all the boats. At Meta, we built a template-driven approach that standardizes model design [...] Read…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "morgan-stanley-d6b92e7d8fb4",
@@ -3773,6 +4786,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-653c807ab450",
+      "contentHash": "7a6ed5634a6cbb505c74d3457130455a0450ef4c4f3eed4ddc2ce9bbeb50e3c7",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
+      "url": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
+      "publishedAt": "2026-11-13T17:00:39.000Z",
+      "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon appeared first on Engineering at Meta.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "marvell-technology-9d8d0ec00142",
       "contentHash": "ae18bcb487c073544284f1afa3c6c47715f0b5d9a09df83768f7a9edd3276931",
       "firm": "Marvell Technology",
@@ -3954,6 +4987,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-c3f493cb89f2",
+      "contentHash": "f60eb0b917727362762d2044872c464ab8a89359814bd40c138d7139223c82bc",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Meta Platforms, Inc. on 2026-11-12. Accession: 0001193125-26-458525.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "morgan-stanley-aff543e31bd2",
       "contentHash": "593dd85c4868d6788c1302062437689e9b4f973dd6a2e538aaf5b393f13acdb9",
       "firm": "Morgan Stanley",
@@ -3974,6 +5025,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-a4e72cd820d8",
+      "contentHash": "84602f539d5111ae2b82cd12dba1b34dbc9b3da4d3ba460630d3fe4bb4929e80",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+      "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
+      "publishedAt": "2026-11-11T17:00:38.000Z",
+      "summary": "Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute has more impact on some ad requests, models, and chips than on others. The challenge is deciding where to allocate it to get the best outcome for the entire system. We built [...] Read More... The post Intelligent Delivery: Making Every…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "google-deepmind-c557ff7349d1",
@@ -4056,6 +5128,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-94efaa2ed7f9",
+      "contentHash": "1460bc06419b4e6ecf0cf787f66b007bc6b69bad8dfbe72f720ddcf745d9e13f",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
+      "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
+      "publishedAt": "2026-11-10T17:00:49.000Z",
+      "summary": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the interests that shape Feed and Reels. We’re sharing how Your algorithm turns people’s natural language preferences into responsive recommendations, and how LLMs are tailored to specific tasks within the system.…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "amd-939f82355f69",
       "contentHash": "5b3f52ec641569f56fcdcb7a4e7211369a0c7f660799ff2fb2317c490a2ff87c",
       "firm": "AMD",
@@ -4074,6 +5164,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-99cb5757297e",
+      "contentHash": "a961e7cea09d2b889247b5e493d71a63ceb4eb9dba98788fdb25f8ed584d25c0",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
+      "url": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/",
+      "publishedAt": "2026-11-10T16:59:31.000Z",
+      "summary": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model. TLX introduces explicit warp-group and cluster-level orchestration, letting developers adopt new hardware capabilities without sacrificing velocity. TLX has demonstrated performance improvements i…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "google-deepmind-e5d76f29c308",
@@ -4155,6 +5266,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-1c08d4d551c9",
+      "contentHash": "bc6b649fa208e4a16abd60f355c78586b46955624b5f6d2cb27b9f0afd3604b9",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+      "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
+      "publishedAt": "2026-11-09T17:00:12.000Z",
+      "summary": "We built a vendor-neutral accelerator plugin architecture in lldb-server for debugging applications that span CPUs and GPUs. It separates shared debugger infrastructure from hardware-specific device control. The design represents the CPU and GPU as separate debugger processes while presenting them in one debugging session. Modern AI applications rarely exec…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "broadcom-60788f880fb6",
@@ -4396,6 +5527,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-8d5290cab31d",
+      "contentHash": "6a29631240a8ebfe1c6cbdeabba2f74ed045868354c6081081aa3be681819e05",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm",
+      "publishedAt": "2026-11-05T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Meta Platforms, Inc. on 2026-11-05. Accession: 0001193125-26-450074.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "morgan-stanley-04ba32087333",
       "contentHash": "50002083001c49dffbac6961edfa249d6c500d3beab99eb8de845d755f683d93",
       "firm": "Morgan Stanley",
@@ -4434,6 +5583,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "oracle-8bdfb991d46e",
+      "contentHash": "5f44cac5625491e75edce141adc086cdbf68a07786f4645d6988c3acdea5674e",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm",
+      "publishedAt": "2026-11-04T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-11-04. Accession: 0001193125-26-447507.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "morgan-stanley-f3ec3edf7e94",
@@ -4700,6 +5869,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-20f811bf7437",
+      "contentHash": "1204d73bbc0166d818b592fd2cc8a90cd891c2c901c5148f168224de6ef23200",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+      "publishedAt": "2026-10-29T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Meta Platforms, Inc. on 2026-10-29. Accession: 0001193125-26-438017.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "digital-realty-47cdfde1667b",
       "contentHash": "b7f987586e8fa6fb8a0fea979bd7504951c39070281f83e4524562f5907eeb0a",
       "firm": "Digital Realty",
@@ -4718,6 +5905,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "oracle-d6b2d0a031a6",
+      "contentHash": "07c0fc7b5fec36ca6b465022fcfc4db350016436406fd7400d721288fc21dd11",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-10-28. Accession: 0001193125-26-435853.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "vertiv-e03a8516977e",
@@ -4995,6 +6202,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "meta-6a68f7a31373",
+      "contentHash": "2ffa43486ab111467e753e3dfbcfdc93d86ca5f8d6fae4f06200742ab4c9c2a6",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "publishedAt": "2026-10-22T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Meta Platforms, Inc. on 2026-10-22. Accession: 0001628280-26-066773.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "broadcom-8bf47bcfd422",
       "contentHash": "f3b67b1cb870dda8b09a12174739d92d2553e4fd5b20ff1dca0981e97447acb9",
       "firm": "Broadcom",
@@ -5013,6 +6238,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "meta-1bf26b9a6476",
+      "contentHash": "7fb9d752e2307f167444f121b761f64d016e999b12849763ead06d1efb1da932",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm",
+      "publishedAt": "2026-10-21T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Meta Platforms, Inc. on 2026-10-21. Accession: 0001628280-26-066700.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "broadcom-f0bc727d729e",
@@ -5572,6 +6815,66 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-5c1e86befc89",
+      "contentHash": "7a4fc595a8817290fe3eac180f82597660f3c93fb04ba49d7c772be2b1186dcf",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034d8k.htm",
+      "publishedAt": "2026-09-14T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-09-14. Accession: 0001193125-26-389753.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-6a98df7d4670",
+      "contentHash": "9b889e1244c4ec07685369214db4dff160aba41756e5ed995c6bb5708fa0eede",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "publishedAt": "2026-09-11T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-09-11. Accession: 0001193125-26-389274.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "oracle-03b0e7b1accb",
+      "contentHash": "6542a1fc1cb1819c91dc4aa977d9f21e62d72f1597c5b4a4d4703e9cb36262b3",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-20260910.htm",
+      "publishedAt": "2026-09-10T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-09-10. Accession: 0001193125-26-387905.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "j-p-morgan-6619d1f2d82a",
       "contentHash": "c22eb6d9fdf1695923da5de5bc25214abc2cf282269b83ad2bc313463eb81a4f",
       "firm": "J.P. Morgan",
@@ -5608,6 +6911,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-b1778cbba2f3",
+      "contentHash": "44d20bfe1220f54409f8e93d71a2dd1018f5795f6de372b88a34580f111bb374",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "publishedAt": null,
+      "summary": "December 4, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "blackrock-df8837c8a93e",

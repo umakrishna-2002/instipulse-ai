@@ -60,14 +60,15 @@ function loadSavedIds() {
   }
 }
 
+const HOME_QUEUE_SIZE = 12;
+const HOME_MAX_PER_FIRM = 2;
+
 const state = {
   items: [],
-  sourceStatus: [],
   generatedAt: null,
-  layer: "all",
+  layer: "home",
   firms: new Set(),
   formats: new Set(),
-  showFilings: false,
   days: "ALL",
   query: "",
   saved: loadSavedIds(),
@@ -149,9 +150,10 @@ function matchesLayer(item) {
 }
 
 function matchesFormat(item) {
+  if (state.layer === "saved") return true;
+  if (item.contentType === "filing") return false;
   if (state.formats.size > 0) return state.formats.has(item.contentType);
-  if (state.showFilings || state.layer === "saved") return true;
-  return item.contentType !== "filing";
+  return true;
 }
 
 function matchesDateRange(item, now) {
@@ -168,6 +170,39 @@ function matchesQuery(item, q) {
   return hay.includes(q);
 }
 
+function sortByDateDesc(a, b) {
+  const ta = parseTimestamp(a.publishedAt);
+  const tb = parseTimestamp(b.publishedAt);
+  if (ta === null && tb === null) return 0;
+  if (ta === null) return 1;
+  if (tb === null) return -1;
+  return tb - ta;
+}
+
+function getHomeQueueItems() {
+  const editorial = state.items
+    .filter((i) => i.contentType !== "filing")
+    .sort(sortByDateDesc);
+
+  const firmCounts = new Map();
+  const queue = [];
+  for (const item of editorial) {
+    const count = firmCounts.get(item.firm) || 0;
+    if (count >= HOME_MAX_PER_FIRM) continue;
+    firmCounts.set(item.firm, count + 1);
+    queue.push(item);
+    if (queue.length >= HOME_QUEUE_SIZE) break;
+  }
+  return queue;
+}
+
+function getFilingItems() {
+  const q = state.query.trim().toLowerCase();
+  return state.items
+    .filter((i) => i.contentType === "filing" && matchesQuery(i, q))
+    .sort(sortByDateDesc);
+}
+
 function getFilteredItems() {
   const now = Date.now();
   const q = state.query.trim().toLowerCase();
@@ -180,25 +215,7 @@ function getFilteredItems() {
       if (!matchesDateRange(item, now)) return false;
       return matchesQuery(item, q);
     })
-    .sort((a, b) => {
-      const ta = parseTimestamp(a.publishedAt);
-      const tb = parseTimestamp(b.publishedAt);
-      if (ta === null && tb === null) return 0;
-      if (ta === null) return 1;
-      if (tb === null) return -1;
-      return tb - ta;
-    });
-}
-
-function updateLayerCounts() {
-  const base = state.items.filter((i) => state.showFilings || state.formats.has("filing") || i.contentType !== "filing");
-  $("cnt-all").textContent = base.length;
-  $("cnt-capital").textContent = base.filter((i) => i._layers.includes("capital")).length;
-  $("cnt-chips").textContent = base.filter((i) => i._layers.includes("chips")).length;
-  $("cnt-infra").textContent = base.filter((i) => i._layers.includes("infra")).length;
-  $("cnt-software").textContent = base.filter((i) => i._layers.includes("software")).length;
-  $("cnt-apps").textContent = base.filter((i) => i._layers.includes("apps")).length;
-  $("cnt-saved").textContent = state.saved.size;
+    .sort(sortByDateDesc);
 }
 
 function getCardClass(isHero, isLead) {
@@ -268,8 +285,91 @@ function updateFilterBadges() {
   $("companyPickerBtn").classList.toggle("active", state.firms.size > 0);
   $("formatBadge").textContent = state.formats.size ? `(${state.formats.size})` : "";
   $("formatPickerBtn").classList.toggle("active", state.formats.size > 0);
-  $("filingsToggleBtn").textContent = `8-K Filings: ${state.showFilings ? "On" : "Off"}`;
-  $("filingsToggleBtn").classList.toggle("active", state.showFilings);
+}
+
+function setActiveLayerPill(layer) {
+  document.querySelectorAll(".layer-pill").forEach((b) => {
+    b.classList.toggle("active", b.dataset.layer === layer);
+  });
+}
+
+function renderHomeSection() {
+  const queue = getHomeQueueItems();
+  const leads = queue.slice(0, 2);
+  const rest = queue.slice(2);
+  const uniqueFirms = new Set(queue.map((i) => i.firm)).size;
+
+  $("homeSub").textContent = `${queue.length} newest dispatches · ${uniqueFirms} firms · max ${HOME_MAX_PER_FIRM} per firm`;
+
+  if (queue.length === 0) {
+    $("homeLeads").innerHTML = "";
+    $("homeGrid").innerHTML = `
+      <div class="empty-state">
+        <h3>No dispatches available</h3>
+        <p>Run <code>npm run sync</code> to fetch the latest research and blogs.</p>
+      </div>
+    `;
+    return;
+  }
+
+  $("homeLeads").innerHTML = leads.map((item) => renderCardHtml(item, true, false)).join("");
+  $("homeGrid").innerHTML = rest.map((item) => renderCardHtml(item, false, false)).join("");
+}
+
+function renderFilingsSection() {
+  const filings = getFilingItems();
+  $("filingsCountLabel").textContent = `${filings.length} filings`;
+
+  if (filings.length === 0) {
+    $("filingsGrid").innerHTML = `
+      <div class="empty-state">
+        <h3>No SEC 8-K filings found</h3>
+        <p>Try clearing your search query to view all tracked SEC filings.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const byFirm = new Map();
+  for (const item of filings) {
+    if (!byFirm.has(item.firm)) byFirm.set(item.firm, []);
+    byFirm.get(item.firm).push(item);
+  }
+
+  $("filingsGrid").innerHTML = [...byFirm.entries()]
+    .map(([firm, list]) => {
+      const pLayer = primaryLayer(list[0]);
+      const rows = list
+        .map((item) => {
+          const isSaved = state.saved.has(item.id);
+          return `
+            <div class="filing-row" data-id="${escapeHtml(item.id)}">
+              <div class="filing-row-main">
+                <span class="filing-date">${formatDate(item.publishedAt)}</span>
+                <span class="filing-title">${escapeHtml(item.title)}</span>
+              </div>
+              <div class="filing-row-actions">
+                <button type="button" class="save-btn${isSaved ? " saved" : ""}" data-save-id="${escapeHtml(item.id)}">
+                  ${isSaved ? "Saved" : "Save"}
+                </button>
+                <a class="filing-link" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">SEC →</a>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      return `
+        <section class="filing-company-card accent-${pLayer}">
+          <div class="filing-company-head">
+            <h3>${escapeHtml(firm)}</h3>
+            <span class="layer-count">${list.length} ${list.length === 1 ? "filing" : "filings"}</span>
+          </div>
+          <div class="filing-rows">${rows}</div>
+        </section>
+      `;
+    })
+    .join("");
 }
 
 function renderHeroSection(filtered) {
@@ -312,7 +412,35 @@ function renderFeedGrid(filtered, rest, hasHero) {
 }
 
 function render() {
-  updateLayerCounts();
+  setActiveLayerPill(state.layer);
+
+  const isHome = state.layer === "home";
+  const isFilings = state.layer === "filings";
+  $("filterControls").hidden = isHome || isFilings;
+
+  $("homeSection").hidden = !isHome;
+  $("filingsSection").hidden = !isFilings;
+
+  if (isHome) {
+    $("activeStrip").hidden = true;
+    $("heroSection").hidden = true;
+    $("feedSection").hidden = true;
+    renderHomeSection();
+    return;
+  }
+
+  if (isFilings) {
+    $("activeStrip").hidden = !state.query.trim();
+    if (state.query.trim()) {
+      $("activeStripText").textContent = `Search: "${state.query.trim()}"`;
+    }
+    $("heroSection").hidden = true;
+    $("feedSection").hidden = true;
+    renderFilingsSection();
+    return;
+  }
+
+  $("feedSection").hidden = false;
   const filtered = getFilteredItems();
   renderActiveFilterStrip();
   updateFilterBadges();
@@ -402,8 +530,13 @@ function buildCompanyPopover(filterText = "") {
 
 function buildFormatPopover() {
   const counts = {};
-  for (const i of state.items) counts[i.contentType] = (counts[i.contentType] || 0) + 1;
+  for (const i of state.items) {
+    if (i.contentType !== "filing") {
+      counts[i.contentType] = (counts[i.contentType] || 0) + 1;
+    }
+  }
   $("formatList").innerHTML = Object.entries(FORMAT_LABELS)
+    .filter(([key]) => key !== "filing")
     .map(([key, label]) => {
       const checked = state.formats.has(key) ? "checked" : "";
       return `
@@ -416,20 +549,6 @@ function buildFormatPopover() {
         </div>
       `;
     })
-    .join("");
-}
-
-function renderHealthDialog() {
-  $("healthList").innerHTML = state.sourceStatus
-    .map((s) => `
-      <div class="health-row">
-        <div>
-          <strong>${escapeHtml(s.firm)}</strong> — ${escapeHtml(s.series)}
-          ${s.error ? `<div class="health-err">${escapeHtml(s.error)}</div>` : ""}
-        </div>
-        <span class="status-pill ${s.status}">${s.status} (${s.itemCount})</span>
-      </div>
-    `)
     .join("");
 }
 
@@ -462,6 +581,9 @@ function bindEvents() {
   $("searchInput").addEventListener("input", (e) => {
     state.query = e.target.value;
     $("searchClear").hidden = !state.query;
+    if (state.query.trim() && state.layer === "home") {
+      state.layer = "all";
+    }
     render();
   });
   $("searchClear").addEventListener("click", () => {
@@ -471,9 +593,9 @@ function bindEvents() {
     render();
   });
 
-  // Filings toggle
-  $("filingsToggleBtn").addEventListener("click", () => {
-    state.showFilings = !state.showFilings;
+  // Browse All Wire button on Home
+  $("viewAllWireBtn").addEventListener("click", () => {
+    state.layer = "all";
     render();
   });
 
@@ -572,6 +694,7 @@ function bindEvents() {
 
   // Card clicks & Save buttons (delegated)
   document.querySelector("main").addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
     const saveBtn = e.target.closest("[data-save-id]");
     if (saveBtn) {
       e.stopPropagation();
@@ -597,13 +720,6 @@ function bindEvents() {
     if (e.key === "Escape") closeDrawer();
   });
 
-  // Health dialog
-  $("healthBtn").addEventListener("click", () => {
-    renderHealthDialog();
-    $("healthDialog").showModal();
-  });
-  $("healthCloseBtn").addEventListener("click", () => $("healthDialog").close());
-
   // Theme
   $("themeBtn").addEventListener("click", () => {
     const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
@@ -619,12 +735,7 @@ async function init() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.generatedAt = data.generatedAt;
-    state.sourceStatus = data.sourceStatus || [];
     state.items = (data.items || []).map((i) => ({ ...i, _layers: classifyLayers(i) }));
-
-    const okCount = state.sourceStatus.filter((s) => s.status === "ok").length;
-    $("issueMeta").textContent = `${state.items.length} DISPATCHES · ${okCount}/${state.sourceStatus.length} SOURCES LIVE`;
-    $("footerSync").textContent = `Last synced: ${formatDate(state.generatedAt)}`;
     render();
   } catch {
     // Network or JSON load failure is handled gracefully via the empty-state message below.
