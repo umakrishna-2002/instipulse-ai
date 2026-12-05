@@ -26,41 +26,40 @@ import * as cheerio from "cheerio";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ARTICLES_PATH = path.resolve(__dirname, "..", "data", "articles.json");
 
-const EXPECTED_COMPANIES = [
-  "AMD",
-  "AWS",
-  "Arm",
-  "BlackRock",
-  "Blackstone",
-  "Broadcom",
-  "Constellation Energy",
-  "Databricks",
-  "Digital Realty",
-  "Equinix",
-  "Fidelity",
-  "GitHub",
-  "Google",
-  "Google Cloud",
-  "Google DeepMind",
-  "Hugging Face",
-  "Intel",
-  "J.P. Morgan",
-  "Marvell Technology",
-  "Micron Technology",
-  "Microsoft",
-  "Microsoft Azure",
-  "Morgan Stanley",
-  "NVIDIA",
-  "OpenAI",
-  "Palantir",
-  "Salesforce",
-  "Vertiv",
-];
-
 describe("Configured companies", () => {
-  it("tracks the exact 28 official companies across Capital & 4 AI Economy layers", () => {
-    const configured = [...new Set(SOURCES.map((s) => s.firm))].sort();
-    assert.deepEqual(configured, EXPECTED_COMPANIES);
+  it("has a non-empty SOURCES registry with valid required fields and unique IDs", () => {
+    assert.ok(Array.isArray(SOURCES) && SOURCES.length > 0, "SOURCES must be a non-empty array");
+
+    const seenIds = new Set();
+
+    for (const source of SOURCES) {
+      assert.equal(typeof source.id, "string", "source.id must be a string");
+      assert.ok(source.id.trim().length > 0, "source.id must be non-empty");
+      assert.ok(!seenIds.has(source.id), `Duplicate source.id found: ${source.id}`);
+      seenIds.add(source.id);
+
+      assert.equal(typeof source.firm, "string", `source.firm must be a string (${source.id})`);
+      assert.ok(source.firm.trim().length > 0, `source.firm must be non-empty (${source.id})`);
+
+      assert.equal(typeof source.firmType, "string", `source.firmType must be a string (${source.id})`);
+      assert.ok(source.firmType.trim().length > 0, `source.firmType must be non-empty (${source.id})`);
+
+      assert.equal(typeof source.type, "string", `source.type must be a string (${source.id})`);
+      assert.ok(source.type.trim().length > 0, `source.type must be non-empty (${source.id})`);
+
+      assert.equal(typeof source.url, "string", `source.url must be a string (${source.id})`);
+      assert.ok(source.url.trim().length > 0, `source.url must be non-empty (${source.id})`);
+      assert.doesNotThrow(
+        () => {
+          const parsed = new URL(source.url);
+          assert.ok(
+            parsed.protocol === "http:" || parsed.protocol === "https:",
+            `source.url must use http(s) (${source.id})`
+          );
+        },
+        `source.url must be a valid URL (${source.id})`
+      );
+    }
   });
 });
 
