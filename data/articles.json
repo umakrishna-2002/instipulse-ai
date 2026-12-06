@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-05T07:03:02.032Z",
+  "generatedAt": "2026-12-06T11:11:07.765Z",
   "summary": {
-    "totalItems": 334,
-    "aiRelatedCount": 278,
+    "totalItems": 336,
+    "aiRelatedCount": 280,
     "byFirm": {
+      "OpenAI": 15,
       "Databricks": 13,
       "Morgan Stanley": 27,
       "Meta": 25,
       "Salesforce": 12,
       "NVIDIA": 24,
       "Google Cloud": 18,
-      "OpenAI": 14,
       "AWS": 16,
       "Hugging Face": 13,
       "Oracle": 18,
       "AMD": 21,
       "Equinix": 10,
       "GitHub": 10,
+      "Microsoft Azure": 11,
       "Google DeepMind": 12,
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "J.P. Morgan": 9,
-      "Microsoft Azure": 10,
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 91,
+      "Datacenters": 92,
       "Chip Development": 101,
-      "Compute": 117,
+      "Compute": 118,
       "Power": 21
     }
   },
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 0
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 9
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "google-cloud-rss",
@@ -492,11 +492,11 @@
       "type": "rss",
       "url": "https://blogs.oracle.com/cloud-infrastructure/rss",
       "officialPageUrl": "https://blogs.oracle.com/cloud-infrastructure/",
-      "status": "ok",
-      "itemCount": 12,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 12
     },
     {
       "id": "oracle-sec-edgar",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "deepmind-blog-rss",
@@ -669,6 +669,26 @@
     }
   ],
   "items": [
+    {
+      "id": "openai-1640ea15ad95",
+      "contentHash": "4a7829c522bf0a0d53154c2590552d73aac9f56277ab09085635c71b52506998",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-06T11:11:07.751Z"
+    },
     {
       "id": "databricks-4eaac5604753",
       "contentHash": "358606984ca916f56254d7eba9d7a8f8898da1c2b30e4a80b95b81ab767e2213",
@@ -807,6 +827,50 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "59b2df770e5bd8934f03a7d20d7a5c67525c35ed064b85e20101a62177a2088c",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-731dcfca3a89",
+      "contentHash": "2d35e35fded8e68dad7706c21040244260f1dd48d74d53b12a069b33f6b1686c",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "With Gemini, you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your account…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
       "id": "google-cloud-6e484b799d37",
       "contentHash": "684a69c50f04523870019df641cb74c676b6d11589fe02e448d3dcb81f0bb49d",
       "firm": "Google Cloud",
@@ -864,50 +928,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "google-cloud-ed59c6981b2d",
-      "contentHash": "59b2df770e5bd8934f03a7d20d7a5c67525c35ed064b85e20101a62177a2088c",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "google-cloud-731dcfca3a89",
-      "contentHash": "2d35e35fded8e68dad7706c21040244260f1dd48d74d53b12a069b33f6b1686c",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "summary": "With Gemini, you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your account…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
@@ -1107,6 +1127,67 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "amd-e2afc8fde7a0",
+      "contentHash": "61e883a789d26ed84781e285a3103c1d104ff8f0ac3d6354c87774761df567be",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Increasing Inference Capacity with Pebble and AMD",
+      "url": "https://www.amd.com/en/blogs/2026/increasing-inference-capacity-with-pebble-and-amd.html",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "See how Pebble Sonar tuned GPU power caps and added an inference replica to increase throughput on AMD Instinct™ MI350X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "amd-3b13dd29fafb",
+      "contentHash": "3eb65706b1d4fb2ee34736c98fcf135e7e7c6f42e48b086591a9f05eaa6f5380",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+      "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Day 0 support for Qwen4 35B A3B has landed for AMD Ryzen™ AI Max Agentic PCs and Radeon ™ GPUs. Learn how to setup and run locally today.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "amd-45e451eb508f",
+      "contentHash": "5afcc8260a1c8a4f0266ae80ad88f805c20d8f17bd43e232c7561e0ff8e93e6e",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Day 0 support for Qwen 4.0 on AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "Run Qwen4-35B-A3B on AMD Instinct™ MI350X and MI355X with day-zero vLLM and ATOM support, and faster serving with MXFP4 and FlyDSL.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "openai-c6f72add9024",
@@ -1311,67 +1392,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-e2afc8fde7a0",
-      "contentHash": "61e883a789d26ed84781e285a3103c1d104ff8f0ac3d6354c87774761df567be",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Increasing Inference Capacity with Pebble and AMD",
-      "url": "https://www.amd.com/en/blogs/2026/increasing-inference-capacity-with-pebble-and-amd.html",
-      "publishedAt": "2026-12-03T18:30:00.000Z",
-      "summary": "See how Pebble Sonar tuned GPU power caps and added an inference replica to increase throughput on AMD Instinct™ MI350X GPUs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "amd-3b13dd29fafb",
-      "contentHash": "3eb65706b1d4fb2ee34736c98fcf135e7e7c6f42e48b086591a9f05eaa6f5380",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
-      "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
-      "publishedAt": "2026-12-03T18:30:00.000Z",
-      "summary": "Day 0 support for Qwen4 35B A3B has landed for AMD Ryzen™ AI Max Agentic PCs and Radeon ™ GPUs. Learn how to setup and run locally today.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "amd-45e451eb508f",
-      "contentHash": "5afcc8260a1c8a4f0266ae80ad88f805c20d8f17bd43e232c7561e0ff8e93e6e",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Day 0 support for Qwen 4.0 on AMD Instinct GPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html",
-      "publishedAt": "2026-12-03T18:30:00.000Z",
-      "summary": "Run Qwen4-35B-A3B on AMD Instinct™ MI350X and MI355X with day-zero vLLM and ATOM support, and faster serving with MXFP4 and FlyDSL.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
       "id": "nvidia-279a7cd9a9c8",
       "contentHash": "83cf52db9ef2f97f178a2970a3adb2b2e068073b37bbfdc07f178b9ff6b2a09f",
       "firm": "NVIDIA",
@@ -1452,6 +1472,29 @@
       "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
+      "id": "google-cloud-cc381632977b",
+      "contentHash": "270b66e5187e8760b5826f389d6bfe19dd2292cd70f368babe57278843b62e91",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Data Cloud",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability: Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically re…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
       "id": "google-cloud-bd40a44dfd85",
       "contentHash": "62e02f03c564efbb0dbb81160f1c65a655f10a9c61589f29ceafa4daccb23f8b",
       "firm": "Google Cloud",
@@ -1464,26 +1507,6 @@
       "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
       "publishedAt": "2026-12-03T17:00:00.000Z",
       "summary": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and specific software for analyzing grants and vendor financials with agents. While ea…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "google-cloud-cd4ad7e9605b",
-      "contentHash": "a4a5b4fa1f53abdda74ae2030dad0f906eed20916272ec58df87d5523b718d28",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center p…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
@@ -1533,27 +1556,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "google-cloud-cc381632977b",
-      "contentHash": "bc72561684e0d5ed5596c345e00d06142580eccbf14c18f5226d56b403c970f3",
+      "id": "google-cloud-cd4ad7e9605b",
+      "contentHash": "a4a5b4fa1f53abdda74ae2030dad0f906eed20916272ec58df87d5523b718d28",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
-      "title": "What’s new with Google Data Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
       "publishedAt": "2026-12-03T17:00:00.000Z",
-      "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability: Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically re…",
+      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center p…",
       "summarySource": "rss",
       "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
+        "Datacenters"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "databricks-d66de55ce907",
@@ -1869,6 +1889,27 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-36b89712f701",
+      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "morgan-stanley-cb14e10d2f31",
       "contentHash": "9bf44097d6b70aa785543f86d1ee294e4b6b8ce28b5a37327b48a2f3b3e19ad6",
       "firm": "Morgan Stanley",
@@ -2082,27 +2123,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "amd-36b89712f701",
-      "contentHash": "110f24ee3b932de518deac21d3664364889508cc76ae3bbd2e4425d7d3514cda",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Performance-Qualified FP16 Inference and Expanded Quantization on AMD EPYC CPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/performance-qualified-fp16-inference-and-expanded-quantization-o.html",
-      "publishedAt": "2026-12-02T18:30:00.000Z",
-      "summary": "Explore ZenDNN 6.1 enhancements, including FP16 performance, DA8W4 quantization, MoE optimizations, and faster AI inference on AMD EPYC™ processors.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "meta-3694e8aaaea2",
       "contentHash": "ea61027071974b56eb27e6b3d2570cdd0ff3ea30881e4b67cadfbca6f5215a69",
       "firm": "Meta",
@@ -2198,26 +2218,24 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "google-cloud-0d2e8839f053",
-      "contentHash": "f1f2fe6719a5e7eab02675e0990222c0d59a9c39e03103d0055c9b61061e5d22",
-      "firm": "Google Cloud",
+      "id": "microsoft-azure-21ed44022e87",
+      "contentHash": "ef4157c9f9cd1fa2947283aafb194ff0131ccb537fdeaffc7c52f210f8b2488f",
+      "firm": "Microsoft Azure",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
       "contentType": "article",
-      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-      "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
       "publishedAt": "2026-12-02T17:00:00.000Z",
-      "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can sometimes feel like a \"black box.\" When plannin…",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
       "summarySource": "rss",
       "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
+        "Datacenters"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+      "firstSeenAt": "2026-12-06T11:11:07.751Z"
     },
     {
       "id": "google-cloud-f4e678981dbd",
@@ -2232,6 +2250,28 @@
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
       "publishedAt": "2026-12-02T17:00:00.000Z",
       "summary": "Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the customer. Quickly fixing the small fract…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-cloud-0d2e8839f053",
+      "contentHash": "f1f2fe6719a5e7eab02675e0990222c0d59a9c39e03103d0055c9b61061e5d22",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+      "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can sometimes feel like a \"black box.\" When plannin…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
@@ -2534,7 +2574,7 @@
     },
     {
       "id": "openai-56d5aa4643f9",
-      "contentHash": "d367b04c6f65a60cfe2449c350086e3b21a525a56f6d5e8676e68aeff7526eac",
+      "contentHash": "4a0c2be761979bab17102787b068d278fb2ba504fe9e77c1b1bc04f708f38522",
       "firm": "OpenAI",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
@@ -2544,7 +2584,7 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "publishedAt": "2026-12-02T08:00:00.000Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -2593,6 +2633,47 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-5a8a86c4de2a",
+      "contentHash": "697275812e8ff36635361ab00bb65cc470adf8109a17715d3b458d0fd2b02eef",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "AMD Versal™ RF Series: Shrink the System, Not the RF Performance",
+      "url": "https://www.amd.com/en/blogs/2026/amd-versal-rf-series-shrink-the-system-not-the-rf.html",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Shrink RF system size without sacrificing capability. AMD Versal™ RF Series combines integrated RF and signal processing for SWaP-optimized designs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-210f8dbece08",
+      "contentHash": "64d7a65374b947ed23a3760bc43fa181160f8700867cf15be0defb303908f99f",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Accelerating Data Movement Between Storage and AI Compute",
+      "url": "https://www.amd.com/en/blogs/by-author/accelerating-data-movement-between-storage-and-ai-compute-.html",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Faster Storage-to-GPU Data Movement for AI | AMD See how AMD Pensando™ Pollara 400 AI NIC and Salina DPU keep GPUs fed with data, offload the CPU, and…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "openai-dc75590e12a8",
       "contentHash": "5feadc7d1a9a25718f227f04a2d911d8c6cf18f8b54aa0e721806581dc4ec659",
       "firm": "OpenAI",
@@ -2633,26 +2714,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "openai-b3926db6aeec",
-      "contentHash": "aa5627b122a620f958651ef828f8ff41d381e36142d1ecfe54bbd25541163461",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "hugging-face-4923a9f365fc",
       "contentHash": "e27741fa23b981535c307679fcef4f064a50ce50e168fcdb89da52e21a0a3fd4",
       "firm": "Hugging Face",
@@ -2665,6 +2726,26 @@
       "url": "https://huggingface.co/blog/voice-code-bench",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "openai-b3926db6aeec",
+      "contentHash": "aa5627b122a620f958651ef828f8ff41d381e36142d1ecfe54bbd25541163461",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -2870,47 +2951,6 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-5a8a86c4de2a",
-      "contentHash": "697275812e8ff36635361ab00bb65cc470adf8109a17715d3b458d0fd2b02eef",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "AMD Versal™ RF Series: Shrink the System, Not the RF Performance",
-      "url": "https://www.amd.com/en/blogs/2026/amd-versal-rf-series-shrink-the-system-not-the-rf.html",
-      "publishedAt": "2026-12-01T18:30:00.000Z",
-      "summary": "Shrink RF system size without sacrificing capability. AMD Versal™ RF Series combines integrated RF and signal processing for SWaP-optimized designs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-210f8dbece08",
-      "contentHash": "64d7a65374b947ed23a3760bc43fa181160f8700867cf15be0defb303908f99f",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Accelerating Data Movement Between Storage and AI Compute",
-      "url": "https://www.amd.com/en/blogs/by-author/accelerating-data-movement-between-storage-and-ai-compute-.html",
-      "publishedAt": "2026-12-01T18:30:00.000Z",
-      "summary": "Faster Storage-to-GPU Data Movement for AI | AMD See how AMD Pensando™ Pollara 400 AI NIC and Salina DPU keep GPUs fed with data, offload the CPU, and…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
@@ -3174,6 +3214,46 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-1140a8619117",
+      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Scaling Private Research AI with AMD and Liqid",
+      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "amd-1cae5b8b3bba",
+      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "hugging-face-99a2d14bbd75",
       "contentHash": "789813bf24be38f733b513a9b964d8e52717a17f9450390d6781ef2e06c9bea7",
       "firm": "Hugging Face",
@@ -3228,46 +3308,6 @@
       "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "summarySource": "rss",
       "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-1140a8619117",
-      "contentHash": "cf16cdbf2284acbb8e893f5f6b31d31e849ad033eb9a118ffe94f669249351e7",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Scaling Private Research AI with AMD and Liqid",
-      "url": "https://www.amd.com/en/blogs/2026/scaling-private-research-ai-with-amd-and-liqid.html",
-      "publishedAt": "2026-11-30T18:30:00.000Z",
-      "summary": "AMD and Liqid help research teams scale private, on-premises AI with composable GPU infrastructure, open software and parallel model serving",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-1cae5b8b3bba",
-      "contentHash": "b624ad2659718d4dd227855515c3b1758d5f6deace77b077aaf03cbb23cb863e",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Tuning PyTorch FlexAttention for AMD Instinct GPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tuning-pytorch-flexattention-for-amd-instinct-gpus.html",
-      "publishedAt": "2026-11-30T18:30:00.000Z",
-      "summary": "Explore how tuning two FlexAttention configuration defaults delivers up to 3x higher FP16 forward throughput on AMD Instinct™ MI350X GPUs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
@@ -3652,6 +3692,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "amd-d63430da7a4b",
+      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
+      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "morgan-stanley-f1f9eb91882d",
       "contentHash": "7b73510acf3c456211ceb8bb73659193427f1dafcce9937fbeed16c3a943d100",
       "firm": "Morgan Stanley",
@@ -3686,26 +3746,6 @@
       "aiLayers": [
         "Chip Development",
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-d63430da7a4b",
-      "contentHash": "0e365680362443ee4af67e0f3c960a3758fa84fa47a1a7405363122c196c4d1a",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "ADMP_4_0_Roles_Explained_Admin_Standard_Read_Only",
-      "url": "https://www.amd.com/en/blogs/2026/Admin_Isnt_for_Everyone_Roles_in_ADMP_4_0.html",
-      "publishedAt": "2026-11-24T18:30:00.000Z",
-      "summary": "Learn how to assign Admin, Standard, and Read-Only roles in ADMP 4.0 and build a secure least-privilege deployment from day one.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
