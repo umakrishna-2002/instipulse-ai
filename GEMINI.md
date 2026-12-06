@@ -13,17 +13,27 @@ i want the application later to be use for free of cost.
 
 ## Work Completed So Far
 
-- **Official-Only Data Pipeline (`scripts/sync.mjs`)**: Built a flat, zero-cost Node.js sync script (`npm run sync`) that pulls official RSS feeds, public HTML pages, and SEC EDGAR JSON for **4 Financial Institutions** (BlackRock, J.P. Morgan, Morgan Stanley, Blackstone) and **4 Chip & Infra Builders** (NVIDIA, AMD, Broadcom, Micron Technology) into `data/articles.json` and `data/sync-status.json`.
-- **AI 4-Layer Tagging & SonarQube-Clean Code**: Currently tracks **125 dispatches** (**84 AI-related**, **13/19 sources OK**) tagged across **Chip Development (66)**, **Compute (31)**, **Datacenters (16)**, and **Power (12)**, with refactored low-complexity helpers (`S3776`), linear-time regexes (`S8786` / `S5843`), top-level `await`, and off-topic noise filtering.
-- **Financial Wire Dashboard (`index.html`)**: Redesigned into a single-file FT / Koyfin-style wire (`Inter` + `tabular-nums`, Light/Dark toggle) with a sticky 52px top bar, above-the-fold 2-column lead wire, dense 4-column chronological rows, toggleable/clearable filters (`All / 7D / 30D`, Category, Firm, Format), explicit `Remove` / `Clear All` `localStorage` bookmarks, and a native `<dialog>` Source Health drawer linked from the footer.
-- **Free AI Summaries & Daily Automation**: Added optional SHA-256-cached 2-sentence Gemini summarization (`npm run sync:ai` via `.env`) and a free daily GitHub Actions workflow (`.github/workflows/sync-research.yml`) ready for zero-cost hosting on GitHub Pages or Vercel.
+- **Official-Only Data Pipeline (`scripts/sync.mjs`)**: Zero-cost Node.js ESM sync script (`npm run sync`) pulling official RSS feeds, public HTML pages, and SEC EDGAR JSON into `data/articles.json` and `data/sync-status.json`. Currently tracks **336 dispatches** (**280 AI-related**, **39/48 sources OK**) across **30 active firms** in **5 AI Economy sectors**.
+- **AI 4-Layer Tagging & Quality Guardrails**: Tags dispatches across **Compute (118)**, **Chip Development (101)**, **Datacenters (92)**, and **Power (21)** with SonarQube-clean helpers, linear-time regexes, off-topic noise filtering, and automated unit tests (`npm test` via `tests/sync.test.mjs`).
+- **Modular Financial Wire Dashboard (`index.html`, `styles.css`, `app.js`)**: Separated into clean HTML/CSS/JS files with Light/Dark theme toggle, dynamic firm & sector filtering (derived from synced data), AI layer filtering & sorting, `All / 7D / 30D` timeframes, `localStorage` bookmarks (`Remove` / `Clear All`), and a native `<dialog>` Source Health drawer.
+- **Free AI Summaries & Twice-Daily Automation**: Optional SHA-256-cached 2-sentence Gemini summarization (`npm run sync:ai` via `.env`) and a free GitHub Actions workflow (`.github/workflows/sync-research.yml`) running **twice daily** (`06:23 UTC` & `18:23 UTC`) with a test + health guard (`>= 20` items) before committing data updates.
 
 ----------------------------------
 
-- **Financial Institutions (72 items | 31 AI)**: Morgan Stanley (`26`), J.P. Morgan (`26`), Blackstone (`19`), BlackRock (`1`) — *Thoughts on the Market*, *Notes on the Week Ahead*, *Weekly Market Recap*, *Weekly Commentary*, SEC EDGAR `BX` filings, and filtered *Inside Blackstone*.
-- **Chip & Infra Builders (53 items | 53 AI)**: NVIDIA (`19`), AMD (`18`), Broadcom (`9`), Micron Technology (`7`) — official blogs, technical/research RSS, and AI infrastructure press releases.
-- **AI 4-Layer Coverage**: Chip Development (`66`), Compute (`31`), Datacenters (`16`), Power (`12`).
-- **Commands**: `npm run sync` (refresh feeds), `npm run sync:ai` (refresh + cached Gemini summaries), `npm run preview` (view dashboard locally).
+## Current 5-Sector Coverage (30 Active Firms | 336 Items | 280 AI)
+
+- **Capital / Financial Institutions (`financial` — 50 items | 32 AI)**: Morgan Stanley, J.P. Morgan, Blackstone, BlackRock, Fidelity.
+- **Chip Builders (`chip_builders` — 71 items | 71 AI)**: NVIDIA, AMD, Broadcom, Micron Technology, Marvell Technology, Intel, Arm.
+- **Infrastructure (`infrastructure` — 72 items | 72 AI)**: Google Cloud, Oracle, Microsoft Azure, Equinix, Digital Realty, Vertiv, Constellation Energy.
+- **Cloud & AI Labs (`cloud_labs` — 117 items | 90 AI)**: Meta, AWS, OpenAI, Databricks, Hugging Face, Google, Google DeepMind, Microsoft.
+- **Applications (`applications` — 26 items | 15 AI)**: Salesforce, GitHub, Palantir.
+
+## Commands
+
+- `npm run sync` — Refresh official feeds into `data/articles.json` and `data/sync-status.json`
+- `npm run sync:ai` — Refresh feeds + generate cached Gemini summaries
+- `npm test` — Run Node built-in unit tests (`tests/sync.test.mjs`)
+- `npm run preview` — Serve the dashboard locally (`npx serve .`)
 
 ----------------------------------
 
