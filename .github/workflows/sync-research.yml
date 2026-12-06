@@ -2,8 +2,9 @@ name: Daily Official Research Sync
 
 on:
   schedule:
-    # Runs once daily at 06:00 UTC (free tier on public GitHub repositories)
-    - cron: "0 6 * * *"
+    # Runs twice daily at off-peak minutes (06:23 UTC & 18:23 UTC) to avoid :00 queue delays
+    - cron: "23 6 * * *"
+    - cron: "23 18 * * *"
   workflow_dispatch:
 
 permissions:
