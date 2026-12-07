@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T00:25:27.808Z",
+  "generatedAt": "2026-12-07T09:00:36.691Z",
   "summary": {
     "totalItems": 336,
     "aiRelatedCount": 280,
     "byFirm": {
+      "Meta": 26,
       "OpenAI": 15,
       "Databricks": 13,
       "Morgan Stanley": 27,
-      "Meta": 25,
       "Salesforce": 12,
       "NVIDIA": 24,
       "Google Cloud": 18,
@@ -26,7 +26,7 @@
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
-      "Intel": 3,
+      "Intel": 2,
       "Broadcom": 9,
       "Constellation Energy": 2,
       "Blackstone": 11,
@@ -37,7 +37,7 @@
     },
     "byAiLayer": {
       "Datacenters": 92,
-      "Chip Development": 101,
+      "Chip Development": 100,
       "Compute": 118,
       "Power": 21
     }
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "meta-sec-edgar",

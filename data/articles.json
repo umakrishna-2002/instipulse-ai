@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T00:25:27.808Z",
+  "generatedAt": "2026-12-07T09:00:36.691Z",
   "summary": {
     "totalItems": 336,
     "aiRelatedCount": 280,
     "byFirm": {
+      "Meta": 26,
       "OpenAI": 15,
       "Databricks": 13,
       "Morgan Stanley": 27,
-      "Meta": 25,
       "Salesforce": 12,
       "NVIDIA": 24,
       "Google Cloud": 18,
@@ -26,7 +26,7 @@
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
-      "Intel": 3,
+      "Intel": 2,
       "Broadcom": 9,
       "Constellation Energy": 2,
       "Blackstone": 11,
@@ -37,7 +37,7 @@
     },
     "byAiLayer": {
       "Datacenters": 92,
-      "Chip Development": 101,
+      "Chip Development": 100,
       "Compute": 118,
       "Power": 21
     }
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "meta-sec-edgar",
@@ -669,6 +669,24 @@
     }
   ],
   "items": [
+    {
+      "id": "meta-ad2d12b06786",
+      "contentHash": "9e58114648618877317c2ebc09c73427be29df9f03058fcfc21c4919981951c4",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+      "publishedAt": "2026-12-07T03:33:51.000Z",
+      "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve ou…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-07T09:00:36.678Z"
+    },
     {
       "id": "openai-1640ea15ad95",
       "contentHash": "4a7829c522bf0a0d53154c2590552d73aac9f56277ab09085635c71b52506998",
@@ -6930,26 +6948,6 @@
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "intel-0f1f152ce746",
-      "contentHash": "c6c5ccf0cdad327efae1420089e155898c1ed2aa746fd9f28f90f34d6edb4b06",
-      "firm": "Intel",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Intel Press Releases",
-      "sourceId": "intel-ir-rss",
-      "contentType": "press",
-      "title": "Intel Foundry and ASML Collaborate to Accelerate Industry Readiness for High NA EUV",
-      "url": "https://www.intc.com/news-events/press-releases/detail/1781/intel-foundry-and-asml-collaborate-to-accelerate-industry",
-      "publishedAt": "2026-09-08T06:03:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
