@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T09:00:36.691Z",
+  "generatedAt": "2026-12-07T14:22:25.430Z",
   "summary": {
     "totalItems": 336,
-    "aiRelatedCount": 280,
+    "aiRelatedCount": 281,
     "byFirm": {
-      "Meta": 26,
+      "Meta": 27,
       "OpenAI": 15,
       "Databricks": 13,
       "Morgan Stanley": 27,
@@ -22,7 +22,7 @@
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
@@ -272,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 8,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "broadcom-ir-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "meta-sec-edgar",
@@ -670,8 +670,26 @@
   ],
   "items": [
     {
+      "id": "meta-cc3673ca6c91",
+      "contentHash": "5b8a1207a5fba98c4d1602b0ba01c1da13127992c62178c6aadbdadafd4b7bb9",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "publishedAt": "2026-12-07T14:00:55.000Z",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp,…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-07T14:22:25.414Z"
+    },
+    {
       "id": "meta-ad2d12b06786",
-      "contentHash": "9e58114648618877317c2ebc09c73427be29df9f03058fcfc21c4919981951c4",
+      "contentHash": "455029bc75eb29ce1d889f96b0af0fba3187cdadc741eac05397a039fb14fe46",
       "firm": "Meta",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
@@ -681,7 +699,7 @@
       "title": "One-year update on Meta’s compliance with Australia’s social media ban",
       "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
       "publishedAt": "2026-12-07T03:33:51.000Z",
-      "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve ou…",
+      "summary": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered process that we will continue to refine.” Understanding age online is not a one-off check. We’ve conti…",
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true,
@@ -6931,24 +6949,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T07:03:02.007Z"
-    },
-    {
-      "id": "j-p-morgan-6619d1f2d82a",
-      "contentHash": "c22eb6d9fdf1695923da5de5bc25214abc2cf282269b83ad2bc313463eb81a4f",
-      "firm": "J.P. Morgan",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "Notes on the Week Ahead",
-      "sourceId": "jpm-notes-rss",
-      "contentType": "podcast",
-      "title": "The New, New Normal",
-      "url": "https://notesontheweekahead.podbean.com/e/the-new-new-normal/",
-      "publishedAt": "2026-09-08T12:05:53.000Z",
-      "summary": "The era of low growth, low inflation and super-low interest rates that followed the Great Financial Crisis was christened by Mohamed El-Erian as “The New Normal”. While this episode largely came to an end with the post-pandemic growth and inflation surge, real interest rates had generally remained below the levels that prevailed in the decades before the fi…",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
       "id": "google-b1778cbba2f3",
