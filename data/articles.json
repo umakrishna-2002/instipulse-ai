@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-07T19:56:07.809Z",
+  "generatedAt": "2026-12-08T06:09:57.535Z",
   "summary": {
-    "totalItems": 362,
-    "aiRelatedCount": 299,
+    "totalItems": 368,
+    "aiRelatedCount": 303,
     "byFirm": {
-      "Databricks": 15,
-      "AWS": 31,
-      "Meta": 30,
-      "Google Cloud": 19,
+      "Meta": 31,
+      "NVIDIA": 26,
+      "Google Cloud": 20,
+      "AWS": 32,
+      "Databricks": 16,
       "GitHub": 11,
       "Salesforce": 13,
       "J.P. Morgan": 9,
@@ -16,7 +17,6 @@
       "Hugging Face": 14,
       "OpenAI": 15,
       "Morgan Stanley": 27,
-      "NVIDIA": 24,
       "Oracle": 18,
       "Equinix": 10,
       "Microsoft Azure": 11,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 93,
-      "Chip Development": 101,
-      "Compute": 125,
+      "Datacenters": 94,
+      "Chip Development": 103,
+      "Compute": 126,
       "Power": 21
     }
   },
@@ -223,7 +223,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 2
     },
     {
       "id": "nvidia-dev-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "meta-engineering-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "oracle-oci-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "github-blog-rss",
@@ -669,6 +669,102 @@
     }
   ],
   "items": [
+    {
+      "id": "meta-3bf31eea2621",
+      "contentHash": "4d5fee61a840cfd3d3cad42d0f8c89271173155fe46d5c7bba0f0a0a2ba85166",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Introducing Scam Alert on WhatsApp",
+      "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+      "publishedAt": "2026-12-08T05:00:30.000Z",
+      "summary": "We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam. The post Introducing Scam Alert on WhatsApp appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
+      "id": "nvidia-c7fcf5742061",
+      "contentHash": "b87e84a4fe1ab05b1a970ee0df0b47e9a40888d8ff50825af367c82025d3b17f",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "publishedAt": "2026-12-07T23:05:46.000Z",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
+      "id": "google-cloud-d1e190b3c93a",
+      "contentHash": "dfaf64e3c46a892c449d4fcc7475042d5ea0240696e62b8bc413adedb1bed0c0",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro.1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of how customers are already putting these mo…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
+      "id": "nvidia-5320446f3425",
+      "contentHash": "6c98b9b24459e88639cd3fedb8bfa1f89c0de59c83d066316071378058164b6a",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "publishedAt": "2026-12-07T22:09:17.000Z",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
+      "id": "aws-190fddb5ce7b",
+      "contentHash": "97d5bcac530c03eaa47a8130d39a01297f174935179f9e3f1ef1da119c681c8c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "publishedAt": "2026-12-07T21:20:42.000Z",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
     {
       "id": "databricks-1ea8f8557e3c",
       "contentHash": "5e4c345cff9adeb18da449262029d44aeac62f6d669a20850a090b7e821a0261",
@@ -747,7 +843,7 @@
     },
     {
       "id": "google-cloud-d1a3511549fc",
-      "contentHash": "d2c2e6599fbc912299ba0d9f77a062b1155804c73a5d44c210f780e9cbbcc6cf",
+      "contentHash": "d3201dda86e4f50349af8042065a04b2f51adcb6752ab7d9f5efe572d70a292f",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1114,6 +1210,26 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-07T19:56:07.789Z"
+    },
+    {
+      "id": "databricks-7caf3ba21d4e",
+      "contentHash": "ae97e0859de5748208cc20320271d3fd9a92a5f7fbf782d5576bfc8db04cc097",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data",
+      "url": "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
+      "publishedAt": "2026-12-07T14:26:29.000Z",
+      "summary": "Organizations want to run real-time analytics on live transactional data without sacrificing consistency...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
     },
     {
       "id": "meta-cc3673ca6c91",
@@ -1514,22 +1630,22 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
-      "id": "salesforce-0be544da04b7",
-      "contentHash": "5c256b707f3dc0fefccbcb61c1b7773ecbfd968f91594fad6d3081b21fee3082",
+      "id": "salesforce-5f045e33543f",
+      "contentHash": "48f0c0bb1c4b888ea0d0c184b9407d16e36a0bb161989dad2da90306666b7361",
       "firm": "Salesforce",
       "firmType": "Applications",
       "category": "applications",
       "series": "Salesforce Newsroom",
       "sourceId": "salesforce-news-rss",
       "contentType": "press",
-      "title": "Don’t vibe code your CRM — vibe code with it",
+      "title": "Don’t Vibe Code Your CRM — Vibe Code With It",
       "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
     },
     {
       "id": "aws-d1fc12d92af4",
@@ -2012,6 +2128,29 @@
       "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
+      "id": "google-cloud-cc381632977b",
+      "contentHash": "270b66e5187e8760b5826f389d6bfe19dd2292cd70f368babe57278843b62e91",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Data Cloud",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability: Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically re…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
       "id": "google-cloud-bd40a44dfd85",
       "contentHash": "62e02f03c564efbb0dbb81160f1c65a655f10a9c61589f29ceafa4daccb23f8b",
       "firm": "Google Cloud",
@@ -2073,49 +2212,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "google-cloud-cd4ad7e9605b",
-      "contentHash": "a4a5b4fa1f53abdda74ae2030dad0f906eed20916272ec58df87d5523b718d28",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
-      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center p…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "google-cloud-cc381632977b",
-      "contentHash": "270b66e5187e8760b5826f389d6bfe19dd2292cd70f368babe57278843b62e91",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "What’s new with Google Data Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "summary": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability: Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps you secure sensitive data in-place without file duplication, while automatically re…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
       "id": "databricks-d66de55ce907",
       "contentHash": "f4b5a2bc885988c3a4860a08c1df731b5883b444ba310a004c198627c530b5b8",
       "firm": "Databricks",
@@ -2131,6 +2227,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-cloud-cd4ad7e9605b",
+      "contentHash": "a4a5b4fa1f53abdda74ae2030dad0f906eed20916272ec58df87d5523b718d28",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+      "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center p…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
