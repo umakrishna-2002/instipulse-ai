@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-08T06:09:57.535Z",
+  "generatedAt": "2026-12-08T18:48:17.676Z",
   "summary": {
-    "totalItems": 368,
-    "aiRelatedCount": 303,
+    "totalItems": 392,
+    "aiRelatedCount": 324,
     "byFirm": {
-      "Meta": 31,
-      "NVIDIA": 26,
-      "Google Cloud": 20,
+      "Databricks": 17,
+      "NVIDIA": 30,
+      "Salesforce": 15,
+      "Google Cloud": 26,
+      "Google DeepMind": 13,
+      "Marvell Technology": 6,
+      "Meta": 34,
+      "Equinix": 11,
+      "OpenAI": 17,
+      "AMD": 23,
+      "Hugging Face": 15,
+      "Morgan Stanley": 28,
       "AWS": 32,
-      "Databricks": 16,
       "GitHub": 11,
-      "Salesforce": 13,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "AMD": 22,
-      "Hugging Face": 14,
-      "OpenAI": 15,
-      "Morgan Stanley": 27,
       "Oracle": 18,
-      "Equinix": 10,
       "Microsoft Azure": 11,
-      "Google DeepMind": 12,
       "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
-      "Marvell Technology": 5,
       "Vertiv": 6,
       "Micron Technology": 7,
       "Intel": 2,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 94,
-      "Chip Development": 103,
-      "Compute": 126,
+      "Datacenters": 101,
+      "Chip Development": 109,
+      "Compute": 138,
       "Power": 21
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "ms-ideas-html",
@@ -169,7 +169,7 @@
       "officialPageUrl": "https://www.blackstone.com/insights/",
       "status": "ok",
       "itemCount": 4,
-      "filteredOut": 9,
+      "filteredOut": 10,
       "error": null,
       "retainedCount": 0
     },
@@ -223,7 +223,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "nvidia-dev-rss",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 5
     },
     {
       "id": "amd-ir-rss",
@@ -272,8 +272,8 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
+      "itemCount": 10,
+      "filteredOut": 0,
       "error": null,
       "retainedCount": 4
     },
@@ -353,7 +353,7 @@
       "itemCount": 5,
       "filteredOut": 5,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "intel-ir-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 7
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 14
     },
     {
       "id": "oracle-oci-rss",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 5
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "github-blog-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 5
     },
     {
       "id": "palantir-blog-rss",
@@ -670,6 +670,401 @@
   ],
   "items": [
     {
+      "id": "databricks-c0e55cdb9c4b",
+      "contentHash": "8d3b8d58dd4d3da141a86d5cd643874250e0e168c780874a0626fe2552ccfe61",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Your Next Growth Channel: Bring Your App to Databricks Marketplace",
+      "url": "https://www.databricks.com/blog/your-next-growth-channel-bring-your-app-databricks-marketplace",
+      "publishedAt": "2026-12-08T18:30:00.000Z",
+      "summary": "What if you could put your application in front of more than 70% of the Fortune 500 and a growing ecosystem of 23,...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "nvidia-0be51c024335",
+      "contentHash": "d1c4ee37edc8a7b2085c5c5424026e34a7aac8f5897174c253aba9f7e77db424",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "publishedAt": "2026-12-08T18:23:01.000Z",
+      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can... Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can slow or interrupt an entire distributed tr…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "salesforce-fdf874404181",
+      "contentHash": "277277d8094e8ead26898d9bf646d622e9f73be5acf607fafec738952cfc3741",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+      "url": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
+      "publishedAt": "2026-12-08T17:43:30.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "nvidia-d281b7111d44",
+      "contentHash": "f8297a02009ff3fc82d9e82e69f77f9b421cbf279ed855c8bc51146bb7e6e915",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+      "publishedAt": "2026-12-08T17:24:54.000Z",
+      "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma.... Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma. Better understanding these changes in…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "nvidia-c6d453e3a61b",
+      "contentHash": "b5fb015750df4ec86cac474257ffec7949fff030f51af47240c0ad840b79b772",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also... Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain. They also shape the climate: how clouds and convecti…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-bd90b61faeb5",
+      "contentHash": "c91a006504637219942178e140beb71c686c78c435cc2ca48d746696908c1098",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Building Twist, a multimodal content understanding platform",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three different requirements, but with one shar…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-706cd6d61ecb",
+      "contentHash": "6e7db078ca0ad69076f09559e15f6733b36f982856d11dcb66ddef6451cc50ec",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager Finding software bugs automatically only helps if engineering teams can land fixes just as fast. In a recent post on securing infrastructure code with agentic AI, the Google AI & Infrastructure team shared how we pair continuous pre-submit scanning in Mantis…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-b7aea71b883a",
+      "contentHash": "21b1b3eae69133d609c72d4b11dad6803c91279ec529d5516c029a2f7ef697e8",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Developer's guide to Nano Banana 3",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Nano Banana 3 is now available to developers in Gemini for business via the API. Building on the generation and editing foundations of earlier Nano Banana releases, this model introduces production-focused controls for resolution, layout, grounding, compositing, and post-processing. Nano Banana 3 expands what you can build across new areas: Higher resolutio…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-47d5a3f62e73",
+      "contentHash": "1ea1d133f04af504d4d61d027149012b6255155dd1e7675e698735cb192ea360",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Today, we're introducing Nano Banana 3, our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text via the API, and keep products and characters consistent edit after edit. For businesses, that means getting out of the pilot stage faster, and with better accur…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-5af424fad7e3",
+      "contentHash": "724ddc943396fd2570a8275afda05f502f4c995c31c89acf81446bdbcea3f4f0",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+      "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model logic changes. For the global financial a…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "nvidia-e9d165592193",
+      "contentHash": "353501e1fc795c6f48f77fffa9dfbfdc1796964f3e4dcfa1fbd60317576c0f5b",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "publishedAt": "2026-12-08T16:12:03.000Z",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to c…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-3ea1ee1f4f6d",
+      "contentHash": "9578477d4aae13af360900032e2a4b5b03106ccba08315adea4a9adc34b8af09",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "summary": "Welcome to the first Cloud CISO Perspectives for December 2026. Today, Jeanette Manfra shares her guidance for CISOs who want to engineer systemic resilience for their organizations. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the em…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "salesforce-3db9b4b14291",
+      "contentHash": "9b19c680e3cbdfd959e45afdb22bf8a6fda1822800ca53b20ee60d718dc1e18d",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+      "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "summary": "A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-deepmind-9505ae212266",
+      "contentHash": "58adc441b8992b00d72e0aa416f4cfe1de9a12cd9cd88b6736162b38f63935c0",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "marvell-technology-782a49a4da66",
+      "contentHash": "eea4cfb57582bc5b70228fe44afdd6ae8d5afec895bf75c89b48a83e02a93f4d",
+      "firm": "Marvell Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Marvell Press Releases",
+      "sourceId": "marvell-ir-rss",
+      "contentType": "press",
+      "title": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1046/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "meta-4a9be9ef4967",
+      "contentHash": "04a20248a6926a3f15bb8799c4f9a6db305abe9aab6a41aae5a2821ed652ed94",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+      "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
+      "publishedAt": "2026-12-08T13:19:35.000Z",
+      "summary": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about themselves, and give you a glimpse into what — and who’s — inside their green circle…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "equinix-a1fe1ce1ee1e",
+      "contentHash": "83a4c06fa8ed1bc2e6ba3d9cf1fedad0fa6a4043311ca7b7705245092067f777",
+      "firm": "Equinix",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Equinix InterConnections",
+      "sourceId": "equinix-blog-rss",
+      "contentType": "article",
+      "title": "Multicloud AI Study: What Enterprises That Scale AI Do Differently",
+      "url": "https://blog.equinix.com/blog/2026/12/08/multicloud-ai-study-what-enterprises-that-scale-ai-do-differently/",
+      "publishedAt": "2026-12-08T12:45:11.000Z",
+      "summary": "Enterprises are buying the same models and the same cloud services, yet their AI results are very different. Most have moved past AI pilots…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "meta-16cf88564761",
+      "contentHash": "26ec1b261dc1c89b71806deddb077bf00c040449262b7d6fbc5fffad3b627f60",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+      "publishedAt": "2026-12-08T12:35:10.000Z",
+      "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India appeare…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "meta-3ef7829bb175",
+      "contentHash": "63a8b2e2ea5b210a7150acb49a5280cbb050b191e05727c7f5fca5b35f664ba0",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+      "publishedAt": "2026-12-08T12:00:20.000Z",
+      "summary": "We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams. The post Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "openai-0db49ed79dc3",
+      "contentHash": "36b50fe9f830ce9577db64e69da7c67fece19af67df4bf82f2d87c775b9e786b",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
       "id": "meta-3bf31eea2621",
       "contentHash": "4d5fee61a840cfd3d3cad42d0f8c89271173155fe46d5c7bba0f0a0a2ba85166",
       "firm": "Meta",
@@ -686,6 +1081,66 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
+      "id": "openai-f61530e9d64d",
+      "contentHash": "176dc0738d5d87791fa2b9ebf2a253c87136769bf572690b3771dcc09bee926e",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "amd-1cff011188f2",
+      "contentHash": "d42adcf3620e1d71a8773133e3da2179a8638c12bb538bd7b5b47b1cc4e4d5d0",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Design with AMD Spartan™ UltraScale+™ FPGA SCU200 Evaluation Kits",
+      "url": "https://www.amd.com/en/blogs/2026/design-with-amd-spartan-ultrascale-fpga-scu200.html",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Evaluate the AMD Spartan UltraScale+ SU200P FPGA with high I/O, flexible connectivity, and advanced security features for a broad range of application…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "hugging-face-2e5f335a16ab",
+      "contentHash": "985c1edde74b47415184f867b090c3dee8df4d3fefb521daa65655c8cb050566",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
       "id": "nvidia-c7fcf5742061",
@@ -706,6 +1161,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
+      "id": "morgan-stanley-9d5411512384",
+      "contentHash": "b96332d28e2dba3d9c4439c2e5a7e0383ed44351605736e27ca99fdff7c2c216",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "The Fed’s Final Pitch Before a Market Rally?",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/0c470e32-a57f-4173-aef1-bf177d3de1a0.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "summary": "Our CIO and Chief U.S. Equity Strategist Mike Wilson explains why this week’s Fed decision could be the final hurdle before U.S. stocks rebound.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
       "id": "google-cloud-d1e190b3c93a",
@@ -843,7 +1319,7 @@
     },
     {
       "id": "google-cloud-d1a3511549fc",
-      "contentHash": "d3201dda86e4f50349af8042065a04b2f51adcb6752ab7d9f5efe572d70a292f",
+      "contentHash": "ba45178f5b65847e776985dd5f95bd7f8ddee204c7950562eb34be7bfa478e47",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3330,6 +3806,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "hugging-face-4923a9f365fc",
+      "contentHash": "e27741fa23b981535c307679fcef4f064a50ce50e168fcdb89da52e21a0a3fd4",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
       "id": "openai-dc75590e12a8",
       "contentHash": "5feadc7d1a9a25718f227f04a2d911d8c6cf18f8b54aa0e721806581dc4ec659",
       "firm": "OpenAI",
@@ -3362,26 +3858,6 @@
       "url": "https://openai.com/business/customer-stories/momentic",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "hugging-face-4923a9f365fc",
-      "contentHash": "e27741fa23b981535c307679fcef4f064a50ce50e168fcdb89da52e21a0a3fd4",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
