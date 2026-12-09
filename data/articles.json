@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-08T18:48:17.676Z",
+  "generatedAt": "2026-12-09T03:50:34.610Z",
   "summary": {
-    "totalItems": 392,
-    "aiRelatedCount": 324,
+    "totalItems": 407,
+    "aiRelatedCount": 335,
     "byFirm": {
-      "Databricks": 17,
-      "NVIDIA": 30,
+      "Databricks": 20,
+      "AWS": 36,
+      "AMD": 24,
+      "Morgan Stanley": 29,
+      "GitHub": 12,
+      "Hugging Face": 16,
+      "NVIDIA": 31,
+      "OpenAI": 18,
       "Salesforce": 15,
-      "Google Cloud": 26,
+      "Google Cloud": 27,
       "Google DeepMind": 13,
       "Marvell Technology": 6,
-      "Meta": 34,
+      "Meta": 35,
       "Equinix": 11,
-      "OpenAI": 17,
-      "AMD": 23,
-      "Hugging Face": 15,
-      "Morgan Stanley": 28,
-      "AWS": 32,
-      "GitHub": 11,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Oracle": 18,
+      "Oracle": 17,
       "Microsoft Azure": 11,
       "Microsoft": 10,
       "Arm": 2,
@@ -32,14 +32,14 @@
       "Constellation Energy": 2,
       "Blackstone": 11,
       "Digital Realty": 7,
-      "Google": 13,
+      "Google": 14,
       "Fidelity": 2
     },
     "byAiLayer": {
       "Datacenters": 101,
-      "Chip Development": 109,
-      "Compute": 138,
-      "Power": 21
+      "Chip Development": 113,
+      "Compute": 144,
+      "Power": 22
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "ms-ideas-html",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "amd-ir-rss",
@@ -249,7 +249,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "amd-tech-articles-html",
@@ -272,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 10,
+      "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "broadcom-ir-rss",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 21
     },
     {
       "id": "meta-engineering-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "deepmind-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 10
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "salesforce-news-rss",
@@ -670,6 +670,220 @@
   ],
   "items": [
     {
+      "id": "databricks-b4b0d446878d",
+      "contentHash": "96643b63c84a5de655cb7fd6016b74ba1638ccde09c3f2cfa6695f3a9d7fd981",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Spark is now the best engine for batch and real-time processing",
+      "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "If you run Apache Spark™ and need millisecond latency, the answer had previously...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "databricks-addac5484b17",
+      "contentHash": "90d5bc3fb5367348ccb22f250410f269dec384aca6ffff905404b990e582da51",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+      "url": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+      "publishedAt": "2026-12-08T22:00:00.000Z",
+      "summary": "Databricks is opening an office in Abu Dhabi Global Market (ADGM), with a branch...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "aws-6c39a432573f",
+      "contentHash": "0181c5a11c67f265bfbcbef0adfae4c9cf7b4a4a905ce98e58a4d448bcd597d6",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "publishedAt": "2026-12-08T21:36:23.000Z",
+      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "aws-5de13150bc17",
+      "contentHash": "55f81e615706d8a8ea18048f691a283f9262a681dcf28b52bd592cd6e4f02069",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "publishedAt": "2026-12-08T21:31:51.000Z",
+      "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "amd-71d6f5e54db9",
+      "contentHash": "e78c0092967dce1cd950144de732840c2573da1515a2253ba4bba1424f2803bf",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Newsroom & Releases",
+      "sourceId": "amd-ir-rss",
+      "contentType": "press",
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "publishedAt": "2026-12-08T21:05:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "morgan-stanley-b30443064d06",
+      "contentHash": "3d16df79a7f1463e783a9485006c8c8c1ddcea2ea270b5b4a3c85e8fb38daa22",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Asia’s $16 Trillion Investment Boom",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/2c4d3cd2-25e1-4925-a9e1-70164534d84e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-08T21:00:00.000Z",
+      "summary": "Our Chief Asia Economist Chetan Ahya explains why Asia’s industrial investment boom extends beyond AI and how it could sustain the region’s growth through 2030.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "databricks-cfd5f4f80059",
+      "contentHash": "6d3f6a83dbeac0cb3b2445eccdb7317210400a1b0e84876ce1b7640b3fa0b02b",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "SQL: The Supply Chain Scanner Gets a Sequel",
+      "url": "https://www.databricks.com/blog/sql-supply-chain-scanner-gets-sequel",
+      "publishedAt": "2026-12-08T20:34:10.000Z",
+      "summary": "IntroductionLast time I wrote about building an npm malware scanner on AWS: a fetcher,...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "github-9e2ca188f72b",
+      "contentHash": "9e5c903c59b3577d18145f2e56b0b4c3fe43c0ca84c648474ad3932bf211e39e",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "publishedAt": "2026-12-08T20:06:26.000Z",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "hugging-face-e3e1a952e0f9",
+      "contentHash": "ee14594e3cb50e30529259df3219a1de989cb7b0485fdec7e403238e90cd588e",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "publishedAt": "2026-12-08T20:06:21.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "aws-31c4cca830b7",
+      "contentHash": "1a744bc4d091684c32087512a6fc6e547c4f236a1864154393680953a020bc69",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "publishedAt": "2026-12-08T19:52:51.000Z",
+      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
+      "id": "aws-d20a642ac1ec",
+      "contentHash": "643fd03d91b9a3c33363c1db2b80156e0e5c7aa308edfcee827ee952073e6e4c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "publishedAt": "2026-12-08T19:17:05.000Z",
+      "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
       "id": "databricks-c0e55cdb9c4b",
       "contentHash": "8d3b8d58dd4d3da141a86d5cd643874250e0e168c780874a0626fe2552ccfe61",
       "firm": "Databricks",
@@ -709,6 +923,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "openai-190ebde8ae59",
+      "contentHash": "9d5153644fb55c7ce3da510fa114fc0dfd107f6eb7edb7c6dc540abacc56fef7",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
     },
     {
       "id": "salesforce-fdf874404181",
@@ -812,7 +1046,7 @@
     },
     {
       "id": "google-cloud-b7aea71b883a",
-      "contentHash": "21b1b3eae69133d609c72d4b11dad6803c91279ec529d5516c029a2f7ef697e8",
+      "contentHash": "b367299bdf695c1a40fc1d71a7883133ce707aed118d39ea5a91eb1dcb1ef230",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -872,6 +1106,26 @@
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
+      "id": "google-cloud-6ba841c3b81f",
+      "contentHash": "3591a63aa08d2b2ff981719f94b2b692d41bce124f4f3252e09e647b2ca53115",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "The ultimate Nano Banana 3 prompting guide",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers, typography, and brand details inside an image. Below are…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
+    },
+    {
       "id": "nvidia-e9d165592193",
       "contentHash": "353501e1fc795c6f48f77fffa9dfbfdc1796964f3e4dcfa1fbd60317576c0f5b",
       "firm": "NVIDIA",
@@ -893,7 +1147,7 @@
     },
     {
       "id": "google-cloud-3ea1ee1f4f6d",
-      "contentHash": "9578477d4aae13af360900032e2a4b5b03106ccba08315adea4a9adc34b8af09",
+      "contentHash": "f6bdc49dcfc9ebf53adcf99e9d2128f6fb7212572e170c994dbc35448088155d",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -929,6 +1183,26 @@
       "aiLayers": [],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "nvidia-1de2cb12b239",
+      "contentHash": "54a8a32f21e08cab399288b32f7dc6002d7ee8417ad03698031da01dfbdab23e",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "publishedAt": "2026-12-08T15:33:42.000Z",
+      "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these... Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these agents means keeping individual sessio…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
     },
     {
       "id": "google-deepmind-9505ae212266",
@@ -1121,6 +1395,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "meta-109e9d341d0a",
+      "contentHash": "2853cd80c8a44b0aa828378f3ff95e300b95aca1679090e7e1fe3398cc176830",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "SEC Filings (META 8-K)",
+      "sourceId": "meta-sec-edgar",
+      "contentType": "filing",
+      "title": "Meta Platforms, Inc. (META) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Meta Platforms, Inc. on 2026-12-08. Accession: 0001628280-26-077948.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
     },
     {
       "id": "hugging-face-2e5f335a16ab",
@@ -1319,7 +1611,7 @@
     },
     {
       "id": "google-cloud-d1a3511549fc",
-      "contentHash": "ba45178f5b65847e776985dd5f95bd7f8ddee204c7950562eb34be7bfa478e47",
+      "contentHash": "ebf9633510f8f22e7438beea3c977251692b48484e57019424b17875c372eeca",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3329,6 +3621,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "microsoft-azure-21ed44022e87",
+      "contentHash": "ef4157c9f9cd1fa2947283aafb194ff0131ccb537fdeaffc7c52f210f8b2488f",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-06T11:11:07.751Z"
+    },
+    {
       "id": "nvidia-bd08719af978",
       "contentHash": "d89d77eb2f55f61598c8e14896573d88c8d9aea3a492f44cf61d3081e9e82fb4",
       "firm": "NVIDIA",
@@ -3348,26 +3660,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "microsoft-azure-21ed44022e87",
-      "contentHash": "ef4157c9f9cd1fa2947283aafb194ff0131ccb537fdeaffc7c52f210f8b2488f",
-      "firm": "Microsoft Azure",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Microsoft Azure Blog",
-      "sourceId": "azure-blog-rss",
-      "contentType": "article",
-      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-06T11:11:07.751Z"
     },
     {
       "id": "google-cloud-f4e678981dbd",
@@ -8027,24 +8319,22 @@
       "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
-      "id": "oracle-03b0e7b1accb",
-      "contentHash": "6542a1fc1cb1819c91dc4aa977d9f21e62d72f1597c5b4a4d4703e9cb36262b3",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-20260910.htm",
-      "publishedAt": "2026-09-10T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-09-10. Accession: 0001193125-26-387905.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+      "id": "google-7fc8d11c2044",
+      "contentHash": "557721692fff5dae6fddebafe5d26da9e640b53c01ab54b0e6da5cdba088a17f",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "publishedAt": null,
+      "summary": "December 8, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-09T03:50:34.591Z"
     },
     {
       "id": "google-b1778cbba2f3",
