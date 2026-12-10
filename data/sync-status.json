@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-10T07:44:37.023Z",
+  "generatedAt": "2026-12-10T23:09:03.602Z",
   "summary": {
-    "totalItems": 440,
-    "aiRelatedCount": 362,
+    "totalItems": 484,
+    "aiRelatedCount": 399,
     "byFirm": {
-      "GitHub": 15,
-      "Databricks": 23,
-      "Meta": 38,
-      "Morgan Stanley": 30,
-      "Hugging Face": 19,
-      "NVIDIA": 32,
-      "OpenAI": 21,
-      "AWS": 38,
-      "Google Cloud": 34,
-      "Salesforce": 16,
-      "Equinix": 12,
-      "AMD": 28,
+      "AWS": 46,
+      "GitHub": 16,
+      "Morgan Stanley": 31,
+      "Databricks": 27,
+      "Hugging Face": 25,
+      "Salesforce": 17,
+      "Meta": 41,
+      "Google DeepMind": 15,
+      "NVIDIA": 35,
+      "Google Cloud": 43,
+      "OpenAI": 25,
+      "Equinix": 13,
+      "AMD": 29,
       "Digital Realty": 8,
       "Constellation Energy": 3,
-      "Google DeepMind": 13,
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 110,
-      "Chip Development": 119,
-      "Compute": 158,
-      "Power": 25
+      "Datacenters": 120,
+      "Chip Development": 125,
+      "Compute": 178,
+      "Power": 27
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "ms-ideas-html",
@@ -223,7 +223,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "nvidia-dev-rss",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 9
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "broadcom-ir-rss",
@@ -350,10 +350,10 @@
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
       "status": "ok",
-      "itemCount": 5,
-      "filteredOut": 5,
+      "itemCount": 4,
+      "filteredOut": 6,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "intel-ir-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 31
     },
     {
       "id": "meta-engineering-rss",
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "meta-newsroom-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 11
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 31
     },
     {
       "id": "oracle-oci-rss",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 13
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 3
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 13
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 17
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "salesforce-news-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "palantir-blog-rss",
