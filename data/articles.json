@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-09T21:23:36.858Z",
+  "generatedAt": "2026-12-10T07:44:37.023Z",
   "summary": {
-    "totalItems": 436,
-    "aiRelatedCount": 360,
+    "totalItems": 440,
+    "aiRelatedCount": 362,
     "byFirm": {
+      "GitHub": 15,
+      "Databricks": 23,
+      "Meta": 38,
       "Morgan Stanley": 30,
       "Hugging Face": 19,
-      "Meta": 37,
-      "GitHub": 14,
       "NVIDIA": 32,
       "OpenAI": 21,
       "AWS": 38,
       "Google Cloud": 34,
-      "Databricks": 21,
       "Salesforce": 16,
       "Equinix": 12,
-      "AMD": 27,
+      "AMD": 28,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Google DeepMind": 13,
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Oracle": 17,
+      "Oracle": 16,
       "Microsoft Azure": 11,
       "Microsoft": 10,
       "Arm": 2,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 111,
-      "Chip Development": 118,
-      "Compute": 156,
+      "Datacenters": 110,
+      "Chip Development": 119,
+      "Compute": 158,
       "Power": 25
     }
   },
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "broadcom-ir-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "meta-sec-edgar",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 13
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "salesforce-news-rss",
@@ -669,6 +669,82 @@
     }
   ],
   "items": [
+    {
+      "id": "github-3cb62e6ac11c",
+      "contentHash": "e4b37e8983dc51efd6140666b0f8c1f7f248387458147ca6c4bc63ca91803834",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-10T07:44:37.010Z"
+    },
+    {
+      "id": "databricks-1d74f12a0167",
+      "contentHash": "37e85b0c8e038adac7f2687dc115fe8e753dc4598644f8c9dd057a4d335510de",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Running real-time analytics directly on Postgres storage",
+      "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+      "publishedAt": "2026-12-09T23:17:23.000Z",
+      "summary": "We recently announced that Lakehouse//RT can now run analytical queries directly on Lakebase Postgres storage....",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-10T07:44:37.010Z"
+    },
+    {
+      "id": "meta-d16da2a887ec",
+      "contentHash": "3cc2ecbf6da2b1015f7e90653248033c42ec1f97604f69fa288c2a4ff49dbe1e",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+      "publishedAt": "2026-12-09T21:26:36.000Z",
+      "summary": "In a new Instagram video podcast series, Jimmy Rees put people’s questions about algorithms to Instagram's VP of Product, Tessa Lyons. The post Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-10T07:44:37.010Z"
+    },
+    {
+      "id": "databricks-e0018c6ba0e8",
+      "contentHash": "a810d05044b9a5e8a90ae3a8fdd9da75dbe6830129784db93f8a96e62f62c0c7",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Rows and columns, one lake: choosing between Lakebase Postgres and Lakehouse",
+      "url": "https://www.databricks.com/blog/rows-and-columns-one-lake-choosing-between-lakebase-postgres-and-lakehouse",
+      "publishedAt": "2026-12-09T21:06:04.000Z",
+      "summary": "Picture a typical e-commerce company. The product catalog and order system run on...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-10T07:44:37.010Z"
+    },
     {
       "id": "morgan-stanley-7c4d0f219d7a",
       "contentHash": "5756b07d4f8100c050c10b5ae21e8d494bd5c69bf821f7fa581bca49bd59a1f0",
@@ -713,7 +789,7 @@
     },
     {
       "id": "meta-d14c0f164c39",
-      "contentHash": "3e1618452222ee25719021a12818cf8534996ab8e8ff7c390dbcf301ecb2e22c",
+      "contentHash": "64eeac541943113bdb6895df8110b9db32100580209dd769ca9b0e9e8553ea1e",
       "firm": "Meta",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
@@ -723,7 +799,7 @@
       "title": "Battery Life Engineering for AI Glasses",
       "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
       "publishedAt": "2026-12-09T18:45:05.000Z",
-      "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii from Meta’s Wearables team to discuss the software side of battery life for smart glasses. How do you create reliable power metrics for [...] Read More... The pos…",
+      "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metrics for AI glasses that [...] Read More... The post Battery Life…",
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": true,
@@ -749,7 +825,7 @@
     },
     {
       "id": "nvidia-32a1e585f3b4",
-      "contentHash": "b01f493b55f65180a54c4f02188bfc40c12cfe3fbcbc5e836436236260704625",
+      "contentHash": "056ec21dcb24e270199ab59f36112415c102ddbe8b4048d07cb91223578d6088",
       "firm": "NVIDIA",
       "firmType": "Chip & Infra Builders",
       "category": "chip_builders",
@@ -759,7 +835,7 @@
       "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
       "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
       "publishedAt": "2026-12-09T18:09:51.000Z",
-      "summary": "The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When... The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When applications fail during communication…",
+      "summary": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When... The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When applications fail during communicati…",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development",
@@ -864,7 +940,7 @@
     },
     {
       "id": "google-cloud-c5b343f474f8",
-      "contentHash": "56e765ae332176b213bc33919a7f4786643213ab4d828c0d90d7ebc9f73ae29c",
+      "contentHash": "cb2e27ea69e5b8086a97f295e15af5161280fde40aa38faff0f044fb2f6ae7e6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -885,7 +961,7 @@
     },
     {
       "id": "google-cloud-6736869516d1",
-      "contentHash": "11c2e584d9de43c3e145c95001c9acdf544821c9e3c3f8fcea4548190edd5c79",
+      "contentHash": "f1763fe1890e167a43acdf12354dab8f096aac2c24c843d601d05fb30005b9ee",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -906,7 +982,7 @@
     },
     {
       "id": "google-cloud-fd9a59c8811c",
-      "contentHash": "8a684d96167722f6ddf4a9d49d945e1724900a9bbdf39c8fa0714b082644bfd5",
+      "contentHash": "7b09bc6bdeedebce5053678b35ec9b1a73d4e6eab9473ec41fd3834ae60583fe",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -985,6 +1061,26 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
+      "id": "google-cloud-d741115e0c5e",
+      "contentHash": "2c23daa8b3e1c9988fa1b1c1d1dc225769b67cf3953c87cf18ed352e26a56746",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
+      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
+      "publishedAt": "2026-12-09T14:30:00.000Z",
+      "summary": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time, Google Cloud is launching partner plugins for the Gemini agent, starting with a…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
       "id": "google-cloud-4d43ebe858e8",
       "contentHash": "3c0de860e7fdb49cd374d32091b13d3eea83bf006203612b377707ea50577ee4",
       "firm": "Google Cloud",
@@ -1021,26 +1117,6 @@
       "aiLayers": [
         "Datacenters",
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
-      "id": "google-cloud-d741115e0c5e",
-      "contentHash": "2c23daa8b3e1c9988fa1b1c1d1dc225769b67cf3953c87cf18ed352e26a56746",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Bringing context to Gemini agent: Introducing 20+ partner plugins and 300+ connectors",
-      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins/",
-      "publishedAt": "2026-12-09T14:30:00.000Z",
-      "summary": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time, Google Cloud is launching partner plugins for the Gemini agent, starting with a…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
@@ -1142,6 +1218,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "amd-6c902d35635f",
+      "contentHash": "07868e8c0e447bba9c30d3c80917aaca5e475f57eb94fd4c746c955facdfeda6",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Serving DeepSeek-V4.1-Flash's full 1M-token context on AMD Instinct™ MI355X GPUs",
+      "url": "https://www.amd.com/en/blogs/2026/deepseek-v4-1-flash-1m-context-on-amd-instinct-mi355x-gpus.html",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "See how Sciforium used SGLang and AMD ROCm™ software to serve the full 1M-token context of DeepSeek-V4.1-Flash on AMD Instinct™ MI355X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-10T07:44:37.010Z"
     },
     {
       "id": "amd-8e3958ab2043",
@@ -1640,7 +1736,7 @@
     },
     {
       "id": "google-cloud-b7aea71b883a",
-      "contentHash": "95b194c16661f23a6755dd7892ba14c2d4ec3b5d4a42bd701881b4aa15c490ef",
+      "contentHash": "9b7da3341fbf5b2feccbfa4ab4d1eebf8d31d2ac9228a606061f09a6934c2c99",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1651,26 +1747,6 @@
       "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "summary": "Nano Banana 3 is now available to developers in Gemini for business via the API. Building on the generation and editing foundations of earlier Nano Banana releases, this model introduces production-focused controls for resolution, layout, grounding, compositing, and post-processing. Nano Banana 3 expands what you can build across new areas: Higher resolutio…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-08T18:48:17.667Z"
-    },
-    {
-      "id": "google-cloud-47d5a3f62e73",
-      "contentHash": "1ea1d133f04af504d4d61d027149012b6255155dd1e7675e698735cb192ea360",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "summary": "Today, we're introducing Nano Banana 3, our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text via the API, and keep products and characters consistent edit after edit. For businesses, that means getting out of the pilot stage faster, and with better accur…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
@@ -1695,6 +1771,26 @@
       "aiLayers": [
         "Datacenters",
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-cloud-47d5a3f62e73",
+      "contentHash": "1ea1d133f04af504d4d61d027149012b6255155dd1e7675e698735cb192ea360",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Today, we're introducing Nano Banana 3, our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text via the API, and keep products and characters consistent edit after edit. For businesses, that means getting out of the pilot stage faster, and with better accur…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
@@ -2628,26 +2724,6 @@
       "firstSeenAt": "2026-12-07T19:56:07.789Z"
     },
     {
-      "id": "amd-51527dd1cd6b",
-      "contentHash": "c2ada2a3b50fbacfe2d54a6f76cae30b4450126604cab9e8e128cf7a7513a8ac",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Sampling on an IQM Quantum Computer, Diagonalizing on an AMD GPU",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/sampling-on-a-quantum-computer-diagonalizing-on-a-gpu.html",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Explore how AMD and IQM combine quantum computing and AMD Instinct GPUs to solve a chemistry problem in a reproducible hybrid workflow.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-07T19:56:07.789Z"
-    },
-    {
       "id": "hugging-face-0e07261aa0a5",
       "contentHash": "e72ee508c18cbe2ad4026c42a4241556982c3ca162196010d1cde59cadc56fb1",
       "firm": "Hugging Face",
@@ -2663,6 +2739,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-07T19:56:07.789Z"
+    },
+    {
+      "id": "amd-51527dd1cd6b",
+      "contentHash": "c2ada2a3b50fbacfe2d54a6f76cae30b4450126604cab9e8e128cf7a7513a8ac",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Sampling on an IQM Quantum Computer, Diagonalizing on an AMD GPU",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/sampling-on-a-quantum-computer-diagonalizing-on-a-gpu.html",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "Explore how AMD and IQM combine quantum computing and AMD Instinct GPUs to solve a chemistry problem in a reproducible hybrid workflow.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-07T19:56:07.789Z"
@@ -8865,26 +8961,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034d8k.htm",
       "publishedAt": "2026-09-14T00:00:00.000Z",
       "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-09-14. Accession: 0001193125-26-389753.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T07:03:02.007Z"
-    },
-    {
-      "id": "oracle-6a98df7d4670",
-      "contentHash": "9b889e1244c4ec07685369214db4dff160aba41756e5ed995c6bb5708fa0eede",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-      "publishedAt": "2026-09-11T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-09-11. Accession: 0001193125-26-389274.",
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"

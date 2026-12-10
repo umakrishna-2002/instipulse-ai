@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-09T21:23:36.858Z",
+  "generatedAt": "2026-12-10T07:44:37.023Z",
   "summary": {
-    "totalItems": 436,
-    "aiRelatedCount": 360,
+    "totalItems": 440,
+    "aiRelatedCount": 362,
     "byFirm": {
+      "GitHub": 15,
+      "Databricks": 23,
+      "Meta": 38,
       "Morgan Stanley": 30,
       "Hugging Face": 19,
-      "Meta": 37,
-      "GitHub": 14,
       "NVIDIA": 32,
       "OpenAI": 21,
       "AWS": 38,
       "Google Cloud": 34,
-      "Databricks": 21,
       "Salesforce": 16,
       "Equinix": 12,
-      "AMD": 27,
+      "AMD": 28,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Google DeepMind": 13,
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Oracle": 17,
+      "Oracle": 16,
       "Microsoft Azure": 11,
       "Microsoft": 10,
       "Arm": 2,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 111,
-      "Chip Development": 118,
-      "Compute": 156,
+      "Datacenters": 110,
+      "Chip Development": 119,
+      "Compute": 158,
       "Power": 25
     }
   },
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "broadcom-ir-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "meta-sec-edgar",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 13
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "salesforce-news-rss",
