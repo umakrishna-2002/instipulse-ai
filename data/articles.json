@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-11T09:19:10.054Z",
+  "generatedAt": "2026-12-11T23:45:57.296Z",
   "summary": {
-    "totalItems": 489,
-    "aiRelatedCount": 404,
+    "totalItems": 509,
+    "aiRelatedCount": 422,
     "byFirm": {
+      "Salesforce": 19,
+      "NVIDIA": 36,
+      "Google Cloud": 48,
+      "Databricks": 31,
+      "OpenAI": 27,
+      "AWS": 47,
+      "Google DeepMind": 16,
       "Micron Technology": 8,
       "Microsoft": 11,
-      "Databricks": 28,
-      "AWS": 46,
+      "Hugging Face": 27,
       "GitHub": 16,
       "Morgan Stanley": 31,
-      "Hugging Face": 25,
-      "Salesforce": 17,
       "Meta": 41,
-      "Google DeepMind": 15,
-      "NVIDIA": 35,
-      "Google Cloud": 43,
-      "OpenAI": 25,
       "Equinix": 13,
-      "AMD": 30,
+      "AMD": 32,
       "Microsoft Azure": 12,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -32,14 +32,14 @@
       "Intel": 2,
       "Broadcom": 9,
       "Blackstone": 11,
-      "Google": 14,
+      "Google": 15,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 121,
-      "Chip Development": 128,
-      "Compute": 179,
-      "Power": 27
+      "Datacenters": 126,
+      "Chip Development": 132,
+      "Compute": 190,
+      "Power": 28
     }
   },
   "sourceStatus": [
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 12
     },
     {
       "id": "broadcom-ir-rss",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 31
+      "retainedCount": 32
     },
     {
       "id": "meta-engineering-rss",
@@ -414,11 +414,11 @@
       "type": "rss",
       "url": "https://engineering.fb.com/feed/",
       "officialPageUrl": "https://engineering.fb.com/",
-      "status": "ok",
-      "itemCount": 9,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 4
+      "error": "fetch failed",
+      "retainedCount": 13
     },
     {
       "id": "meta-newsroom-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 31
+      "retainedCount": 36
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 15
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 15
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 18
+      "retainedCount": 21
     },
     {
       "id": "github-blog-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 9
     },
     {
       "id": "palantir-blog-rss",
@@ -669,6 +669,308 @@
     }
   ],
   "items": [
+    {
+      "id": "salesforce-ccea01c59d0c",
+      "contentHash": "d3df2a8047c335fbdddbb459b284c48409500e996e8bc510a5f27825d1619622",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "212 Squads. Five Days. Here’s What We Learned.",
+      "url": "https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/",
+      "publishedAt": "2026-12-11T22:42:19.000Z",
+      "summary": "This is what Rapid Innovation Squads look like at enterprise scale.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "nvidia-1c958e23f928",
+      "contentHash": "ef88eadc2292578ff748e2bed2668fcc1a70a3b52b7dc13651941ba430306352",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "publishedAt": "2026-12-11T22:35:56.000Z",
+      "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a... Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a retailer-owned AI assistant continues to be a strategic…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "google-cloud-5c46fb53566a",
+      "contentHash": "cce0bb2d169d9bbcfc66b373a04466397d6a0eac4ccc09271fa1c744db30958f",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+      "publishedAt": "2026-12-11T21:00:00.000Z",
+      "summary": "Co-authors: Jason Davenport, Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "databricks-613219c18bc1",
+      "contentHash": "1d3a1f3ae2e6451aa7d524eac1c6b9c843a6bc22fd12971e8a7dfa89387860e3",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How Traackr built AI-native creator marketing on Databricks",
+      "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+      "publishedAt": "2026-12-11T21:00:00.000Z",
+      "summary": "Creator marketing has become one of the most data-intensive channels a brand runs...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "openai-92542d47515d",
+      "contentHash": "f89ebbdb9bc5b65cad3edd793761bf018e87ae11a0eab288def496cf5cd3e4bb",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "google-cloud-19fc1d1a5aa0",
+      "contentHash": "bfb2f8b3a965414f098039c50d52856cc14f8559bc9d7992cec6d25389dbd79c",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Practical steps to harden your cloud against machine-speed account takeover",
+      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "publishedAt": "2026-12-11T18:20:00.000Z",
+      "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS providers, according to Mandiant investig…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "4072c6f27c51e334cb9e5cdc3693c6414720eb8b6710f2c614a17907d411457f",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-8d85dc34e46c",
+      "contentHash": "75cde10a1dac7e19b77b0474637ed51a5354a559293ad3d7437f6f0a407075b6",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+      "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage. Closing that visibility gap is central to Thales’ data security solutions helping organizations expose t…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "google-cloud-c7e96d186564",
+      "contentHash": "1e30e927193ee10cf0a8e5224315cd00f23711b2eab36eb03cf62f0723f2d50f",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+      "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legac…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "google-cloud-8415a543e83e",
+      "contentHash": "5395c5610293a5bdf4fb678c3dd9b919227e771d5ae156cd5400fab8019f29c1",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+      "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "summary": "People are using AI at work, and leaders want measurable value, not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, whe…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "aws-3a8c716de79c",
+      "contentHash": "695d4b7d8a5cea4fd7776373489967ee30e9b3827d45149a73d9ebb97259c262",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "databricks-7d9b33e2d52b",
+      "contentHash": "a9cb0372568adaf010fda3300a3d2aae452b53161f2d60cd59fcbd3d8906ef1d",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
+      "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
+      "publishedAt": "2026-12-11T16:10:00.000Z",
+      "summary": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "salesforce-5e7a8e17238b",
+      "contentHash": "30c4ed68fab8cffc24a291f37e3d9732ce74c1e0d7f1dd09e990eeaaa5137554",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Reimagining Workforce Forecasting and Planning with Moirai Time-Series Model",
+      "url": "https://www.salesforce.com/news/linked-content/reimagining-workforce-forecasting-and-planning-with-moirai-time-series-model/",
+      "publishedAt": "2026-12-11T16:00:04.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "databricks-dc04ae76f387",
+      "contentHash": "69f70aff98595ad26bd97195c8f6384c22698eb04316e3311bf1bca7f754b9dd",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+      "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "summary": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "google-deepmind-d72a06716c13",
+      "contentHash": "66b5545a1e83650f4bd5121b275efb0034bb3fa2ef1edcea26cccf5bbebffebf",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
     {
       "id": "micron-technology-e787eb6da8ba",
       "contentHash": "720a99883f202c51bb248b328030a01e18193ea1ecdf78432c7055d428c945bb",
@@ -706,6 +1008,66 @@
       "aiLayers": [],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
+      "id": "openai-d9cb285f698b",
+      "contentHash": "2ddbf4d033b30976b6d99999474c0e5cd8128083ae5b92b5ccaa561a21db6fb7",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "hugging-face-7a1f25e79bc1",
+      "contentHash": "c89622647d62e33920eb9997a75a2ccebdca88a9b97959ccf1e9b9cbe3156479",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "hugging-face-38c44e0a42ca",
+      "contentHash": "46f8ebe1859efeaad9895bd9c4e38851c69da4d6666729ea83a17eb1af2e8918",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
     },
     {
       "id": "databricks-d7675fdc76bd",
@@ -1090,7 +1452,7 @@
     },
     {
       "id": "google-cloud-d4c82f917f09",
-      "contentHash": "24d6911db0012d915f7fcd8391467855a40b74b7bb47cd528f6371cecde4f66a",
+      "contentHash": "ec7cff6b987daffb35833a84bf0b1f8f4f3ce1cb1ef097e0f770375df5512dd8",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1548,6 +1910,26 @@
       "firstSeenAt": "2026-12-10T07:44:37.010Z"
     },
     {
+      "id": "amd-50357af8e2a6",
+      "contentHash": "f8717e1f1cc58478821fcfb29dcafcc992431011a6356795252a379dd8d9b2aa",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Behind the Meetings: How AI Helped IT Keep AMD Connected",
+      "url": "https://www.amd.com/en/blogs/2026/behind-the-meetings-how-ai-kept-amd-connected.html",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "How AMD IT moved 49,000 users to a new video interop service with no manual rescheduling, and why the Join button never changed.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
       "id": "amd-6d42afdb167d",
       "contentHash": "ac48303dab50114dc67c5c550a5da8b25641f5a7fa398a837e61562403caa52c",
       "firm": "AMD",
@@ -1587,6 +1969,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
+      "id": "amd-a214261d11af",
+      "contentHash": "4e5ae96ff18392e6249d755bc3ff9bca2bae627780af3bd4cfd965f9a0d2bc9a",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Accelerating Hardware Development with Vinci, AMD, and Supermicro",
+      "url": "https://www.amd.com/en/blogs/2026/accelerating-hardware-development-with-vinci-amd.html",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "Vinci on AMD Instinct GPUs accelerates hardware simulation, helping engineers explore more designs, detect issues earlier, and reduce rework.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
     },
     {
       "id": "hugging-face-afda08de6538",
@@ -3903,29 +4305,6 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
-      "id": "google-cloud-ed59c6981b2d",
-      "contentHash": "59b2df770e5bd8934f03a7d20d7a5c67525c35ed064b85e20101a62177a2088c",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
       "id": "google-cloud-731dcfca3a89",
       "contentHash": "2d35e35fded8e68dad7706c21040244260f1dd48d74d53b12a069b33f6b1686c",
       "firm": "Google Cloud",
@@ -4030,6 +4409,24 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
+      "id": "salesforce-5f045e33543f",
+      "contentHash": "48f0c0bb1c4b888ea0d0c184b9407d16e36a0bb161989dad2da90306666b7361",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Don’t Vibe Code Your CRM — Vibe Code With It",
+      "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T06:09:57.520Z"
+    },
+    {
       "id": "openai-05e05a049ffc",
       "contentHash": "92751a3d1032c8c0dead9a7f9ff86df651cbeec470101c33866cb0f46824b223",
       "firm": "OpenAI",
@@ -4048,24 +4445,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "salesforce-5f045e33543f",
-      "contentHash": "48f0c0bb1c4b888ea0d0c184b9407d16e36a0bb161989dad2da90306666b7361",
-      "firm": "Salesforce",
-      "firmType": "Applications",
-      "category": "applications",
-      "series": "Salesforce Newsroom",
-      "sourceId": "salesforce-news-rss",
-      "contentType": "press",
-      "title": "Don’t Vibe Code Your CRM — Vibe Code With It",
-      "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-08T06:09:57.520Z"
     },
     {
       "id": "aws-d1fc12d92af4",
@@ -9926,6 +10305,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
+      "id": "google-d411e8017fcb",
+      "contentHash": "1e7bc938f8a4586353b3e801d10cc8aa3bdeca86357e353a86994775c9e8fd8b",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "publishedAt": null,
+      "summary": "December 11, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
     },
     {
       "id": "google-7fc8d11c2044",
