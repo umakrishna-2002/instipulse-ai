@@ -1,13 +1,15 @@
 {
-  "generatedAt": "2026-12-10T23:09:03.602Z",
+  "generatedAt": "2026-12-11T09:19:10.054Z",
   "summary": {
-    "totalItems": 484,
-    "aiRelatedCount": 399,
+    "totalItems": 489,
+    "aiRelatedCount": 404,
     "byFirm": {
+      "Micron Technology": 8,
+      "Microsoft": 11,
+      "Databricks": 28,
       "AWS": 46,
       "GitHub": 16,
       "Morgan Stanley": 31,
-      "Databricks": 27,
       "Hugging Face": 25,
       "Salesforce": 17,
       "Meta": 41,
@@ -16,19 +18,17 @@
       "Google Cloud": 43,
       "OpenAI": 25,
       "Equinix": 13,
-      "AMD": 29,
+      "AMD": 30,
+      "Microsoft Azure": 12,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
       "Oracle": 16,
-      "Microsoft Azure": 11,
-      "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
-      "Micron Technology": 7,
       "Intel": 2,
       "Broadcom": 9,
       "Blackstone": 11,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 120,
-      "Chip Development": 125,
-      "Compute": 178,
+      "Datacenters": 121,
+      "Chip Development": 128,
+      "Compute": 179,
       "Power": 27
     }
   },
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ir-rss",
@@ -311,8 +311,8 @@
       "url": "https://micron.gcs-web.com/rss/news-releases.xml",
       "officialPageUrl": "https://in.micron.com/about/blog",
       "status": "ok",
-      "itemCount": 7,
-      "filteredOut": 3,
+      "itemCount": 8,
+      "filteredOut": 2,
       "error": null,
       "retainedCount": 0
     },
@@ -379,7 +379,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "google-research-html",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "google-cloud-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "github-blog-rss",
@@ -669,6 +669,64 @@
     }
   ],
   "items": [
+    {
+      "id": "micron-technology-e787eb6da8ba",
+      "contentHash": "720a99883f202c51bb248b328030a01e18193ea1ecdf78432c7055d428c945bb",
+      "firm": "Micron Technology",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Micron News & Memory Releases",
+      "sourceId": "micron-ir-rss",
+      "contentType": "press",
+      "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai",
+      "publishedAt": "2026-12-11T02:01:30.000Z",
+      "summary": "High-bandwidth, power-efficient memory unlocks the real-time intelligence needed for physical AI from autonomous vehicles to humanoid robots BOISE, Idaho, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced that it is the first to ship qualified samples of",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
+      "id": "microsoft-33bfae7c45ca",
+      "contentHash": "7c3d0082aaa5ebac763917e04ead69e705472a72fb962ff6d12cdd558d03eb0c",
+      "firm": "Microsoft",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Microsoft Research Blog",
+      "sourceId": "microsoft-research-rss",
+      "contentType": "article",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
+      "id": "databricks-d7675fdc76bd",
+      "contentHash": "6b2a936727da19ac4e721ae424260eabf8e5d4511fb8be31d788b4df78ecd09e",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+      "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "summary": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
     {
       "id": "aws-42e2f7500002",
       "contentHash": "244a2885995a8d1257d0857e7a2897fcddfedd285c90403623317b22c26c33ed",
@@ -1032,7 +1090,7 @@
     },
     {
       "id": "google-cloud-d4c82f917f09",
-      "contentHash": "d1d3104b75a365469830e751c47f24c512e42043f4add228a8d07f023a0e65dc",
+      "contentHash": "24d6911db0012d915f7fcd8391467855a40b74b7bb47cd528f6371cecde4f66a",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1433,7 +1491,7 @@
     },
     {
       "id": "google-cloud-83793ce191be",
-      "contentHash": "707fb1f7a7c5e565a96df01d3dcc5c3c373775fce6367be2a6e158f02b07acb1",
+      "contentHash": "da17f4fbddca7bd51f45ece722ba27c36bb37ebbc9d142dde1c18ebc964e38e6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1509,6 +1567,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-10T23:09:03.588Z"
+    },
+    {
+      "id": "amd-d48a460cb58e",
+      "contentHash": "8bfd6b09cad0f150ff793ae9077e82867b1cd77caa23f1d1c1cbee05f29cbc8c",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Building Trust in AI with AMD Instinct™ GPUs and AMD Helios™",
+      "url": "https://www.amd.com/en/blogs/2026/building-trust-in-ai-infrastructure-with-amd-instinct.html",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "See how AMD Instinct™ MI455X GPUs and AMD Helios™ help teams verify devices, protect data and models in use and apply their own security policies.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T09:19:10.038Z"
     },
     {
       "id": "hugging-face-afda08de6538",
@@ -1728,6 +1806,27 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
+      "id": "microsoft-azure-04171bb53784",
+      "contentHash": "e8f4c2d1f75b875feb2e0c84250d9d52bffb474c49ef2d7f0d15bbde6e871279",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage innovations: Built to evolve for AI, cloud-native…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
       "id": "openai-69d0bbd91004",
       "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
       "firm": "OpenAI",
@@ -1823,7 +1922,7 @@
     },
     {
       "id": "google-cloud-c5b343f474f8",
-      "contentHash": "65de4a579cf1e5dbc9fcf82ce3db8d301cea44fbae712cd27fd1636861642fd3",
+      "contentHash": "b17c27b7ead844dc7f02408e5ac9e98def01f57c41b819fff0a0b08e829b5354",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1844,7 +1943,7 @@
     },
     {
       "id": "google-cloud-6736869516d1",
-      "contentHash": "abb57038fe465099808499ec53cfdf0b58336e6230eb78c911c5d6bdef5572c2",
+      "contentHash": "3647ac9c4a37782d772804cfbce41e3a42ae558a2a4aa8d611a5a9185ede9e16",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",

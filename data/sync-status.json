@@ -1,13 +1,15 @@
 {
-  "generatedAt": "2026-12-10T23:09:03.602Z",
+  "generatedAt": "2026-12-11T09:19:10.054Z",
   "summary": {
-    "totalItems": 484,
-    "aiRelatedCount": 399,
+    "totalItems": 489,
+    "aiRelatedCount": 404,
     "byFirm": {
+      "Micron Technology": 8,
+      "Microsoft": 11,
+      "Databricks": 28,
       "AWS": 46,
       "GitHub": 16,
       "Morgan Stanley": 31,
-      "Databricks": 27,
       "Hugging Face": 25,
       "Salesforce": 17,
       "Meta": 41,
@@ -16,19 +18,17 @@
       "Google Cloud": 43,
       "OpenAI": 25,
       "Equinix": 13,
-      "AMD": 29,
+      "AMD": 30,
+      "Microsoft Azure": 12,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
       "Oracle": 16,
-      "Microsoft Azure": 11,
-      "Microsoft": 10,
       "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
-      "Micron Technology": 7,
       "Intel": 2,
       "Broadcom": 9,
       "Blackstone": 11,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 120,
-      "Chip Development": 125,
-      "Compute": 178,
+      "Datacenters": 121,
+      "Chip Development": 128,
+      "Compute": 179,
       "Power": 27
     }
   },
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ir-rss",
@@ -311,8 +311,8 @@
       "url": "https://micron.gcs-web.com/rss/news-releases.xml",
       "officialPageUrl": "https://in.micron.com/about/blog",
       "status": "ok",
-      "itemCount": 7,
-      "filteredOut": 3,
+      "itemCount": 8,
+      "filteredOut": 2,
       "error": null,
       "retainedCount": 0
     },
@@ -379,7 +379,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "google-research-html",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "google-cloud-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "github-blog-rss",
