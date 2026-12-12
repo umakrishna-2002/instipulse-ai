@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-11T23:45:57.296Z",
+  "generatedAt": "2026-12-12T09:48:16.635Z",
   "summary": {
-    "totalItems": 509,
-    "aiRelatedCount": 422,
+    "totalItems": 511,
+    "aiRelatedCount": 424,
     "byFirm": {
+      "Morgan Stanley": 32,
       "Salesforce": 19,
       "NVIDIA": 36,
       "Google Cloud": 48,
@@ -15,10 +16,10 @@
       "Microsoft": 11,
       "Hugging Face": 27,
       "GitHub": 16,
-      "Morgan Stanley": 31,
       "Meta": 41,
       "Equinix": 13,
       "AMD": 32,
+      "Broadcom": 10,
       "Microsoft Azure": 12,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -30,16 +31,15 @@
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Broadcom": 9,
       "Blackstone": 11,
       "Google": 15,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 126,
-      "Chip Development": 132,
-      "Compute": 190,
-      "Power": 28
+      "Datacenters": 127,
+      "Chip Development": 134,
+      "Compute": 191,
+      "Power": 29
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "ms-ideas-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 9
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -414,11 +414,11 @@
       "type": "rss",
       "url": "https://engineering.fb.com/feed/",
       "officialPageUrl": "https://engineering.fb.com/",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 9,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 13
+      "error": null,
+      "retainedCount": 4
     },
     {
       "id": "meta-newsroom-rss",
@@ -669,6 +669,29 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-b5cd5e350bcb",
+      "contentHash": "fdc6bfd6e1f323d4caec7061946052c2f7173ded7cfc723264036baf04dcb254",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "South Korea’s Next Act After Chip Boom",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/15f92b45-e7f5-4775-bf44-24c4b585536d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-12T00:30:00.000Z",
+      "summary": "Our Chief Korea Equity Strategist Joon Seok discusses how South Korea could use surging demand for AI chips to reshape the local economy and what it would take to sustain the country’s stock market rally.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-12T09:48:16.619Z"
+    },
     {
       "id": "salesforce-ccea01c59d0c",
       "contentHash": "d3df2a8047c335fbdddbb459b284c48409500e996e8bc510a5f27825d1619622",
@@ -1452,7 +1475,7 @@
     },
     {
       "id": "google-cloud-d4c82f917f09",
-      "contentHash": "ec7cff6b987daffb35833a84bf0b1f8f4f3ce1cb1ef097e0f770375df5512dd8",
+      "contentHash": "4906a9d62c98bcde82e63d5c5ed712358829763cc94fc8fe4553338795593830",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2089,6 +2112,26 @@
       "firstSeenAt": "2026-12-10T07:44:37.010Z"
     },
     {
+      "id": "broadcom-1f3b92138143",
+      "contentHash": "45b161c67182fbecf613d483b6ad249092cbe90445430d0ab640f69ddf87ad31",
+      "firm": "Broadcom",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Broadcom AI Infrastructure News",
+      "sourceId": "broadcom-ir-rss",
+      "contentType": "press",
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "publishedAt": "2026-12-09T21:15:00.000Z",
+      "summary": "Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter GAAP diluted EPS of $3.22 for the fourth quarter; Non-GAAP diluted EPS of $3.91",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-12T09:48:16.619Z"
+    },
+    {
       "id": "databricks-e0018c6ba0e8",
       "contentHash": "a810d05044b9a5e8a90ae3a8fdd9da75dbe6830129784db93f8a96e62f62c0c7",
       "firm": "Databricks",
@@ -2208,6 +2251,26 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
+      "id": "openai-69d0bbd91004",
+      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
       "id": "microsoft-azure-04171bb53784",
       "contentHash": "e8f4c2d1f75b875feb2e0c84250d9d52bffb474c49ef2d7f0d15bbde6e871279",
       "firm": "Microsoft Azure",
@@ -2227,26 +2290,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
-    },
-    {
-      "id": "openai-69d0bbd91004",
-      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
       "id": "aws-bd9826dc0abe",

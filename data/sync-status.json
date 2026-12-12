@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-11T23:45:57.296Z",
+  "generatedAt": "2026-12-12T09:48:16.635Z",
   "summary": {
-    "totalItems": 509,
-    "aiRelatedCount": 422,
+    "totalItems": 511,
+    "aiRelatedCount": 424,
     "byFirm": {
+      "Morgan Stanley": 32,
       "Salesforce": 19,
       "NVIDIA": 36,
       "Google Cloud": 48,
@@ -15,10 +16,10 @@
       "Microsoft": 11,
       "Hugging Face": 27,
       "GitHub": 16,
-      "Morgan Stanley": 31,
       "Meta": 41,
       "Equinix": 13,
       "AMD": 32,
+      "Broadcom": 10,
       "Microsoft Azure": 12,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -30,16 +31,15 @@
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Broadcom": 9,
       "Blackstone": 11,
       "Google": 15,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 126,
-      "Chip Development": 132,
-      "Compute": 190,
-      "Power": 28
+      "Datacenters": 127,
+      "Chip Development": 134,
+      "Compute": 191,
+      "Power": 29
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "ms-ideas-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 9
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -414,11 +414,11 @@
       "type": "rss",
       "url": "https://engineering.fb.com/feed/",
       "officialPageUrl": "https://engineering.fb.com/",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 9,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 13
+      "error": null,
+      "retainedCount": 4
     },
     {
       "id": "meta-newsroom-rss",
