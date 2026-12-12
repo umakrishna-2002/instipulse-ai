@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:48:16.635Z",
+  "generatedAt": "2026-12-12T22:30:29.115Z",
   "summary": {
     "totalItems": 511,
     "aiRelatedCount": 424,
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "google-cloud-d4c82f917f09",
-      "contentHash": "4906a9d62c98bcde82e63d5c5ed712358829763cc94fc8fe4553338795593830",
+      "contentHash": "d4cec4ecd07355a8fed899313cb943c13c50fd16571cc464d50f17a099b070fe",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2251,26 +2251,6 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
-      "id": "openai-69d0bbd91004",
-      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
       "id": "microsoft-azure-04171bb53784",
       "contentHash": "e8f4c2d1f75b875feb2e0c84250d9d52bffb474c49ef2d7f0d15bbde6e871279",
       "firm": "Microsoft Azure",
@@ -2290,6 +2270,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
+      "id": "openai-69d0bbd91004",
+      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
       "id": "aws-bd9826dc0abe",
