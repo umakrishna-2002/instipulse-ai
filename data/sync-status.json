@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T22:30:29.115Z",
+  "generatedAt": "2026-12-13T07:38:33.651Z",
   "summary": {
-    "totalItems": 511,
-    "aiRelatedCount": 424,
+    "totalItems": 510,
+    "aiRelatedCount": 423,
     "byFirm": {
       "Morgan Stanley": 32,
       "Salesforce": 19,
@@ -26,7 +26,7 @@
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Oracle": 16,
+      "Oracle": 15,
       "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
@@ -36,7 +36,7 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 127,
+      "Datacenters": 126,
       "Chip Development": 134,
       "Compute": 191,
       "Power": 29
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 1
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ai-infra-html",

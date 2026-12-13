@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T22:30:29.115Z",
+  "generatedAt": "2026-12-13T07:38:33.651Z",
   "summary": {
-    "totalItems": 511,
-    "aiRelatedCount": 424,
+    "totalItems": 510,
+    "aiRelatedCount": 423,
     "byFirm": {
       "Morgan Stanley": 32,
       "Salesforce": 19,
@@ -26,7 +26,7 @@
       "Marvell Technology": 6,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Oracle": 16,
+      "Oracle": 15,
       "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
@@ -36,7 +36,7 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 127,
+      "Datacenters": 126,
       "Chip Development": 134,
       "Compute": 191,
       "Power": 29
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 1
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "google-cloud-d4c82f917f09",
-      "contentHash": "d4cec4ecd07355a8fed899313cb943c13c50fd16571cc464d50f17a099b070fe",
+      "contentHash": "09a2a7995309b8860c055a55e56df4c49b59e57d3c208485eee2791abea89621",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2251,6 +2251,26 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
+      "id": "openai-69d0bbd91004",
+      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
       "id": "microsoft-azure-04171bb53784",
       "contentHash": "e8f4c2d1f75b875feb2e0c84250d9d52bffb474c49ef2d7f0d15bbde6e871279",
       "firm": "Microsoft Azure",
@@ -2270,26 +2290,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
-    },
-    {
-      "id": "openai-69d0bbd91004",
-      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
       "id": "aws-bd9826dc0abe",
@@ -10328,26 +10328,6 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "oracle-5c1e86befc89",
-      "contentHash": "7a4fc595a8817290fe3eac180f82597660f3c93fb04ba49d7c772be2b1186dcf",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034d8k.htm",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-09-14. Accession: 0001193125-26-389753.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "google-d411e8017fcb",
