@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T07:38:33.651Z",
+  "generatedAt": "2026-12-13T21:57:24.463Z",
   "summary": {
     "totalItems": 510,
-    "aiRelatedCount": 423,
+    "aiRelatedCount": 424,
     "byFirm": {
+      "Databricks": 32,
       "Morgan Stanley": 32,
       "Salesforce": 19,
       "NVIDIA": 36,
       "Google Cloud": 48,
-      "Databricks": 31,
       "OpenAI": 27,
       "AWS": 47,
       "Google DeepMind": 16,
@@ -24,7 +24,7 @@
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "BlackRock": 1,
       "Oracle": 15,
       "Arm": 2,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 126,
       "Chip Development": 134,
-      "Compute": 191,
+      "Compute": 192,
       "Power": 29
     }
   },
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 21
+      "retainedCount": 22
     },
     {
       "id": "github-blog-rss",
@@ -669,6 +669,26 @@
     }
   ],
   "items": [
+    {
+      "id": "databricks-fdb082100853",
+      "contentHash": "2a7f00bf0843ac0c4169184a40e9fdfeb2f23e06177895eb878bd9101cdddaee",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Placer.ai goes real-time with Databricks",
+      "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+      "publishedAt": "2026-12-13T05:19:24.000Z",
+      "summary": "Placer.ai helps retailers, commercial real estate firms and local governments understand...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-13T21:57:24.453Z"
+    },
     {
       "id": "morgan-stanley-b5cd5e350bcb",
       "contentHash": "fdc6bfd6e1f323d4caec7061946052c2f7173ded7cfc723264036baf04dcb254",
@@ -1475,7 +1495,7 @@
     },
     {
       "id": "google-cloud-d4c82f917f09",
-      "contentHash": "09a2a7995309b8860c055a55e56df4c49b59e57d3c208485eee2791abea89621",
+      "contentHash": "abdfdd511922d68066df3157943a8030923fdcfa57eda4c0942bf7db3479fb07",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2251,26 +2271,6 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
-      "id": "openai-69d0bbd91004",
-      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
       "id": "microsoft-azure-04171bb53784",
       "contentHash": "e8f4c2d1f75b875feb2e0c84250d9d52bffb474c49ef2d7f0d15bbde6e871279",
       "firm": "Microsoft Azure",
@@ -2290,6 +2290,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
+    },
+    {
+      "id": "openai-69d0bbd91004",
+      "contentHash": "97d8eb01f77533f0ba849e427b89ee5a7a90362004c2b3f8f2b4aa3fba2f1918",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
       "id": "aws-bd9826dc0abe",
@@ -10309,24 +10329,6 @@
         "Datacenters"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "j-p-morgan-bddc4d66bba6",
-      "contentHash": "21813cc908ae101c005f33752d454857cd87c59952fbf6e12880dca6291084d0",
-      "firm": "J.P. Morgan",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "Notes on the Week Ahead",
-      "sourceId": "jpm-notes-rss",
-      "contentType": "podcast",
-      "title": "The Fed Paints itself into a Rate-Hiking Corner",
-      "url": "https://notesontheweekahead.podbean.com/e/the-fed-paints-itself-into-a-rate-hiking-corner/",
-      "publishedAt": "2026-09-14T14:40:16.000Z",
-      "summary": "In the Broadway musical, Fiddler on the Roof, Tevye, the well-meaning patriarch of a poor family, has to make some tough choices in a complicated time. Tevye, (who always reminded me of my father-in-law, Bill), has trouble deciding and three times during the play the music comes to a halt as he wanders through a long soliloquy of “on the other hand’s”. The…",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {

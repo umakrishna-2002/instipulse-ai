@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T07:38:33.651Z",
+  "generatedAt": "2026-12-13T21:57:24.463Z",
   "summary": {
     "totalItems": 510,
-    "aiRelatedCount": 423,
+    "aiRelatedCount": 424,
     "byFirm": {
+      "Databricks": 32,
       "Morgan Stanley": 32,
       "Salesforce": 19,
       "NVIDIA": 36,
       "Google Cloud": 48,
-      "Databricks": 31,
       "OpenAI": 27,
       "AWS": 47,
       "Google DeepMind": 16,
@@ -24,7 +24,7 @@
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "BlackRock": 1,
       "Oracle": 15,
       "Arm": 2,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 126,
       "Chip Development": 134,
-      "Compute": 191,
+      "Compute": 192,
       "Power": 29
     }
   },
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 21
+      "retainedCount": 22
     },
     {
       "id": "github-blog-rss",
