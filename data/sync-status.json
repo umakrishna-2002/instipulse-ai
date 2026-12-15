@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-15T02:12:26.895Z",
+  "generatedAt": "2026-12-15T14:13:03.430Z",
   "summary": {
-    "totalItems": 539,
-    "aiRelatedCount": 450,
+    "totalItems": 542,
+    "aiRelatedCount": 452,
     "byFirm": {
+      "Databricks": 37,
+      "Equinix": 14,
+      "Meta": 44,
       "Morgan Stanley": 33,
       "Hugging Face": 28,
-      "Databricks": 36,
       "AWS": 49,
       "OpenAI": 34,
       "Salesforce": 21,
       "Microsoft": 12,
       "NVIDIA": 39,
-      "Meta": 43,
       "Microsoft Azure": 13,
       "Google Cloud": 52,
       "J.P. Morgan": 9,
@@ -22,7 +23,6 @@
       "Google DeepMind": 16,
       "Micron Technology": 6,
       "GitHub": 16,
-      "Equinix": 13,
       "Broadcom": 10,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 133,
+      "Datacenters": 134,
       "Chip Development": 137,
-      "Compute": 210,
+      "Compute": 211,
       "Power": 29
     }
   },
@@ -272,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 10,
+      "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "broadcom-ir-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "meta-sec-edgar",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 26
+      "retainedCount": 27
     },
     {
       "id": "github-blog-rss",

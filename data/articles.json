@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-15T02:12:26.895Z",
+  "generatedAt": "2026-12-15T14:13:03.430Z",
   "summary": {
-    "totalItems": 539,
-    "aiRelatedCount": 450,
+    "totalItems": 542,
+    "aiRelatedCount": 452,
     "byFirm": {
+      "Databricks": 37,
+      "Equinix": 14,
+      "Meta": 44,
       "Morgan Stanley": 33,
       "Hugging Face": 28,
-      "Databricks": 36,
       "AWS": 49,
       "OpenAI": 34,
       "Salesforce": 21,
       "Microsoft": 12,
       "NVIDIA": 39,
-      "Meta": 43,
       "Microsoft Azure": 13,
       "Google Cloud": 52,
       "J.P. Morgan": 9,
@@ -22,7 +23,6 @@
       "Google DeepMind": 16,
       "Micron Technology": 6,
       "GitHub": 16,
-      "Equinix": 13,
       "Broadcom": 10,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 133,
+      "Datacenters": 134,
       "Chip Development": 137,
-      "Compute": 210,
+      "Compute": 211,
       "Power": 29
     }
   },
@@ -272,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 10,
+      "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "broadcom-ir-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "meta-sec-edgar",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 26
+      "retainedCount": 27
     },
     {
       "id": "github-blog-rss",
@@ -669,6 +669,64 @@
     }
   ],
   "items": [
+    {
+      "id": "databricks-0687c9d43be9",
+      "contentHash": "8449165454d74d3a6400bb993e679aeb055f11d8ad76b3571bf348c6207ade81",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Ask don’t wait: four ways organizations are putting Databricks Genie to work",
+      "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+      "publishedAt": "2026-12-15T13:20:00.000Z",
+      "summary": "Most organizations that invest in Databricks naturally see the earliest returns through their data teams...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T14:13:03.416Z"
+    },
+    {
+      "id": "equinix-62d6986980b1",
+      "contentHash": "996bd945a96add976f3a6c2102a918d406c4d05d0a749c4f3d0fa5ca98242f66",
+      "firm": "Equinix",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Equinix InterConnections",
+      "sourceId": "equinix-blog-rss",
+      "contentType": "article",
+      "title": "How AI Agents Are Redefining Token Optimization",
+      "url": "https://blog.equinix.com/blog/2026/12/15/how-ai-agents-are-redefining-token-optimization/",
+      "publishedAt": "2026-12-15T12:55:08.000Z",
+      "summary": "In the years since generative AI first emerged, enterprises have been working to deploy AI-ready digital infrastructure while optimizing performance and cost-efficiency. But now,…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T14:13:03.416Z"
+    },
+    {
+      "id": "meta-959c956900e1",
+      "contentHash": "d08eaf5fda22e6bbd31b96ce8f90f647809bcb1a89a6cba7f6c38a0c03f181d2",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+      "url": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
+      "publishedAt": "2026-12-15T11:50:31.000Z",
+      "summary": "In the latest chapter of Meta's Scam Se Bacho initiative, we teamed up with Yuvaa and singer and composer Adnan Sami to turn scam awareness into a musical showdown. The post Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-15T14:13:03.416Z"
+    },
     {
       "id": "morgan-stanley-e08e9a1aa1c7",
       "contentHash": "f1d9937cde3436d1b00db24faa1f57d0316e84956663ae2b19ace18989eff4a5",
@@ -1043,7 +1101,7 @@
     },
     {
       "id": "google-cloud-6cbc12845daa",
-      "contentHash": "5ea33938d2c4d869008c5bfadbae97653821e2f2cccabba18b1581746a9ebcee",
+      "contentHash": "b7886123b1127c0ea9b75fa340f82f647c49716eb1752dd86787b89699bdeb43",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3359,26 +3417,6 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
-      "id": "amd-82806855759f",
-      "contentHash": "cb66d21265f15320f189aa5c93bdcacd04f62bb3ce0d1f52552666cbc3427ad2",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "New Local AI learning series",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/new-local-ai-learning-series.html",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Explore three hands-on courses to run AI models locally and build AI agents on your AMD Ryzen™ AI PCs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
       "id": "digital-realty-1441fea5e617",
       "contentHash": "a84d82f8391efadc05feecd57a1cfc297f13635acee96cd96f5cce3b23e26913",
       "firm": "Digital Realty",
@@ -3434,6 +3472,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
+      "id": "amd-82806855759f",
+      "contentHash": "cb66d21265f15320f189aa5c93bdcacd04f62bb3ce0d1f52552666cbc3427ad2",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "New Local AI learning series",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/new-local-ai-learning-series.html",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Explore three hands-on courses to run AI models locally and build AI agents on your AMD Ryzen™ AI PCs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
