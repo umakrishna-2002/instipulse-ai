@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-14T08:04:39.808Z",
+  "generatedAt": "2026-12-15T02:12:26.895Z",
   "summary": {
-    "totalItems": 510,
-    "aiRelatedCount": 424,
+    "totalItems": 539,
+    "aiRelatedCount": 450,
     "byFirm": {
-      "Databricks": 32,
-      "Morgan Stanley": 32,
-      "Salesforce": 19,
-      "NVIDIA": 36,
-      "Google Cloud": 48,
-      "OpenAI": 27,
-      "AWS": 47,
+      "Morgan Stanley": 33,
+      "Hugging Face": 28,
+      "Databricks": 36,
+      "AWS": 49,
+      "OpenAI": 34,
+      "Salesforce": 21,
+      "Microsoft": 12,
+      "NVIDIA": 39,
+      "Meta": 43,
+      "Microsoft Azure": 13,
+      "Google Cloud": 52,
+      "J.P. Morgan": 9,
+      "BlackRock": 1,
+      "AMD": 33,
+      "Oracle": 16,
       "Google DeepMind": 16,
-      "Micron Technology": 8,
-      "Microsoft": 11,
-      "Hugging Face": 27,
+      "Micron Technology": 6,
       "GitHub": 16,
-      "Meta": 41,
       "Equinix": 13,
-      "AMD": 32,
       "Broadcom": 10,
-      "Microsoft Azure": 12,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
-      "J.P. Morgan": 8,
-      "BlackRock": 1,
-      "Oracle": 15,
       "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 126,
-      "Chip Development": 134,
-      "Compute": 192,
+      "Datacenters": 133,
+      "Chip Development": 137,
+      "Compute": 210,
       "Power": 29
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "ms-ideas-html",
@@ -223,7 +223,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "nvidia-dev-rss",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 12
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "broadcom-ir-rss",
@@ -337,10 +337,10 @@
       "url": "https://newsroom.arm.com/feed",
       "officialPageUrl": "https://newsroom.arm.com/",
       "status": "ok",
-      "itemCount": 2,
-      "filteredOut": 4,
+      "itemCount": 1,
+      "filteredOut": 5,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "marvell-ir-rss",
@@ -379,7 +379,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 2
     },
     {
       "id": "google-research-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 32
+      "retainedCount": 34
     },
     {
       "id": "meta-engineering-rss",
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 6
     },
     {
       "id": "meta-newsroom-rss",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "google-cloud-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 36
+      "retainedCount": 40
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 22
     },
     {
       "id": "deepmind-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 26
     },
     {
       "id": "github-blog-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 11
     },
     {
       "id": "palantir-blog-rss",
@@ -669,6 +669,637 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-e08e9a1aa1c7",
+      "contentHash": "f1d9937cde3436d1b00db24faa1f57d0316e84956663ae2b19ace18989eff4a5",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "A New Chance to Buy the Dip",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/7a311812-0e1a-4ab0-973b-7667eff4dc16.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-14T22:30:00.000Z",
+      "summary": "Our CIO and Chief U.S. Equity Strategist Mike Wilson explains why the Fed’s hawkish stance is likely to have peaked and why recent weakness in stocks could be a buying opportunity.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "hugging-face-c9c667619a6b",
+      "contentHash": "5d7ccff23bfaffed91fc3246725dd42dac4719b1c3b56ce2781d0aa4a1780606",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "databricks-f8e1526e3cc1",
+      "contentHash": "ead0498beb8539b302e93dcfdf1ec01f0b2ff9b6a11a564c78332df845c4952d",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How to implement data retention policies with Auto-TTL",
+      "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+      "publishedAt": "2026-12-14T21:45:00.000Z",
+      "summary": "Every table eventually needs a retention rule. Regulations such as the EU’s General...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "aws-389b8852c848",
+      "contentHash": "5652c3317b5ccdd6c2abf740f0a7c0b1a2d12e6d95f758519b67dd4f515a6212",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "publishedAt": "2026-12-14T20:02:11.000Z",
+      "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "databricks-401313bcfe1a",
+      "contentHash": "6ffde695c63fac5c355bb3fd2d6ca117f128125b4955fcd72fe08d1ecd7800c2",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "The guide to real-time data processing tools in 2027",
+      "url": "https://www.databricks.com/blog/guide-real-time-data-processing-tools-2027",
+      "publishedAt": "2026-12-14T20:00:56.000Z",
+      "summary": "Most data teams already run analytics on Apache Spark™. The harder question comes...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-13ace44a9711",
+      "contentHash": "ebb2d45768de4d12a8a1d6069136ea2c23bafc232ce4275799170febc7e5a915",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "databricks-11315b2cf98b",
+      "contentHash": "5cb72a0238a92c128f4844bd4d2f7bca04ea9cfc9810002d9b7b66f09a6f7544",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+      "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+      "publishedAt": "2026-12-14T19:56:20.000Z",
+      "summary": "Since launching Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "salesforce-96a4978efbe9",
+      "contentHash": "d17a0082ff336472d7019112f9381f24b6d9fc7e3e11568fcbcad810dac91ee5",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+      "url": "https://www.salesforce.com/news/linked-content/darl-training-forecasting-models-to-cut-operational-costs-not-just-error/",
+      "publishedAt": "2026-12-14T19:29:04.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "aws-da3ccf9cff3c",
+      "contentHash": "aef2761d52c27911b25e531f90b8f24468010445e336dac46e4649e628d0c2ba",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "publishedAt": "2026-12-14T18:44:07.000Z",
+      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-f5a4f609fc79",
+      "contentHash": "4ad762600fa7ed88eb45ef8559ab1d9f652d1643fe38c1c1a72ada3d972db780",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-08ac0b6e8208",
+      "contentHash": "32efba800509c5d9bf8fd63101e8654fbc728fb03b547814664b77ac79f09bac",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "databricks-62b106e182f5",
+      "contentHash": "5cf181a121d1a49718ef9f76a9ce9f8e3639d458bf76e93f0cedf0bb649832e8",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+      "publishedAt": "2026-12-14T17:30:00.000Z",
+      "summary": "Glass ceilings in telco AIMost telecommunications companies hit the same walls when...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "microsoft-c09f1417dfa2",
+      "contentHash": "20a28a4a40d32de5e107aa482f80109441793c04f6736d3e4c505a0bbb1b550d",
+      "firm": "Microsoft",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Microsoft Research Blog",
+      "sourceId": "microsoft-research-rss",
+      "contentType": "article",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguard…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "nvidia-47eb1836353c",
+      "contentHash": "a8bd51f1641b1dd51f123b27b0dc1f59e1d333d50144e396fc965b3b3c157821",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Blog",
+      "sourceId": "nvidia-blog-rss",
+      "contentType": "article",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "publishedAt": "2026-12-14T17:00:57.000Z",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "meta-07763b0b7ef0",
+      "contentHash": "32c8d6718572f47b286968e9ced534f9b7939214183ed3c0cad360222510cdaf",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "publishedAt": "2026-12-14T17:00:41.000Z",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bri…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "nvidia-f43e1f0a52db",
+      "contentHash": "9551ee1c7359496e8ce7344eb4dafcbfde0f29258b0dc4057705320c6324ffaa",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and... In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and 1,024 GPUs in the GRPO benchmark. TensorRT…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "nvidia-9a1d0790b29f",
+      "contentHash": "36149f0ddfb7875b33aa0bf0d3f94823451c91fe6ad85501c277ea22712df164",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing... Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing custom heuristics. Long-running coding age…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "microsoft-azure-1c260435ff61",
+      "contentHash": "4f1a57fa9030a638a52ae43dae108e1461bf0ab0ab0fac9872a95cfd83a98256",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "google-cloud-8e723dfcad77",
+      "contentHash": "72b343130524a0d9c9aaae107355d4a2ac495b6d655e6aea25e13068d905b199",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they commit state. Both changes are on by default for Streaming Engine pipelines, so you don't need to change your code or configuration. By consolidating RPCs betwe…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "google-cloud-6cbc12845daa",
+      "contentHash": "5ea33938d2c4d869008c5bfadbae97653821e2f2cccabba18b1581746a9ebcee",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist. Currently, Cloud NAT handles source-based egress predictability for non-GKE workloads via new source-based NAT ru…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "meta-840861638616",
+      "contentHash": "00ccd55bc47b36cef13e5c414760ef1754edce071436c772bab6daa5af8afb8b",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "publishedAt": "2026-12-14T16:59:59.000Z",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we [...] Read More... The post From Batch t…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "salesforce-c00f15754770",
+      "contentHash": "4066bebbfe73abecf1e1adc41d66aac8d15468d02fbd2c6ade2eaf0ea8009b5d",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
+      "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "summary": "New pilot brings live video and voice guidance to SharkNinja’s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "google-cloud-7434a1578d10",
+      "contentHash": "6cf2841875c62d95f78c2642383c943653fc83fd0bb03a3a40608bdd5989abcb",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "summary": "At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation and expects to scale this across his whole team. More than 20 data sources connect…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "google-cloud-ed7185051ce6",
+      "contentHash": "7f42d9a8d40c53bf319719f9ab13ec7c6a0ca87bfce09f0209513e975e84c00a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "publishedAt": "2026-12-14T13:00:00.000Z",
+      "summary": "When a human analyst opens a dashboard that’s running with a 30-second cache and spots a stale number, it can be a minor annoyance. But experience or intuition usually clocks the mismatch, and they just hit refresh and move on with their work. When an autonomous enterprise agent queries the same kind of even slightly delayed live operational data while unde…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "j-p-morgan-029118c03f35",
+      "contentHash": "44e07396b6968fbc6ed3f57a44383fafca6f7c49b1a179588c167160a1f256ae",
+      "firm": "J.P. Morgan",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Notes on the Week Ahead",
+      "sourceId": "jpm-notes-rss",
+      "contentType": "podcast",
+      "title": "Recession Risks from the AI Investment Boom",
+      "url": "https://notesontheweekahead.podbean.com/e/recession-risks-from-the-ai-investment-boom/",
+      "publishedAt": "2026-12-14T12:18:40.000Z",
+      "summary": "A few weeks ago, as we were debating the contents of the 1Q 2027 Guide to the Markets, I came across a chart that, in macroeconomic terms, looked pretty scary. It showed business fixed investment, (otherwise known as capital spending), as a share of nominal GDP, measured on a quarterly basis going all the way back to 1947.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-2b27552e9c3f",
+      "contentHash": "00faec2e95748d717e5d71268e990c3b22a6b45e3554743c0be2d0b04223b54c",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "blackrock-287a63940ebb",
+      "contentHash": "f4bd2874e72d3d02a89d917fa0f1e6ec98b19c965f58d86fcf1f810d34eac5b2",
+      "firm": "BlackRock",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Weekly Commentary",
+      "sourceId": "blackrock-weekly-html",
+      "contentType": "briefing",
+      "title": "The next phase of the AI revolution",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "AI’s transformative potential remains enormous, but with markets already pricing in much of the buildout, the focus is shifting to economic value creation. U.S. stocks suffered a bruising week, with the S&P 500 near correction territory. We favor staying nimble and fading extreme market narratives.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "amd-f6993bcdf2bb",
+      "contentHash": "718c73a750d583ce89ad8902b037fb020a0b4a86290b9b6ba8fd841ea601e5ec",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "The Workloads Behind Every Agent: 6th Gen AMD EPYC™ Server CPUs Lead Across the Data Center",
+      "url": "https://www.amd.com/en/blogs/2026/the-workloads-behind-every-agent-6th-gen-amd-epyc-serve.html",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Discover how AMD EPYC™ 9006 Series Server CPUs power agentic AI, enterprise, cloud, and HPC workloads with industry-leading performance.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "oracle-90a42cd1819c",
+      "contentHash": "af573ac259f57e73db21a289dfdf9f8b9eef8dfd794f749f73ac4e3f1516dcbf",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-12-14. Accession: 0001193125-26-495937.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-caf56e4a2669",
+      "contentHash": "919e39e6e01b791984d3bbd0ecc93f3545f958adb5bc943e3e073306d101f9ba",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-95b956cb41be",
+      "contentHash": "bbf4af6a70091d35e1b454f5fa8c1f51f07182e3a2345b8ff64e47d4e17308bd",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
+      "id": "openai-d49c5d63979b",
+      "contentHash": "9f8e8c749e128894f82ba20479437971e5efa68bd76b75254876948b58fe9da2",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
     {
       "id": "databricks-fdb082100853",
       "contentHash": "2a7f00bf0843ac0c4169184a40e9fdfeb2f23e06177895eb878bd9101cdddaee",
@@ -4151,24 +4782,6 @@
       "aiLayers": [],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-07T09:00:36.678Z"
-    },
-    {
-      "id": "blackrock-61522c1dc9ab",
-      "contentHash": "3ee4dcc54fdc0a2dad0a2a9b4327ee5a927300ad991639753afb8a0d91bc7194",
-      "firm": "BlackRock",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "Weekly Commentary",
-      "sourceId": "blackrock-weekly-html",
-      "contentType": "briefing",
-      "title": "2027 Outlook: A consequential juncture",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Much of the supply-driven macro regime is priced in. We see opportunities as AI adoption broadens, alongside a more constructive but selective view on bonds. U.S. equities eked out slight weekly gains despite a late sell-off in AI stocks. We favor select beneficiaries of AI adoption, underpinning our renewed overweight.",
-      "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-07T19:56:07.789Z"
     },
     {
       "id": "hugging-face-0e07261aa0a5",
@@ -10291,47 +10904,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "micron-technology-c60d2a5e91a3",
-      "contentHash": "8bd237a34e06b7034c53f9d304c83bdb81a3a3a4819ffec7ad51926b07933514",
-      "firm": "Micron Technology",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Micron News & Memory Releases",
-      "sourceId": "micron-ir-rss",
-      "contentType": "press",
-      "title": "Micron Appoints Deirdre Hanford to Lead Micron Research Labs",
-      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-appoints-deirdre-hanford-lead-micron-research-labs",
-      "publishedAt": "2026-09-15T20:01:27.000Z",
-      "summary": "BOISE, Idaho, Sept. 15, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced the appointment of Deirdre Hanford as corporate vice president and president of Micron Research Labs, the company’s flagship long-horizon research institution.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "micron-technology-b0bcfbe3abf8",
-      "contentHash": "d7af73e6feb081284aa52018855fecf27858e58926b9b9afedcf4c0c86054f53",
-      "firm": "Micron Technology",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Micron News & Memory Releases",
-      "sourceId": "micron-ir-rss",
-      "contentType": "press",
-      "title": "Micron Advances Memory Innovation With the World's First Ultra-Dense Module for Next-Generation Servers",
-      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-advances-memory-innovation-worlds-first-ultra-dense",
-      "publishedAt": "2026-09-15T13:01:36.000Z",
-      "summary": "Micron's advanced DRAM packaging enables the 512GB DDR5 RDIMM to unlock data center performance with speeds up to 9,200 MT/s and reduced operating power by more than 60% BOISE, Idaho, Sept. 15, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU), today announced a major milestone in",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-d411e8017fcb",
       "contentHash": "1e7bc938f8a4586353b3e801d10cc8aa3bdeca86357e353a86994775c9e8fd8b",
       "firm": "Google",
@@ -10643,7 +11215,7 @@
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
-      "contentHash": "a5301775388734ad9e27d30319fca5dafbdd1854b7de1d6e902b7c4f15155c45",
+      "contentHash": "ec9bff961767fe7cff72e4e8e8ff8def25e16b708bbd34161bbb6b57d9cba2f4",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "category": "financial",
@@ -10653,7 +11225,7 @@
       "title": "J.P. Morgan Insights - Weekly Market Recap",
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "publishedAt": null,
-      "summary": "This week's chart highlights resilient inflation-adjusted holiday spending, as core goods prices rose just 1% despite higher energy costs. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
+      "summary": "This week's chart highlights productivity surging 4.9% as unit labor costs fell 2%, easing inflation concerns and supporting future growth. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
       "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": false,
