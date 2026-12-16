@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-16T08:43:44.422Z",
+  "generatedAt": "2026-12-16T17:26:01.652Z",
   "summary": {
-    "totalItems": 581,
-    "aiRelatedCount": 484,
+    "totalItems": 608,
+    "aiRelatedCount": 509,
     "byFirm": {
-      "Meta": 46,
-      "Databricks": 40,
-      "Salesforce": 23,
+      "NVIDIA": 44,
+      "Google Cloud": 67,
+      "AWS": 56,
+      "Micron Technology": 8,
+      "Salesforce": 25,
+      "Google DeepMind": 20,
+      "Databricks": 42,
+      "Meta": 48,
+      "Equinix": 15,
+      "Hugging Face": 35,
+      "AMD": 35,
+      "OpenAI": 40,
       "Morgan Stanley": 34,
-      "AWS": 55,
-      "Google DeepMind": 19,
-      "Hugging Face": 33,
-      "NVIDIA": 41,
-      "OpenAI": 38,
-      "Google Cloud": 59,
       "GitHub": 17,
-      "Equinix": 14,
       "Oracle": 17,
-      "AMD": 34,
       "Microsoft": 12,
       "Microsoft Azure": 13,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Micron Technology": 6,
       "Broadcom": 10,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 142,
-      "Chip Development": 145,
-      "Compute": 232,
+      "Datacenters": 151,
+      "Chip Development": 153,
+      "Compute": 245,
       "Power": 30
     }
   },
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 17
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "broadcom-ir-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 40
+      "retainedCount": 41
     },
     {
       "id": "meta-engineering-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 16
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 47
+      "retainedCount": 55
     },
     {
       "id": "oracle-oci-rss",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 26
+      "retainedCount": 28
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 21
+      "retainedCount": 23
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 30
+      "retainedCount": 32
     },
     {
       "id": "github-blog-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 15
     },
     {
       "id": "palantir-blog-rss",
