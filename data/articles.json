@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-15T14:13:03.430Z",
+  "generatedAt": "2026-12-16T02:29:17.693Z",
   "summary": {
-    "totalItems": 542,
-    "aiRelatedCount": 452,
+    "totalItems": 578,
+    "aiRelatedCount": 482,
     "byFirm": {
-      "Databricks": 37,
+      "Salesforce": 23,
+      "Morgan Stanley": 34,
+      "AWS": 55,
+      "Databricks": 39,
+      "Google DeepMind": 19,
+      "Hugging Face": 33,
+      "NVIDIA": 41,
+      "OpenAI": 38,
+      "Google Cloud": 59,
+      "GitHub": 17,
       "Equinix": 14,
       "Meta": 44,
-      "Morgan Stanley": 33,
-      "Hugging Face": 28,
-      "AWS": 49,
-      "OpenAI": 34,
-      "Salesforce": 21,
+      "AMD": 34,
+      "Oracle": 17,
       "Microsoft": 12,
-      "NVIDIA": 39,
       "Microsoft Azure": 13,
-      "Google Cloud": 52,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "AMD": 33,
-      "Oracle": 16,
-      "Google DeepMind": 16,
       "Micron Technology": 6,
-      "GitHub": 16,
       "Broadcom": 10,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -32,14 +32,14 @@
       "Vertiv": 6,
       "Intel": 2,
       "Blackstone": 11,
-      "Google": 15,
+      "Google": 16,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 134,
-      "Chip Development": 137,
-      "Compute": 211,
-      "Power": 29
+      "Datacenters": 142,
+      "Chip Development": 145,
+      "Compute": 231,
+      "Power": 30
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "ms-ideas-html",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 14
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "broadcom-ir-rss",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 40
     },
     {
       "id": "meta-engineering-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 40
+      "retainedCount": 47
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 26
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 7
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 21
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 27
+      "retainedCount": 29
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "salesforce-news-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 13
     },
     {
       "id": "palantir-blog-rss",
@@ -669,6 +669,557 @@
     }
   ],
   "items": [
+    {
+      "id": "salesforce-da0e9860f17a",
+      "contentHash": "eb40593742cdbb8cb75821deb19007105367bc42ba744a16c7f30df7926ff0b2",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "publishedAt": "2026-12-15T22:02:01.000Z",
+      "summary": "Run campaigns, manage quotes, and serve B2B buyers directly in Claude, grounded in live Salesforce data and governed by the permissions you already use.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "morgan-stanley-b53a2fa6f330",
+      "contentHash": "ad97d0a86dc62b1a6f98ffadd998c5856611cbcc942347bdd717375aec3e013c",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Who Gets Paid When AI Saves Time?",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/1b619678-3fc0-401b-99c5-96380b5b50a5.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "summary": "Our Head of Asia and Europe Technology Shawn Kim explains why Europe’s aging population and weak productivity make AI adoption critical and where the first financial benefits are showing up.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "aws-ae502f7d4483",
+      "contentHash": "9ea56a7260e4640a5c720d54aa7008b21a983d379ef3014fcbcc9c652762f7cf",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "publishedAt": "2026-12-15T20:43:18.000Z",
+      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "databricks-621df15d9a4f",
+      "contentHash": "176741d7056cafecc839860105da1903da466644199d3c3ca0ed201b7c3d34de",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How EOS built an AI agent for field service",
+      "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+      "publishedAt": "2026-12-15T20:00:00.000Z",
+      "summary": "When an EOS machine goes down at a customer site, the fix has often been found before,...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "aws-7342d293fc4a",
+      "contentHash": "f31faadbb5d28eac14b0f2c395512b4f8bb4b5787a6e8b9c1e12c6404d604749",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "publishedAt": "2026-12-15T19:38:01.000Z",
+      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "aws-43a134fcfe63",
+      "contentHash": "e96f22c325f196ec7f371c25244ff497d3518ce8bb14d062c17c776e57ec2ad8",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "publishedAt": "2026-12-15T19:22:56.000Z",
+      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-deepmind-22fef102304e",
+      "contentHash": "5d433d58f398839991888f8136017b707f4be8af32424be126d9931fa05878f5",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "hugging-face-219ec65c70f3",
+      "contentHash": "813a094779a5048dbe1d1130c21ac61caf1d6df7d8b7dd63ec76bcd7340d550c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "nvidia-b5003e49ee46",
+      "contentHash": "c7356faa162dade07f68ef4874d8d8850324995f17e1130000a5915d5585171b",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes... This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes DirectX Linear Algebra generally available in…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "openai-63a6f2bb0023",
+      "contentHash": "ce7c6ec8ea5e05259183b51abdfc2056d83bbf040fe9b44e73464f7dd962447c",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "openai-998daf5663e4",
+      "contentHash": "32cefed1c82b3652cc941a87da14b5b378221ac75c843e37de5ed128092c51f0",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-deepmind-4dfa65a68fc2",
+      "contentHash": "c761ca8addc41b4ca9f306bb8c4047ea096f1f803b585fc95da3ac2020750921",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-2f06278b24da",
+      "contentHash": "93d4a024e877374c93dc203860d4eebb1a8f89cefeec2d06cbbf4acf4040eda7",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+      "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of how people find information, don't crawl…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-4a374f4a2b00",
+      "contentHash": "d11884e1ccf0c8526fbbe9739a6b0bb3223a223c31f47e4729b0c5331c0110ef",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+      "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traffic by destination, but historically, there’s been no native…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-157aceb93688",
+      "contentHash": "273196d5f4e06c6ec432dace556d09b6fdea33614213d415a1148f9dfcb30ae3",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Optimizing token usage with semantic caching",
+      "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling expensive backend resources or driving…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-92c7f9dd202f",
+      "contentHash": "70130d7406c9a4dd98ef4749d56660e778fef8bc9eb7626655285a03efe501ff",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK), where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude A…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-d4916ec03617",
+      "contentHash": "2561ffd4101e130a0b09b70be0f82757cadd3104892e9e8d3ed8fbe8dd04fa4a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+      "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings three datasets into BigQuery — Places Insights, Roads Management Insights, and Str…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-aed9b19e9a40",
+      "contentHash": "bd328149a1094223b40c988d2262bdbbca16711e357736aee22c9c51d90274c9",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation workflow, generating candidates for downstream recommendation process…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "aws-2f12d25461cb",
+      "contentHash": "ca337ede482c943f931b5f46c85a98c04ec8cdacbc874793b78cdc8fdf257d62",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "publishedAt": "2026-12-15T16:39:10.000Z",
+      "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "aws-191d595a81ff",
+      "contentHash": "48bf685dd6a7706ffa7243a5e5d7de06e7df90569ae861c8e1d7a530cc93b17b",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "publishedAt": "2026-12-15T16:34:45.000Z",
+      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "aws-ce299fa2529b",
+      "contentHash": "259fea6cdb9f809dcd60049df74e35bdf4753353c026e59c434ae4efb317f5cf",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-15T16:32:34.000Z",
+      "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible actio…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "nvidia-27f721f3e73b",
+      "contentHash": "5542289ef93f69f1a525a8e11ded56c14e32b1f5691c9342caef0279b13698e2",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually... Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a la…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "github-3760bbb569bc",
+      "contentHash": "e2be3cd49f76d1808a4724838ca8a080f4511c9d001854f7eed4da32390a33ff",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "salesforce-0f3e5e34906d",
+      "contentHash": "8acc1489f81e789bbbd43744f9c73493d1f4532c71be3bf1c189e58acfc53945",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "What if the Agents You Need Were Already Built?",
+      "url": "https://www.salesforce.com/news/stories/video/prebuilt-ai-agents/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "hugging-face-b9c7e256c224",
+      "contentHash": "832144e3e7a41ea0e1c06bbd5136e29aa758f1a154db9dd7f625fdbfb7947b60",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "hugging-face-3c326b0daefc",
+      "contentHash": "f99662af4a207d6203af75a94d06915e1a1a834ef0d5d2178fd3b25e6a0c0635",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "databricks-7a663564a8f4",
+      "contentHash": "ee2548b05aeffeb47e767f13d0de824303867a57afe2cd5170126c6610b27e1c",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Building self-improving agents with Issue Detection powered by MLflow",
+      "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "summary": "Building self-improving agents starts with automating how you detect and learn from failures...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-2b3b7c585683",
+      "contentHash": "1d67668662ff021d54b35fccdd2952250a5b723d4d34bd1f6c440858a6b5daf1",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "From Lean to everyday QA: Formal methods for technical docs",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair a constraint solver with Gemini to catch subtle bugs in technical docs before t…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
     {
       "id": "databricks-0687c9d43be9",
       "contentHash": "8449165454d74d3a6400bb993e679aeb055f11d8ad76b3571bf348c6207ade81",
@@ -726,6 +1277,147 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-15T14:13:03.416Z"
+    },
+    {
+      "id": "google-deepmind-39a8938a0db6",
+      "contentHash": "30e18ba6732ad0a4624b5b25a7c96a55cc41a4a8b851511279fac411689f96d2",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "openai-1b83f694a806",
+      "contentHash": "e01ccdda64cd8db6e8bab401fb79a001cbb4ac9c3312fffd0ffee2e11970cb2d",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "openai-bf88e5b6d2b3",
+      "contentHash": "12358e826960d3ff22b6d0dfd679818f2d7cf30bbe0ccb1266286d83a3af7d94",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "amd-7cc52668712f",
+      "contentHash": "7d0bc34d54266a5d7cb7f6bf50e7685e706dfad75864ca59ea44fc496d061a2d",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "SimOpus Modeling Agentic LLM Inference Performance on AMD GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/simopus-modeling-agentic-llm-inference-performance-on-amd-gpus.html",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Explore how SimOpus uses AMD Instinct GPU measurements to model agentic LLM inference and compare latency and throughput on CPUs before hardware testi…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "oracle-e0f6c4e6efe8",
+      "contentHash": "8e65f6fb01a71e9b9c544b84d0782ef19a0ed487e787f2ee0385c9c58f0181ed",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-12-15. Accession: 0001193125-26-497485.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "hugging-face-e79ba15c90d7",
+      "contentHash": "f1edb06052293861391963c9d3436a6732a3aa2d2630ba098f1d2f00721580e5",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "hugging-face-b62fe994aec9",
+      "contentHash": "cb4df3d8628eb23f3d9277403cf3ae21c43656f7acf92ade65a9522776f877bd",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
       "id": "morgan-stanley-e08e9a1aa1c7",
@@ -1101,7 +1793,7 @@
     },
     {
       "id": "google-cloud-6cbc12845daa",
-      "contentHash": "b7886123b1127c0ea9b75fa340f82f647c49716eb1752dd86787b89699bdeb43",
+      "contentHash": "32b02995f1d987ad54a0e8fcda05c07aed48926715f8826091f8ab271cd60324",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1299,18 +1991,18 @@
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
     },
     {
-      "id": "openai-caf56e4a2669",
-      "contentHash": "919e39e6e01b791984d3bbd0ecc93f3545f958adb5bc943e3e073306d101f9ba",
+      "id": "openai-d49c5d63979b",
+      "contentHash": "9f8e8c749e128894f82ba20479437971e5efa68bd76b75254876948b58fe9da2",
       "firm": "OpenAI",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
       "series": "OpenAI News",
       "sourceId": "openai-news-rss",
       "contentType": "article",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -1339,18 +2031,18 @@
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
     },
     {
-      "id": "openai-d49c5d63979b",
-      "contentHash": "9f8e8c749e128894f82ba20479437971e5efa68bd76b75254876948b58fe9da2",
+      "id": "openai-caf56e4a2669",
+      "contentHash": "919e39e6e01b791984d3bbd0ecc93f3545f958adb5bc943e3e073306d101f9ba",
       "firm": "OpenAI",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
       "series": "OpenAI News",
       "sourceId": "openai-news-rss",
       "contentType": "article",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -1742,26 +2434,6 @@
       "firstSeenAt": "2026-12-11T09:19:10.038Z"
     },
     {
-      "id": "openai-d9cb285f698b",
-      "contentHash": "2ddbf4d033b30976b6d99999474c0e5cd8128083ae5b92b5ccaa561a21db6fb7",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-11T23:45:57.286Z"
-    },
-    {
       "id": "hugging-face-7a1f25e79bc1",
       "contentHash": "c89622647d62e33920eb9997a75a2ccebdca88a9b97959ccf1e9b9cbe3156479",
       "firm": "Hugging Face",
@@ -1794,6 +2466,26 @@
       "url": "https://huggingface.co/blog/hf-s3ream",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-11T23:45:57.286Z"
+    },
+    {
+      "id": "openai-d9cb285f698b",
+      "contentHash": "2ddbf4d033b30976b6d99999474c0e5cd8128083ae5b92b5ccaa561a21db6fb7",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -3396,27 +4088,6 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
-      "id": "amd-3e1866d8ba4b",
-      "contentHash": "7b7894819b62c21bdebebb8c001f7be55bd37d5fe8eec3a5880ff5fde3b0e6df",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Day 0 Qwen4 35B A3B on AMD Ryzen AI Max",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-qwen4-35b-a3b-on-amd-ryzen-ai-max.html",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Run Qwen4-35B-A3B on AMD Ryzen™ AI PCs with day-0 HIP EP support, fast speculative decoding, and optimized INT4 inference through FastFlow.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
       "id": "digital-realty-1441fea5e617",
       "contentHash": "a84d82f8391efadc05feecd57a1cfc297f13635acee96cd96f5cce3b23e26913",
       "firm": "Digital Realty",
@@ -3452,6 +4123,27 @@
       "summarySource": "sec_json",
       "aiLayers": [
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
+      "id": "amd-3e1866d8ba4b",
+      "contentHash": "7b7894819b62c21bdebebb8c001f7be55bd37d5fe8eec3a5880ff5fde3b0e6df",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Day 0 Qwen4 35B A3B on AMD Ryzen AI Max",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-qwen4-35b-a3b-on-amd-ryzen-ai-max.html",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Run Qwen4-35B-A3B on AMD Ryzen™ AI PCs with day-0 HIP EP support, fast speculative decoding, and optimized INT4 inference through FastFlow.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
@@ -10960,6 +11652,24 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-f675ab9ed9c9",
+      "contentHash": "6692a995aa8dc381db54bd72a736bfa118313137eda31e51524189e617dc60df",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "publishedAt": null,
+      "summary": "December 15, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
       "id": "google-d411e8017fcb",

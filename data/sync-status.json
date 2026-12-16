@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-15T14:13:03.430Z",
+  "generatedAt": "2026-12-16T02:29:17.693Z",
   "summary": {
-    "totalItems": 542,
-    "aiRelatedCount": 452,
+    "totalItems": 578,
+    "aiRelatedCount": 482,
     "byFirm": {
-      "Databricks": 37,
+      "Salesforce": 23,
+      "Morgan Stanley": 34,
+      "AWS": 55,
+      "Databricks": 39,
+      "Google DeepMind": 19,
+      "Hugging Face": 33,
+      "NVIDIA": 41,
+      "OpenAI": 38,
+      "Google Cloud": 59,
+      "GitHub": 17,
       "Equinix": 14,
       "Meta": 44,
-      "Morgan Stanley": 33,
-      "Hugging Face": 28,
-      "AWS": 49,
-      "OpenAI": 34,
-      "Salesforce": 21,
+      "AMD": 34,
+      "Oracle": 17,
       "Microsoft": 12,
-      "NVIDIA": 39,
       "Microsoft Azure": 13,
-      "Google Cloud": 52,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "AMD": 33,
-      "Oracle": 16,
-      "Google DeepMind": 16,
       "Micron Technology": 6,
-      "GitHub": 16,
       "Broadcom": 10,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -32,14 +32,14 @@
       "Vertiv": 6,
       "Intel": 2,
       "Blackstone": 11,
-      "Google": 15,
+      "Google": 16,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 134,
-      "Chip Development": 137,
-      "Compute": 211,
-      "Power": 29
+      "Datacenters": 142,
+      "Chip Development": 145,
+      "Compute": 231,
+      "Power": 30
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "ms-ideas-html",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 14
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "broadcom-ir-rss",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 40
     },
     {
       "id": "meta-engineering-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 40
+      "retainedCount": 47
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 26
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 7
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 21
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 27
+      "retainedCount": 29
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "salesforce-news-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 13
     },
     {
       "id": "palantir-blog-rss",
