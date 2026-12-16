@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-16T02:29:17.693Z",
+  "generatedAt": "2026-12-16T08:43:44.422Z",
   "summary": {
-    "totalItems": 578,
-    "aiRelatedCount": 482,
+    "totalItems": 581,
+    "aiRelatedCount": 484,
     "byFirm": {
+      "Meta": 46,
+      "Databricks": 40,
       "Salesforce": 23,
       "Morgan Stanley": 34,
       "AWS": 55,
-      "Databricks": 39,
       "Google DeepMind": 19,
       "Hugging Face": 33,
       "NVIDIA": 41,
@@ -15,9 +16,8 @@
       "Google Cloud": 59,
       "GitHub": 17,
       "Equinix": 14,
-      "Meta": 44,
-      "AMD": 34,
       "Oracle": 17,
+      "AMD": 34,
       "Microsoft": 12,
       "Microsoft Azure": 13,
       "J.P. Morgan": 9,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 142,
       "Chip Development": 145,
-      "Compute": 231,
+      "Compute": 232,
       "Power": 30
     }
   },
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 14
     },
     {
       "id": "meta-sec-edgar",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 29
+      "retainedCount": 30
     },
     {
       "id": "github-blog-rss",

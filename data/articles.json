@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-16T02:29:17.693Z",
+  "generatedAt": "2026-12-16T08:43:44.422Z",
   "summary": {
-    "totalItems": 578,
-    "aiRelatedCount": 482,
+    "totalItems": 581,
+    "aiRelatedCount": 484,
     "byFirm": {
+      "Meta": 46,
+      "Databricks": 40,
       "Salesforce": 23,
       "Morgan Stanley": 34,
       "AWS": 55,
-      "Databricks": 39,
       "Google DeepMind": 19,
       "Hugging Face": 33,
       "NVIDIA": 41,
@@ -15,9 +16,8 @@
       "Google Cloud": 59,
       "GitHub": 17,
       "Equinix": 14,
-      "Meta": 44,
-      "AMD": 34,
       "Oracle": 17,
+      "AMD": 34,
       "Microsoft": 12,
       "Microsoft Azure": 13,
       "J.P. Morgan": 9,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 142,
       "Chip Development": 145,
-      "Compute": 231,
+      "Compute": 232,
       "Power": 30
     }
   },
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 14
     },
     {
       "id": "meta-sec-edgar",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 29
+      "retainedCount": 30
     },
     {
       "id": "github-blog-rss",
@@ -669,6 +669,62 @@
     }
   ],
   "items": [
+    {
+      "id": "meta-f24a691f6648",
+      "contentHash": "e8386ac017ae0b54b2c0ee0f03dbe6ebf951cc5f43588fbb51f0a8e059b358fd",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "publishedAt": "2026-12-16T05:24:13.000Z",
+      "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T08:43:44.409Z"
+    },
+    {
+      "id": "meta-99fb1c8893e2",
+      "contentHash": "be83451679961b03d258619d5980bba66ff83dedc842d5b339cbb07eaf10b3f7",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "publishedAt": "2026-12-16T05:16:27.000Z",
+      "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T08:43:44.409Z"
+    },
+    {
+      "id": "databricks-5037c8ab52f1",
+      "contentHash": "6aaca9922a642bd43488251f554a42e4baec6b3fc0bf8328d5075eee869790f7",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Building Databricks’ cross-cloud billing and rating engine",
+      "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "summary": "Every Databricks customer expects one bill, even when their usage spans AWS, Azure,...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T08:43:44.409Z"
+    },
     {
       "id": "salesforce-da0e9860f17a",
       "contentHash": "eb40593742cdbb8cb75821deb19007105367bc42ba744a16c7f30df7926ff0b2",
@@ -945,7 +1001,7 @@
     },
     {
       "id": "google-cloud-157aceb93688",
-      "contentHash": "273196d5f4e06c6ec432dace556d09b6fdea33614213d415a1148f9dfcb30ae3",
+      "contentHash": "a78f3fac251fb779d4db035df681a939c52283e88b61fe9b06ab2a93bc36d2b9",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -967,7 +1023,7 @@
     },
     {
       "id": "google-cloud-92c7f9dd202f",
-      "contentHash": "70130d7406c9a4dd98ef4749d56660e778fef8bc9eb7626655285a03efe501ff",
+      "contentHash": "7048c294bd3581a21d912249b99f516e78d2237a4c0312731168eba9db0bad38",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -987,7 +1043,7 @@
     },
     {
       "id": "google-cloud-d4916ec03617",
-      "contentHash": "2561ffd4101e130a0b09b70be0f82757cadd3104892e9e8d3ed8fbe8dd04fa4a",
+      "contentHash": "e6f9267ca36af31b1333c4cef54b41f8f513c83f781c2a2219f1334b82cfe3ef",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1200,7 +1256,7 @@
     },
     {
       "id": "google-cloud-2b3b7c585683",
-      "contentHash": "1d67668662ff021d54b35fccdd2952250a5b723d4d34bd1f6c440858a6b5daf1",
+      "contentHash": "ecab2e51ffb43de30fc889715dab45809a9d002f89d86e5bf0ffab225f73c61f",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1339,27 +1395,6 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
-      "id": "amd-7cc52668712f",
-      "contentHash": "7d0bc34d54266a5d7cb7f6bf50e7685e706dfad75864ca59ea44fc496d061a2d",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "SimOpus Modeling Agentic LLM Inference Performance on AMD GPUs",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/simopus-modeling-agentic-llm-inference-performance-on-amd-gpus.html",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Explore how SimOpus uses AMD Instinct GPU measurements to model agentic LLM inference and compare latency and throughput on CPUs before hardware testi…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
       "id": "oracle-e0f6c4e6efe8",
       "contentHash": "8e65f6fb01a71e9b9c544b84d0782ef19a0ed487e787f2ee0385c9c58f0181ed",
       "firm": "Oracle",
@@ -1414,6 +1449,27 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "amd-7cc52668712f",
+      "contentHash": "7d0bc34d54266a5d7cb7f6bf50e7685e706dfad75864ca59ea44fc496d061a2d",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "SimOpus Modeling Agentic LLM Inference Performance on AMD GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/simopus-modeling-agentic-llm-inference-performance-on-amd-gpus.html",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Explore how SimOpus uses AMD Instinct GPU measurements to model agentic LLM inference and compare latency and throughput on CPUs before hardware testi…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
         "Compute"
       ],
       "isAiRelated": true,
@@ -1793,7 +1849,7 @@
     },
     {
       "id": "google-cloud-6cbc12845daa",
-      "contentHash": "32b02995f1d987ad54a0e8fcda05c07aed48926715f8826091f8ab271cd60324",
+      "contentHash": "eed3009e63cdfee7bd3359f15fd94d7a60aad6dcfbe213a0b7f428d7cd0d83db",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -4088,6 +4144,27 @@
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
     },
     {
+      "id": "amd-3e1866d8ba4b",
+      "contentHash": "7b7894819b62c21bdebebb8c001f7be55bd37d5fe8eec3a5880ff5fde3b0e6df",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Day 0 Qwen4 35B A3B on AMD Ryzen AI Max",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-qwen4-35b-a3b-on-amd-ryzen-ai-max.html",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Run Qwen4-35B-A3B on AMD Ryzen™ AI PCs with day-0 HIP EP support, fast speculative decoding, and optimized INT4 inference through FastFlow.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
       "id": "digital-realty-1441fea5e617",
       "contentHash": "a84d82f8391efadc05feecd57a1cfc297f13635acee96cd96f5cce3b23e26913",
       "firm": "Digital Realty",
@@ -4123,27 +4200,6 @@
       "summarySource": "sec_json",
       "aiLayers": [
         "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
-      "id": "amd-3e1866d8ba4b",
-      "contentHash": "7b7894819b62c21bdebebb8c001f7be55bd37d5fe8eec3a5880ff5fde3b0e6df",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Day 0 Qwen4 35B A3B on AMD Ryzen AI Max",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-qwen4-35b-a3b-on-amd-ryzen-ai-max.html",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Run Qwen4-35B-A3B on AMD Ryzen™ AI PCs with day-0 HIP EP support, fast speculative decoding, and optimized INT4 inference through FastFlow.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
