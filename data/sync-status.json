@@ -1,24 +1,25 @@
 {
-  "generatedAt": "2026-12-17T13:28:52.865Z",
+  "generatedAt": "2026-12-17T22:17:02.180Z",
   "summary": {
-    "totalItems": 621,
-    "aiRelatedCount": 517,
+    "totalItems": 654,
+    "aiRelatedCount": 548,
     "byFirm": {
+      "Google Cloud": 74,
+      "AWS": 64,
+      "Micron Technology": 10,
+      "Databricks": 49,
+      "Hugging Face": 39,
+      "NVIDIA": 49,
+      "OpenAI": 42,
+      "Arm": 3,
+      "Salesforce": 26,
       "Meta": 50,
-      "OpenAI": 41,
-      "Databricks": 43,
+      "AMD": 37,
       "Morgan Stanley": 35,
       "Microsoft Azure": 14,
-      "AWS": 58,
       "Google DeepMind": 21,
-      "Google Cloud": 68,
       "GitHub": 18,
-      "NVIDIA": 44,
-      "Micron Technology": 8,
-      "Salesforce": 25,
       "Equinix": 15,
-      "Hugging Face": 35,
-      "AMD": 36,
       "Oracle": 17,
       "Microsoft": 12,
       "J.P. Morgan": 9,
@@ -27,7 +28,6 @@
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
-      "Arm": 2,
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 153,
-      "Chip Development": 155,
-      "Compute": 249,
+      "Datacenters": 160,
+      "Chip Development": 168,
+      "Compute": 268,
       "Power": 30
     }
   },
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 22
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "broadcom-ir-rss",
@@ -311,10 +311,10 @@
       "url": "https://micron.gcs-web.com/rss/news-releases.xml",
       "officialPageUrl": "https://in.micron.com/about/blog",
       "status": "ok",
-      "itemCount": 8,
-      "filteredOut": 2,
+      "itemCount": 9,
+      "filteredOut": 1,
       "error": null,
-      "retainedCount": 0
+      "retainedCount": 1
     },
     {
       "id": "micron-blog-html",
@@ -337,8 +337,8 @@
       "url": "https://newsroom.arm.com/feed",
       "officialPageUrl": "https://newsroom.arm.com/",
       "status": "ok",
-      "itemCount": 1,
-      "filteredOut": 5,
+      "itemCount": 2,
+      "filteredOut": 4,
       "error": null,
       "retainedCount": 1
     },
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 43
+      "retainedCount": 49
     },
     {
       "id": "meta-engineering-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 56
+      "retainedCount": 62
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 29
+      "retainedCount": 30
     },
     {
       "id": "deepmind-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 27
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 33
+      "retainedCount": 39
     },
     {
       "id": "github-blog-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "palantir-blog-rss",
