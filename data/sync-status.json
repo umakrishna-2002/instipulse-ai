@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-17T00:23:09.319Z",
+  "generatedAt": "2026-12-17T13:28:52.865Z",
   "summary": {
-    "totalItems": 618,
-    "aiRelatedCount": 515,
+    "totalItems": 621,
+    "aiRelatedCount": 517,
     "byFirm": {
+      "Meta": 50,
+      "OpenAI": 41,
       "Databricks": 43,
       "Morgan Stanley": 35,
+      "Microsoft Azure": 14,
       "AWS": 58,
       "Google DeepMind": 21,
       "Google Cloud": 68,
@@ -13,14 +16,11 @@
       "NVIDIA": 44,
       "Micron Technology": 8,
       "Salesforce": 25,
-      "Meta": 49,
       "Equinix": 15,
       "Hugging Face": 35,
       "AMD": 36,
-      "OpenAI": 40,
       "Oracle": 17,
       "Microsoft": 12,
-      "Microsoft Azure": 13,
       "J.P. Morgan": 9,
       "BlackRock": 1,
       "Broadcom": 10,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 152,
-      "Chip Development": 154,
-      "Compute": 248,
+      "Datacenters": 153,
+      "Chip Development": 155,
+      "Compute": 249,
       "Power": 30
     }
   },
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "meta-newsroom-rss",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "google-cloud-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 28
+      "retainedCount": 29
     },
     {
       "id": "deepmind-blog-rss",

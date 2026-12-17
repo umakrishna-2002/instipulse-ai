@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-17T00:23:09.319Z",
+  "generatedAt": "2026-12-17T13:28:52.865Z",
   "summary": {
-    "totalItems": 618,
-    "aiRelatedCount": 515,
+    "totalItems": 621,
+    "aiRelatedCount": 517,
     "byFirm": {
+      "Meta": 50,
+      "OpenAI": 41,
       "Databricks": 43,
       "Morgan Stanley": 35,
+      "Microsoft Azure": 14,
       "AWS": 58,
       "Google DeepMind": 21,
       "Google Cloud": 68,
@@ -13,14 +16,11 @@
       "NVIDIA": 44,
       "Micron Technology": 8,
       "Salesforce": 25,
-      "Meta": 49,
       "Equinix": 15,
       "Hugging Face": 35,
       "AMD": 36,
-      "OpenAI": 40,
       "Oracle": 17,
       "Microsoft": 12,
-      "Microsoft Azure": 13,
       "J.P. Morgan": 9,
       "BlackRock": 1,
       "Broadcom": 10,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 152,
-      "Chip Development": 154,
-      "Compute": 248,
+      "Datacenters": 153,
+      "Chip Development": 155,
+      "Compute": 249,
       "Power": 30
     }
   },
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "meta-newsroom-rss",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 3
+      "retainedCount": 4
     },
     {
       "id": "google-cloud-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 28
+      "retainedCount": 29
     },
     {
       "id": "deepmind-blog-rss",
@@ -670,6 +670,44 @@
   ],
   "items": [
     {
+      "id": "meta-eebc5184a536",
+      "contentHash": "89d095cff2446a4511bf7bb49df36bd819400feab931c62a1aaf2bf183f46502",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "publishedAt": "2026-12-17T00:30:37.000Z",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T13:28:52.850Z"
+    },
+    {
+      "id": "openai-ebb5bacea9ad",
+      "contentHash": "6b132cec7bbe343e9fbf2b38adb9c15781a99e0ac7819d5005888860de2f432e",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:28:52.850Z"
+    },
+    {
       "id": "databricks-67eb2c76ac3c",
       "contentHash": "b274fffddf81f4fbad41c1f732bf24b49f790356bc51e351655b408638a60215",
       "firm": "Databricks",
@@ -708,6 +746,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "microsoft-azure-2d61104754a1",
+      "contentHash": "8d78acecfa6f1e2f073f627575e54745043aee67d4e2b7f8b8f950c6950d4d1a",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:28:52.850Z"
     },
     {
       "id": "aws-bddb1ae49503",
@@ -845,7 +904,7 @@
     },
     {
       "id": "google-cloud-27e386324c6e",
-      "contentHash": "2ff19e270edc73d1a6df1ea80597f462e0d902638ee9fa855317c528a9d3872a",
+      "contentHash": "f67ea4a562c19099dde732d4628e68520a3d7bb5a08e25f831c1564381e89446",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -887,7 +946,7 @@
     },
     {
       "id": "google-cloud-5e94292a13f2",
-      "contentHash": "22ce418190a4e462e4d377ea3c5fb28d2045ed068bdb4cf284a0e771759ce8d7",
+      "contentHash": "f7235bcdadb77127eb39857a4ec220706c23c4ea3a850d2a258aea49111c61ec",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1607,26 +1666,6 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
-      "id": "openai-998daf5663e4",
-      "contentHash": "32cefed1c82b3652cc941a87da14b5b378221ac75c843e37de5ed128092c51f0",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
       "id": "openai-63a6f2bb0023",
       "contentHash": "ce7c6ec8ea5e05259183b51abdfc2056d83bbf040fe9b44e73464f7dd962447c",
       "firm": "OpenAI",
@@ -1639,6 +1678,26 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "openai-998daf5663e4",
+      "contentHash": "32cefed1c82b3652cc941a87da14b5b378221ac75c843e37de5ed128092c51f0",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -1711,7 +1770,7 @@
     },
     {
       "id": "google-cloud-157aceb93688",
-      "contentHash": "92973fa15b1620cdd924500b6a5e8940160173a8c83320699ef83dd7f332b57d",
+      "contentHash": "4618d5374017e797ebe7442638e8a5c3a9142a3aa2da85d0041ce40464b5b42c",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2757,6 +2816,26 @@
       "firstSeenAt": "2026-12-15T02:12:26.877Z"
     },
     {
+      "id": "openai-95b956cb41be",
+      "contentHash": "bbf4af6a70091d35e1b454f5fa8c1f51f07182e3a2345b8ff64e47d4e17308bd",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-15T02:12:26.877Z"
+    },
+    {
       "id": "openai-d49c5d63979b",
       "contentHash": "9f8e8c749e128894f82ba20479437971e5efa68bd76b75254876948b58fe9da2",
       "firm": "OpenAI",
@@ -2789,26 +2868,6 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "publishedAt": "2026-12-14T00:00:00.000Z",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-15T02:12:26.877Z"
-    },
-    {
-      "id": "openai-95b956cb41be",
-      "contentHash": "bbf4af6a70091d35e1b454f5fa8c1f51f07182e3a2345b8ff64e47d4e17308bd",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
