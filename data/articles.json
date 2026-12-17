@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-16T17:26:01.652Z",
+  "generatedAt": "2026-12-17T00:23:09.319Z",
   "summary": {
-    "totalItems": 608,
-    "aiRelatedCount": 509,
+    "totalItems": 618,
+    "aiRelatedCount": 515,
     "byFirm": {
+      "Databricks": 43,
+      "Morgan Stanley": 35,
+      "AWS": 58,
+      "Google DeepMind": 21,
+      "Google Cloud": 68,
+      "GitHub": 18,
       "NVIDIA": 44,
-      "Google Cloud": 67,
-      "AWS": 56,
       "Micron Technology": 8,
       "Salesforce": 25,
-      "Google DeepMind": 20,
-      "Databricks": 42,
-      "Meta": 48,
+      "Meta": 49,
       "Equinix": 15,
       "Hugging Face": 35,
-      "AMD": 35,
+      "AMD": 36,
       "OpenAI": 40,
-      "Morgan Stanley": 34,
-      "GitHub": 17,
       "Oracle": 17,
       "Microsoft": 12,
       "Microsoft Azure": 13,
@@ -32,13 +32,13 @@
       "Vertiv": 6,
       "Intel": 2,
       "Blackstone": 11,
-      "Google": 16,
+      "Google": 17,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 151,
-      "Chip Development": 153,
-      "Compute": 245,
+      "Datacenters": 152,
+      "Chip Development": 154,
+      "Compute": 248,
       "Power": 30
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "ms-ideas-html",
@@ -272,7 +272,7 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 10,
       "filteredOut": 0,
       "error": null,
       "retainedCount": 16
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 43
     },
     {
       "id": "meta-engineering-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 55
+      "retainedCount": 56
     },
     {
       "id": "oracle-oci-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "huggingface-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 32
+      "retainedCount": 33
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "salesforce-news-rss",
@@ -670,6 +670,140 @@
   ],
   "items": [
     {
+      "id": "databricks-67eb2c76ac3c",
+      "contentHash": "b274fffddf81f4fbad41c1f732bf24b49f790356bc51e351655b408638a60215",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+      "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+      "publishedAt": "2026-12-16T22:28:20.000Z",
+      "summary": "The cost of a stale audienceIn many teams, engagement data reaches the lakehouse...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "morgan-stanley-3b0da82dabee",
+      "contentHash": "91b5ecb65d0b1ff037e30aedcbeb6a6709586edc23dbe8cdd19897d95994e641",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Where Companies Are Putting Their AI Dollars",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/81ba680d-f23b-4a8e-989d-6b56d91d87ee.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-16T21:30:00.000Z",
+      "summary": "Are companies spending enough on AI to justify the substantial investment? Our analysts Michelle Weaver and Sabrina Hao discuss who stands to benefit.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "aws-bddb1ae49503",
+      "contentHash": "6551783f273b761496ebed73eb865ea0a6439def44ea06e7807153fc0de190f1",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "google-deepmind-be0c1eb94b95",
+      "contentHash": "95862d53475f1003f8dbc00d8262794f5829acea8b8e363831a5c2ec02621bd8",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "aws-1b6ea2e1524c",
+      "contentHash": "9cbc55e9e6fb12cedef8f7c5c34f097deda353b45160565575aedec4b1ec694b",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "google-cloud-5f4f5be46912",
+      "contentHash": "1dcb1118565c5230def42fca3cc528a3d3b470d7635672f8e21a86c122e1d7f3",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Closing the loop from AI insights to action with one semantic model",
+      "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "summary": "Many enterprises are ready to move beyond having AI answer questions to actually helping run the business. Yet the hardest part is still unsolved: taking an insight from an AI agent and using it to safely change live business systems. If you ask an AI agent today why deliveries slipped in the Midwest or why refund volume spiked overnight, it’ll give you a c…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
+      "id": "github-b2776c7decfa",
+      "contentHash": "5ff579ffa45524d0e2e352d83fcca24361cb06f8c0fa468ca9c2afe2005170b1",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
       "id": "nvidia-3108aec37e10",
       "contentHash": "cee2df90d67ae0e870830fde9aa35313c6ded8cb6734b1514aee8ad7ce0e5d4b",
       "firm": "NVIDIA",
@@ -710,63 +844,22 @@
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
     },
     {
-      "id": "google-cloud-5e94292a13f2",
-      "contentHash": "4cfa0c05edc4e088e8229a0e30a6b821fd1be14b4a72946939ec338b7f6ce7cd",
+      "id": "google-cloud-27e386324c6e",
+      "contentHash": "2ff19e270edc73d1a6df1ea80597f462e0d902638ee9fa855317c528a9d3872a",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
-      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-      "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
       "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling o…",
+      "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database, Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud. Many teams also run self-managed Oracle Database 19c on Compute Engine virtual m…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T17:26:01.635Z"
-    },
-    {
-      "id": "google-cloud-72acd58ddfba",
-      "contentHash": "5b0f99f35525d716534f8ba696511f4e6074cd714f11c741a2eb3d2cf51b3f7e",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Which ADK runtime control to choose and when",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agen…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T17:26:01.635Z"
-    },
-    {
-      "id": "google-cloud-2d4b29d0f725",
-      "contentHash": "4a05d791b268a2be71d41f1ea8067697929f024b99cbc3be6aeab4d5fa1778ee",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "The best of Cyber Defense Summit 2026, now on demand",
-      "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly sh…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
@@ -793,18 +886,18 @@
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
     },
     {
-      "id": "google-cloud-27e386324c6e",
-      "contentHash": "210c892a7d91ee5d862b4641c80d4cf1a81a57dea2ad3042f5e452037cd57c9c",
+      "id": "google-cloud-5e94292a13f2",
+      "contentHash": "22ce418190a4e462e4d377ea3c5fb28d2045ed068bdb4cf284a0e771759ce8d7",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
-      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+      "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
       "publishedAt": "2026-12-16T17:00:00.000Z",
-      "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database, Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud. Many teams also run self-managed Oracle Database 19c on Compute Engine virtual m…",
+      "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling o…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
@@ -829,6 +922,47 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T17:26:01.635Z"
+    },
+    {
+      "id": "google-cloud-2d4b29d0f725",
+      "contentHash": "4a05d791b268a2be71d41f1ea8067697929f024b99cbc3be6aeab4d5fa1778ee",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "The best of Cyber Defense Summit 2026, now on demand",
+      "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly sh…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T17:26:01.635Z"
+    },
+    {
+      "id": "google-cloud-72acd58ddfba",
+      "contentHash": "5b0f99f35525d716534f8ba696511f4e6074cd714f11c741a2eb3d2cf51b3f7e",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Which ADK runtime control to choose and when",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agen…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
@@ -1128,6 +1262,24 @@
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
     },
     {
+      "id": "meta-e3a055e8e4b7",
+      "contentHash": "baa5178dfd6a48634b99a9c4c06c9d803689d70212c5643b3f4ac7b6e204346a",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Tell Your Story With New Muse Image and Video Features",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "publishedAt": "2026-12-16T10:00:38.000Z",
+      "summary": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The post Tell Your Story With New Muse Image and Video Features appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
+    },
+    {
       "id": "meta-f24a691f6648",
       "contentHash": "e8386ac017ae0b54b2c0ee0f03dbe6ebf951cc5f43588fbb51f0a8e059b358fd",
       "firm": "Meta",
@@ -1202,6 +1354,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
+    },
+    {
+      "id": "amd-2b47b7e22e41",
+      "contentHash": "fe014638053a845f808dd474a685e20facba2714407e50f532a3e4255d26f5f1",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "TokenSpeed sets the SOTA for GLM 5.3 Flash",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tokenspeed-sets-the-state-of-the-art-for-glm-5-3-flash.html",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "TokenSpeed uses Gluon kernels to reach 68,699 total tokens/s per GPU for GLM-5.3-Flash on AMD Instinct MI355X in the InferenceX AgentX benchmark.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
     },
     {
       "id": "openai-888f2f0fb599",
@@ -1495,26 +1667,6 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
-      "id": "google-cloud-92c7f9dd202f",
-      "contentHash": "a12c58878b08572d40598d1e223b2c32d1d8ca6fba388301a34814d1db80e6b8",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
-      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK), where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude A…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
       "id": "google-cloud-2f06278b24da",
       "contentHash": "93d4a024e877374c93dc203860d4eebb1a8f89cefeec2d06cbbf4acf4040eda7",
       "firm": "Google Cloud",
@@ -1531,6 +1683,70 @@
       "aiLayers": [
         "Datacenters",
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-4a374f4a2b00",
+      "contentHash": "d11884e1ccf0c8526fbbe9739a6b0bb3223a223c31f47e4729b0c5331c0110ef",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+      "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traffic by destination, but historically, there’s been no native…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-157aceb93688",
+      "contentHash": "92973fa15b1620cdd924500b6a5e8940160173a8c83320699ef83dd7f332b57d",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Optimizing token usage with semantic caching",
+      "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling expensive backend resources or driving…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "google-cloud-92c7f9dd202f",
+      "contentHash": "a12c58878b08572d40598d1e223b2c32d1d8ca6fba388301a34814d1db80e6b8",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK), where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude A…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
@@ -1569,50 +1785,6 @@
       "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
       "publishedAt": "2026-12-15T17:00:00.000Z",
       "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation workflow, generating candidates for downstream recommendation process…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
-      "id": "google-cloud-4a374f4a2b00",
-      "contentHash": "d11884e1ccf0c8526fbbe9739a6b0bb3223a223c31f47e4729b0c5331c0110ef",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
-      "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
-      "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traffic by destination, but historically, there’s been no native…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
-      "id": "google-cloud-157aceb93688",
-      "contentHash": "a78f3fac251fb779d4db035df681a939c52283e88b61fe9b06ab2a93bc36d2b9",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Optimizing token usage with semantic caching",
-      "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
-      "publishedAt": "2026-12-15T17:00:00.000Z",
-      "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling expensive backend resources or driving…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
@@ -12246,6 +12418,24 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-b91b78a49dc4",
+      "contentHash": "75c758e5a1e8e1b98c9720bfa5fd40ad21ed4a39f157d8e1148351bbcec30f04",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "publishedAt": null,
+      "summary": "December 16, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
     },
     {
       "id": "google-f675ab9ed9c9",

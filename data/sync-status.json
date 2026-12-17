@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-16T17:26:01.652Z",
+  "generatedAt": "2026-12-17T00:23:09.319Z",
   "summary": {
-    "totalItems": 608,
-    "aiRelatedCount": 509,
+    "totalItems": 618,
+    "aiRelatedCount": 515,
     "byFirm": {
+      "Databricks": 43,
+      "Morgan Stanley": 35,
+      "AWS": 58,
+      "Google DeepMind": 21,
+      "Google Cloud": 68,
+      "GitHub": 18,
       "NVIDIA": 44,
-      "Google Cloud": 67,
-      "AWS": 56,
       "Micron Technology": 8,
       "Salesforce": 25,
-      "Google DeepMind": 20,
-      "Databricks": 42,
-      "Meta": 48,
+      "Meta": 49,
       "Equinix": 15,
       "Hugging Face": 35,
-      "AMD": 35,
+      "AMD": 36,
       "OpenAI": 40,
-      "Morgan Stanley": 34,
-      "GitHub": 17,
       "Oracle": 17,
       "Microsoft": 12,
       "Microsoft Azure": 13,
@@ -32,13 +32,13 @@
       "Vertiv": 6,
       "Intel": 2,
       "Blackstone": 11,
-      "Google": 16,
+      "Google": 17,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 151,
-      "Chip Development": 153,
-      "Compute": 245,
+      "Datacenters": 152,
+      "Chip Development": 154,
+      "Compute": 248,
       "Power": 30
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "ms-ideas-html",
@@ -272,7 +272,7 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 9,
+      "itemCount": 10,
       "filteredOut": 0,
       "error": null,
       "retainedCount": 16
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 43
     },
     {
       "id": "meta-engineering-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 55
+      "retainedCount": 56
     },
     {
       "id": "oracle-oci-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "huggingface-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 32
+      "retainedCount": 33
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "salesforce-news-rss",
