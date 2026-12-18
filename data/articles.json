@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-18T13:02:03.881Z",
+  "generatedAt": "2026-12-18T22:13:26.839Z",
   "summary": {
-    "totalItems": 660,
-    "aiRelatedCount": 554,
+    "totalItems": 693,
+    "aiRelatedCount": 583,
     "byFirm": {
+      "Morgan Stanley": 37,
+      "Google Cloud": 84,
+      "Meta": 51,
+      "AWS": 67,
+      "Salesforce": 27,
+      "NVIDIA": 50,
+      "GitHub": 20,
+      "Databricks": 53,
+      "OpenAI": 46,
       "Arm": 3,
-      "Databricks": 51,
-      "Hugging Face": 40,
-      "Google Cloud": 74,
-      "GitHub": 19,
-      "Morgan Stanley": 36,
-      "AWS": 64,
+      "Hugging Face": 41,
+      "AMD": 40,
       "Micron Technology": 10,
-      "NVIDIA": 49,
       "Microsoft Azure": 15,
-      "OpenAI": 42,
-      "Salesforce": 26,
-      "Meta": 50,
-      "AMD": 37,
-      "Google DeepMind": 21,
+      "Google DeepMind": 22,
+      "Broadcom": 11,
       "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
       "J.P. Morgan": 9,
       "BlackRock": 1,
-      "Broadcom": 10,
       "Digital Realty": 8,
       "Constellation Energy": 3,
       "Marvell Technology": 6,
@@ -32,14 +32,14 @@
       "Vertiv": 6,
       "Intel": 2,
       "Blackstone": 11,
-      "Google": 17,
+      "Google": 20,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 162,
-      "Chip Development": 170,
-      "Compute": 273,
-      "Power": 30
+      "Datacenters": 173,
+      "Chip Development": 179,
+      "Compute": 290,
+      "Power": 31
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "ms-ideas-html",
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 23
     },
     {
       "id": "amd-ir-rss",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 20
     },
     {
       "id": "broadcom-ir-rss",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 10
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 2
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 8
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 49
+      "retainedCount": 52
     },
     {
       "id": "meta-engineering-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 62
+      "retainedCount": 72
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 30
+      "retainedCount": 34
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "huggingface-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 28
+      "retainedCount": 29
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 43
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "salesforce-news-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "palantir-blog-rss",
@@ -670,6 +670,393 @@
   ],
   "items": [
     {
+      "id": "morgan-stanley-bf44bbbd2c93",
+      "contentHash": "5ab8278c5a9319376804bde5fe75c8fcc8362fb831d1a46727ab80b3562ab576",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "How a Divided Washington Could Move Markets in 2027",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/16813a5f-74a3-46a7-8464-2a85ebeb6a8e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-18T21:30:00.000Z",
+      "summary": "From trade tensions with China to domestic debates over the cost of powering AI, Ariana Salvatore, Head of Public Policy Research, examines the impact of the midterms in the year to come.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-58f40d37108d",
+      "contentHash": "5f8a56444350ab2cfca9804ed3c249fd768f977c17b45ce9bc116ac8db9ab737",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+      "publishedAt": "2026-12-18T21:30:00.000Z",
+      "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-04f20fa3cf1b",
+      "contentHash": "9f0d38dabd2ad8a0c4a0acb7f75e3da2f01efa93cb74b6fdd778b14bcc47c0ec",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+      "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+      "publishedAt": "2026-12-18T20:30:00.000Z",
+      "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When software iterates in near-real time and agents execute busines…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "meta-4d10b3a1134e",
+      "contentHash": "06a7c6e32052d8c1ef7ed272b859395d9e1a37d06612c73baf30e55b41f5db9b",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "publishedAt": "2026-12-18T20:00:47.000Z",
+      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse,…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-e25becf3398e",
+      "contentHash": "3b84183766d00696ef704d0e8bbc964932b454b5a74f7b634316c89dc703de25",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
+      "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "summary": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without continuous evaluation, teams might not discover those errors until customers report…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "aws-0cb72794f244",
+      "contentHash": "3b0e9f8def61c5939a12d527bc04e732bf552ca8a8c6be5fcfcca1b12badbe88",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "salesforce-4fffe8ca311f",
+      "contentHash": "3817079ad55c50fb62fd7752ccd7ef4b8eae17d6ff8b698da28f40228f204557",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "Strong Opinions, Fast Iteration: What Squads That Ship Have in Common",
+      "url": "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads/",
+      "publishedAt": "2026-12-18T19:00:04.000Z",
+      "summary": "Salesforce recently pressure-tested its Rapid Iteration Squad (RIS) model, giving hundreds of teams a week to achieve what can often take months. One key learning: an active business stakeholder was what kept teams building, iterating, and shipping.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "aws-34d719c10a3d",
+      "contentHash": "f35928e46d4b9721d02d207aba9e142802ebae265cbeecf6b67c5502b787e73d",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "aws-b34ef4469ca4",
+      "contentHash": "0e8a526151b1b329a36c1b4f5c854da7fde7be70baf7e382e84b20c7a38a2fda",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "nvidia-d99ddb8cc53a",
+      "contentHash": "44031a665954fad62411e60f2aa752d7feb7504b7b1533b4e6656079ee6f17b3",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the sof…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-513eb914b1c5",
+      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "The year in Google Cloud - 2026",
+      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-b653190b94ab",
+      "contentHash": "9c0f6471a754e215356ad38d89d9fc3c37011d4e43cf5f1d74aed64d0d07b10f",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Interoperability and choice in the agentic era",
+      "url": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles. For state, local, education, and federal agencies bound by rigid procurement cycles, looming renewals bring rising costs, inflexible licensing, and the challenge of untangling deeply embedded legacy systems. Driving value in the agentic era requires more…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-5760bf8bec74",
+      "contentHash": "a02da3f15c822f263fbf80ade2923f5404940208a9d454f8d8f45b1bf3b4e22f",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work. The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML, its semantic modeling la…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-d1736fa87dfd",
+      "contentHash": "2bc02ac8926d64010447e1c3c6a823b7e3355e07b14d12fa51f9bbe1ba7415d6",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+      "publishedAt": "2026-12-18T16:30:00.000Z",
+      "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source Max…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "github-65637d544a6a",
+      "contentHash": "9716e66763e012b005ea03236603a8eb62cc93672f846a2c3249bfe8cfd9dd41",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "databricks-e02ed3d0768b",
+      "contentHash": "e58618e3c4da44f34dc4dfb28ceff07b957accff4239349c4ab7ddaf78ab2e71",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Using Lakebase to make Lakebase more reliable",
+      "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+      "publishedAt": "2026-12-18T14:21:30.000Z",
+      "summary": "Increasingly, code is written by factories of agents that run autonomously. When...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "openai-7b5c944f1770",
+      "contentHash": "31f515244bab92ef056bae43937f3c1e08c007c422848d562204bd72c4df6681",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "arm-221129363e36",
       "contentHash": "38c2d5ea9b2e123f78d00a9bf680bf78f69cadf5907834455abe8e450b6aa67e",
       "firm": "Arm",
@@ -688,6 +1075,46 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "openai-24daede89824",
+      "contentHash": "c0fc8732d8f04f79404955569ccc417890b7db7ba4214f2bc616a379e3d0a992",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "openai-b63f038d768a",
+      "contentHash": "92645482d439339a4325135c76d30e9e72896bad44abbd9a55bc9bad2266758f",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "databricks-ae747bd6f7dc",
@@ -731,6 +1158,26 @@
       "firstSeenAt": "2026-12-18T13:02:03.861Z"
     },
     {
+      "id": "databricks-8ffcb9e58176",
+      "contentHash": "cc6ecb81d2de14a29d7d24fc7443b4f37a738be7a06c6215dfe6ce35f29ddb57",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+      "publishedAt": "2026-12-18T03:17:27.000Z",
+      "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "google-cloud-d081614c579d",
       "contentHash": "a67d543b7343400dabbf36f38b3ea4d9ed801e40ebb9740b128a3678b5e921fe",
       "firm": "Google Cloud",
@@ -750,6 +1197,106 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "amd-c13ed8fad803",
+      "contentHash": "80561aba1243a54bcca0f7bf2459ea4ecfd2b99b7056a373c6b4eab65b332d01",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
+      "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "AMD is announcing support for DeepSeek V4.1 Flash 1214, giving builders and developers a way to run DeepSeek’s latest model locally on systems powered…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "amd-429a7b7bab07",
+      "contentHash": "614056d3b0a72735de9482abcd62f05794ae94f630884d7ba19abc84c2ad9bff",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "NexTron on AMD Instinct GPU",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/nextron-on-amd-instinct-gpu.html",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "NexTron brings up to 7.08x faster training on AMD Instinct™ GPUs versus Megatron, demonstrating how software can transform AI training performance.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "amd-11b693cdcc30",
+      "contentHash": "e90f6476098b73d5833fbe5ab8542e0452dbdaa48b6e6a0bd8c00da5dc34c517",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "FlashAttention Backward on AMD Instinct GPUs with TLX",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/flashattention-backward-on-amd-instinct-gpus-with-tlx.html",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "TLX FlashAttention backward kernels on AMD Instinct™ MI350X GPUs outperform HipKittens and match or beat AITER assembly across benchmark shapes.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "openai-07697016a854",
+      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "hugging-face-b955a27d7764",
+      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "github-fa2ff6a68094",
@@ -1129,6 +1676,46 @@
       "firstSeenAt": "2026-12-18T13:02:03.861Z"
     },
     {
+      "id": "openai-440619d60f8c",
+      "contentHash": "d9d9a4a265a16d0fd30391689df8188959c84af57e6648abde38d1563ba25b91",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "databricks-9fed31f257b6",
+      "contentHash": "0b5466d288d9e603635a48f986386f92c693354893b17ec04b639f49f81b6dad",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How Databricks runs 700+ software factories on Omnigent",
+      "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "A prompt gets a task done once. An automation gets that task done every time an event...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
       "id": "google-cloud-353d683a64e5",
       "contentHash": "4724d8606f584049a4d48615996c86fd9e850d3f9cdc183e30cc6be1409e80a7",
       "firm": "Google Cloud",
@@ -1207,46 +1794,6 @@
       "aiLayers": [
         "Datacenters",
         "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:17:02.164Z"
-    },
-    {
-      "id": "openai-440619d60f8c",
-      "contentHash": "d9d9a4a265a16d0fd30391689df8188959c84af57e6648abde38d1563ba25b91",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:17:02.164Z"
-    },
-    {
-      "id": "databricks-9fed31f257b6",
-      "contentHash": "0b5466d288d9e603635a48f986386f92c693354893b17ec04b639f49f81b6dad",
-      "firm": "Databricks",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Databricks Blog",
-      "sourceId": "databricks-blog-rss",
-      "contentType": "article",
-      "title": "How Databricks runs 700+ software factories on Omnigent",
-      "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "A prompt gets a task done once. An automation gets that task done every time an event...",
-      "summarySource": "rss",
-      "aiLayers": [
         "Compute"
       ],
       "isAiRelated": true,
@@ -1472,28 +2019,6 @@
       "firstSeenAt": "2026-12-17T13:28:52.850Z"
     },
     {
-      "id": "amd-dad991c6b08d",
-      "contentHash": "782278f8d3a3ef92c12d6aa312947e02052db83cb10210b38beef8c2a02246f2",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "AMD and Darkbloom: Local AI on AMD Ryzen™ AI Halo",
-      "url": "https://www.amd.com/en/blogs/2026/amd-and-darkbloom-local-ai-on-amd-ryzen-ai-halo.html",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "AMD and Darkbloom extend local AI capacity beyond the data center. See how AMD Ryzen™ AI Halo powers encrypted, verified inference.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development",
-        "Datacenters",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:17:02.164Z"
-    },
-    {
       "id": "openai-ebb5bacea9ad",
       "contentHash": "6b132cec7bbe343e9fbf2b38adb9c15781a99e0ac7819d5005888860de2f432e",
       "firm": "OpenAI",
@@ -1548,6 +2073,28 @@
       "summary": "",
       "summarySource": "rss",
       "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "amd-dad991c6b08d",
+      "contentHash": "782278f8d3a3ef92c12d6aa312947e02052db83cb10210b38beef8c2a02246f2",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "AMD and Darkbloom: Local AI on AMD Ryzen™ AI Halo",
+      "url": "https://www.amd.com/en/blogs/2026/amd-and-darkbloom-local-ai-on-amd-ryzen-ai-halo.html",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "AMD and Darkbloom extend local AI capacity beyond the data center. See how AMD Ryzen™ AI Halo powers encrypted, verified inference.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development",
+        "Datacenters",
         "Compute"
       ],
       "isAiRelated": true,
@@ -2010,6 +2557,26 @@
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
     },
     {
+      "id": "broadcom-20a551c3994e",
+      "contentHash": "ee39b838a11d92ed8bad43844a19f8662418afdbc2eeb9eacc9212979ba1171b",
+      "firm": "Broadcom",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Broadcom AI Infrastructure News",
+      "sourceId": "broadcom-ir-rss",
+      "contentType": "press",
+      "title": "Broadcom’s TrueSource Brings Continuous Security to the Open Source Data Engines Enterprises Run in Production",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcoms-truesource-brings-continuous-security-open-source-data",
+      "publishedAt": "2026-12-16T14:00:38.000Z",
+      "summary": "New capabilities in TrueSource Data Services help teams find, prioritize, and patch vulnerabilities across their open source data engines, starting from hardened, Broadcom-supported distributions PALO ALTO, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "databricks-c2c202e34b83",
       "contentHash": "f19ec5418dfa14e8a596c9c9314e4c4a1a1411212e73b14bfb6a7e01508e1bdb",
       "firm": "Databricks",
@@ -2261,26 +2828,6 @@
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
     },
     {
-      "id": "amd-2b47b7e22e41",
-      "contentHash": "fe014638053a845f808dd474a685e20facba2714407e50f532a3e4255d26f5f1",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "TokenSpeed sets the SOTA for GLM 5.3 Flash",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tokenspeed-sets-the-state-of-the-art-for-glm-5-3-flash.html",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "TokenSpeed uses Gluon kernels to reach 68,699 total tokens/s per GPU for GLM-5.3-Flash on AMD Instinct MI355X in the InferenceX AgentX benchmark.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T00:23:09.297Z"
-    },
-    {
       "id": "openai-888f2f0fb599",
       "contentHash": "f7197bd551df53da2f2677753b579be9c9cc5860fc9ad162d863a64e5346f528",
       "firm": "OpenAI",
@@ -2339,6 +2886,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
+    },
+    {
+      "id": "amd-2b47b7e22e41",
+      "contentHash": "fe014638053a845f808dd474a685e20facba2714407e50f532a3e4255d26f5f1",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "TokenSpeed sets the SOTA for GLM 5.3 Flash",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tokenspeed-sets-the-state-of-the-art-for-glm-5-3-flash.html",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "TokenSpeed uses Gluon kernels to reach 68,699 total tokens/s per GPU for GLM-5.3-Flash on AMD Instinct MI355X in the InferenceX AgentX benchmark.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T00:23:09.297Z"
     },
     {
       "id": "salesforce-da0e9860f17a",
@@ -2512,26 +3079,6 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
-      "id": "openai-63a6f2bb0023",
-      "contentHash": "ce7c6ec8ea5e05259183b51abdfc2056d83bbf040fe9b44e73464f7dd962447c",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
       "id": "openai-998daf5663e4",
       "contentHash": "32cefed1c82b3652cc941a87da14b5b378221ac75c843e37de5ed128092c51f0",
       "firm": "OpenAI",
@@ -2544,6 +3091,26 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "openai-63a6f2bb0023",
+      "contentHash": "ce7c6ec8ea5e05259183b51abdfc2056d83bbf040fe9b44e73464f7dd962447c",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -2754,26 +3321,6 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
-      "id": "nvidia-27f721f3e73b",
-      "contentHash": "5542289ef93f69f1a525a8e11ded56c14e32b1f5691c9342caef0279b13698e2",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually... Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a la…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
       "id": "github-3760bbb569bc",
       "contentHash": "e2be3cd49f76d1808a4724838ca8a080f4511c9d001854f7eed4da32390a33ff",
       "firm": "GitHub",
@@ -2807,6 +3354,26 @@
       "summarySource": "rss",
       "aiLayers": [],
       "isAiRelated": false,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "nvidia-27f721f3e73b",
+      "contentHash": "5542289ef93f69f1a525a8e11ded56c14e32b1f5691c9342caef0279b13698e2",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually... Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a la…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
@@ -3884,29 +4451,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-11T23:45:57.286Z"
-    },
-    {
-      "id": "google-cloud-ed59c6981b2d",
-      "contentHash": "4072c6f27c51e334cb9e5cdc3693c6414720eb8b6710f2c614a17907d411457f",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute",
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "google-cloud-8d85dc34e46c",
@@ -5696,26 +6240,6 @@
       "firstSeenAt": "2026-12-10T07:44:37.010Z"
     },
     {
-      "id": "amd-8e3958ab2043",
-      "contentHash": "fbfc97dff8ecdb177eec294b57d7a3c5370183e3c198a5ce87ddd95714782b57",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Generative AI Gets Up To 84% Faster on AMD Radeon™ AI PRO R9700 and ComfyUI",
-      "url": "https://www.amd.com/en/blogs/2026/generative-ai-comfyui-84-faster-radeon-ai-pro-r9700.html",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "Generate video up to 84% faster, images up to 66% faster, and music up to 54% faster on the AMD Radeon™ AI PRO R9700 with the latest ComfyUI versus 0.…",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-09T21:23:36.842Z"
-    },
-    {
       "id": "digital-realty-1441fea5e617",
       "contentHash": "a84d82f8391efadc05feecd57a1cfc297f13635acee96cd96f5cce3b23e26913",
       "firm": "Digital Realty",
@@ -5751,6 +6275,26 @@
       "summarySource": "sec_json",
       "aiLayers": [
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
+      "id": "amd-8e3958ab2043",
+      "contentHash": "fbfc97dff8ecdb177eec294b57d7a3c5370183e3c198a5ce87ddd95714782b57",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Generative AI Gets Up To 84% Faster on AMD Radeon™ AI PRO R9700 and ComfyUI",
+      "url": "https://www.amd.com/en/blogs/2026/generative-ai-comfyui-84-faster-radeon-ai-pro-r9700.html",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Generate video up to 84% faster, images up to 66% faster, and music up to 54% faster on the AMD Radeon™ AI PRO R9700 with the latest ComfyUI versus 0.…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
@@ -6349,6 +6893,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
+    },
+    {
+      "id": "google-deepmind-b5d357114136",
+      "contentHash": "8ac9d76ee5ed6fa80578dab6405d54e43234ad33308f8e0ebe6869237eb77ec8",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "marvell-technology-782a49a4da66",
@@ -13260,6 +13824,100 @@
       "aiLayers": [],
       "isAiRelated": false,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-4b6bbb411fb4",
+      "contentHash": "a1b81649278ac83e1f6b1b293b9d880354d3155ed2520dd35f32711a603c5047",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "publishedAt": null,
+      "summary": "December 18, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-ae930cd220ff",
+      "contentHash": "4dc107e87686b9b04af8f8887661f3fc095270a18fb417a4ee14a7dbc712ea59",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "publishedAt": null,
+      "summary": "December 18, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-5e2fe67b567c",
+      "contentHash": "52f9fafe9701b70613c68c77ae6335c12dd7e6b24d39769b1442f8343982c8c5",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "publishedAt": null,
+      "summary": "December 18, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-1de2ffb09a80",
+      "contentHash": "e75c2b2234885cf61c99b32676957b0ba7f73371b187d3c3d2fc0a07baae4fc5",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "publishedAt": null,
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-091e91baa821",
+      "contentHash": "8efcabb467db0a23258043111d1b0c863e7f0be55cc5ba8892ce3da0093de984",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "publishedAt": null,
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "google-b91b78a49dc4",
