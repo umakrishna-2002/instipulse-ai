@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-17T22:17:02.180Z",
+  "generatedAt": "2026-12-18T13:02:03.881Z",
   "summary": {
-    "totalItems": 654,
-    "aiRelatedCount": 548,
+    "totalItems": 660,
+    "aiRelatedCount": 554,
     "byFirm": {
+      "Arm": 3,
+      "Databricks": 51,
+      "Hugging Face": 40,
       "Google Cloud": 74,
+      "GitHub": 19,
+      "Morgan Stanley": 36,
       "AWS": 64,
       "Micron Technology": 10,
-      "Databricks": 49,
-      "Hugging Face": 39,
       "NVIDIA": 49,
+      "Microsoft Azure": 15,
       "OpenAI": 42,
-      "Arm": 3,
       "Salesforce": 26,
       "Meta": 50,
       "AMD": 37,
-      "Morgan Stanley": 35,
-      "Microsoft Azure": 14,
       "Google DeepMind": 21,
-      "GitHub": 18,
       "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 160,
-      "Chip Development": 168,
-      "Compute": 268,
+      "Datacenters": 162,
+      "Chip Development": 170,
+      "Compute": 273,
       "Power": 30
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "ms-ideas-html",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "google-cloud-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 27
+      "retainedCount": 28
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 39
+      "retainedCount": 41
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "salesforce-news-rss",
@@ -670,6 +670,67 @@
   ],
   "items": [
     {
+      "id": "arm-221129363e36",
+      "contentHash": "38c2d5ea9b2e123f78d00a9bf680bf78f69cadf5907834455abe8e450b6aa67e",
+      "firm": "Arm",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Arm Newsroom",
+      "sourceId": "arm-newsroom-rss",
+      "contentType": "article",
+      "title": "Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem",
+      "url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
+      "publishedAt": "2026-12-18T09:30:00.000Z",
+      "summary": "Supported by growing adoption across silicon vendors, device manufacturers, and developers, the CPU and GPU technologies in CSS for Mobile 2 CPU are enabling faster on-device AI and more immersive mobile gaming experiences. The post Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem appeared first on Arm Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "databricks-ae747bd6f7dc",
+      "contentHash": "c1ac97fbf7477ca4936e36456360663742f750de2afe5bba8582c10b31fe42fb",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+      "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+      "publishedAt": "2026-12-18T05:30:30.000Z",
+      "summary": "We're excited to announce the general availability of Search Optimization. It speeds...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:02:03.861Z"
+    },
+    {
+      "id": "hugging-face-b2136eeebd38",
+      "contentHash": "2bfc72bcaf8fdae30c20eb8e9a1ab47d9d2f19e17b0e43089dcf4c80183c9dd3",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:02:03.861Z"
+    },
+    {
       "id": "google-cloud-d081614c579d",
       "contentHash": "a67d543b7343400dabbf36f38b3ea4d9ed801e40ebb9740b128a3678b5e921fe",
       "firm": "Google Cloud",
@@ -689,6 +750,65 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "github-fa2ff6a68094",
+      "contentHash": "164d33714fc1c36ed408fe0d486db1d98bfc8643f871f6c4957b62b9d104733b",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:02:03.861Z"
+    },
+    {
+      "id": "morgan-stanley-621bbcc5428e",
+      "contentHash": "a7670d723a5f64859fdcd4b27325daafb541e1b277fc0024ac731349f0cf0fb1",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "The CEO Agenda for 2027",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/578536f5-db41-4e43-a39a-533e5b12c563.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-17T23:30:00.000Z",
+      "summary": "Description: Morgan Stanley's Co-Heads of Investment Banking, Mo Assomull and Eli Gross, sit down with Global Head of Fixed Income Research Andrew Sheets to discuss what is top of mind for CEOs and boards, including AI strategy, the cost of capital and the risks of standing still.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:02:03.861Z"
+    },
+    {
+      "id": "databricks-f45f60da6a96",
+      "contentHash": "e2a5d85bb17e27d384a733555cf46e1ef51b2a57917ad94f1ad8118bbdf0564b",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+      "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+      "publishedAt": "2026-12-17T22:04:44.000Z",
+      "summary": "In Lakebase Postgres, high availability starts in storage. Every commit is written...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:02:03.861Z"
     },
     {
       "id": "aws-c2df68ac6b23",
@@ -987,6 +1107,28 @@
       "firstSeenAt": "2026-12-17T22:17:02.164Z"
     },
     {
+      "id": "microsoft-azure-316c53a6b12e",
+      "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T13:02:03.861Z"
+    },
+    {
       "id": "google-cloud-353d683a64e5",
       "contentHash": "4724d8606f584049a4d48615996c86fd9e850d3f9cdc183e30cc6be1409e80a7",
       "firm": "Google Cloud",
@@ -1009,7 +1151,7 @@
     },
     {
       "id": "google-cloud-04eb12ba43dd",
-      "contentHash": "65491029c81301731e7037f943ef426e47c87159900f5911519218be7826f55d",
+      "contentHash": "85e4093416b7d56c820a7ac1b10af2bebc721cbc82b6c382c6fdc5fe6c8c9545",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1030,7 +1172,7 @@
     },
     {
       "id": "google-cloud-712d9ba6651b",
-      "contentHash": "a9f6f37d3621b5984415869e87befe6b8862c1a47634d07a3913d4fbcef92c3f",
+      "contentHash": "b81038e817a4eb4fd37600b7c7900dd2e1ca3420b8ccd6cb52abbfeef7ed78c1",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1629,7 +1771,7 @@
     },
     {
       "id": "google-cloud-5e94292a13f2",
-      "contentHash": "18114ff7a6795be11f1d4dab487f9a4dd1b54f2979d2893c8077629dc3a58125",
+      "contentHash": "b317aaccf1de8e13417832d637dcb575a21122a23f0281eb5da165bf50342fcf",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -9765,26 +9907,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "arm-221129363e36",
-      "contentHash": "38c2d5ea9b2e123f78d00a9bf680bf78f69cadf5907834455abe8e450b6aa67e",
-      "firm": "Arm",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Arm Newsroom",
-      "sourceId": "arm-newsroom-rss",
-      "contentType": "article",
-      "title": "Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem",
-      "url": "https://newsroom.arm.com/blog/arm-css-for-mobile-2-smartphones-mobile-gaming",
-      "publishedAt": "2026-11-30T09:30:00.000Z",
-      "summary": "Supported by growing adoption across silicon vendors, device manufacturers, and developers, the CPU and GPU technologies in CSS for Mobile 2 CPU are enabling faster on-device AI and more immersive mobile gaming experiences. The post Arm CSS for Mobile 2 delivers advanced AI-powered mobile experiences across the ecosystem appeared first on Arm Newsroom.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"

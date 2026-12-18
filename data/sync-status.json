@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-17T22:17:02.180Z",
+  "generatedAt": "2026-12-18T13:02:03.881Z",
   "summary": {
-    "totalItems": 654,
-    "aiRelatedCount": 548,
+    "totalItems": 660,
+    "aiRelatedCount": 554,
     "byFirm": {
+      "Arm": 3,
+      "Databricks": 51,
+      "Hugging Face": 40,
       "Google Cloud": 74,
+      "GitHub": 19,
+      "Morgan Stanley": 36,
       "AWS": 64,
       "Micron Technology": 10,
-      "Databricks": 49,
-      "Hugging Face": 39,
       "NVIDIA": 49,
+      "Microsoft Azure": 15,
       "OpenAI": 42,
-      "Arm": 3,
       "Salesforce": 26,
       "Meta": 50,
       "AMD": 37,
-      "Morgan Stanley": 35,
-      "Microsoft Azure": 14,
       "Google DeepMind": 21,
-      "GitHub": 18,
       "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 160,
-      "Chip Development": 168,
-      "Compute": 268,
+      "Datacenters": 162,
+      "Chip Development": 170,
+      "Compute": 273,
       "Power": 30
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "ms-ideas-html",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 4
+      "retainedCount": 5
     },
     {
       "id": "google-cloud-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 27
+      "retainedCount": 28
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 39
+      "retainedCount": 41
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "salesforce-news-rss",
