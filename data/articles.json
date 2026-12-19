@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:32:25.494Z",
+  "generatedAt": "2026-12-19T21:30:58.184Z",
   "summary": {
     "totalItems": 697,
     "aiRelatedCount": 587,
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "empty",
+      "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "error": "HTTP 403 Forbidden",
       "retainedCount": 0
     },
     {
@@ -427,11 +427,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 28
+      "error": null,
+      "retainedCount": 18
     },
     {
       "id": "meta-sec-edgar",
@@ -505,11 +505,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001341439.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 5
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "equinix-blog-rss",
@@ -694,7 +694,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "dbcd9947e8811a15b3ca6326848671cc5e8fde0fa7a7d0009839079a117a7e19",
+      "contentHash": "aee11252887f952491adcfae67ab1782dd2d995cb95ff4dc001462c5d3907df6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -3658,6 +3658,26 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
+      "id": "oracle-e0f6c4e6efe8",
+      "contentHash": "8e65f6fb01a71e9b9c544b84d0782ef19a0ed487e787f2ee0385c9c58f0181ed",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-12-15. Accession: 0001193125-26-497485.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
       "id": "hugging-face-e79ba15c90d7",
       "contentHash": "f1edb06052293861391963c9d3436a6732a3aa2d2630ba098f1d2f00721580e5",
       "firm": "Hugging Face",
@@ -3693,26 +3713,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
-      "id": "oracle-e0f6c4e6efe8",
-      "contentHash": "8e65f6fb01a71e9b9c544b84d0782ef19a0ed487e787f2ee0385c9c58f0181ed",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-12-15. Accession: 0001193125-26-497485.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
@@ -13058,6 +13058,26 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
+      "id": "oracle-d6b2d0a031a6",
+      "contentHash": "07c0fc7b5fec36ca6b465022fcfc4db350016436406fd7400d721288fc21dd11",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-10-28. Accession: 0001193125-26-435853.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
+    },
+    {
       "id": "vertiv-e03a8516977e",
       "contentHash": "4e2d9a2b77fbfbccbd6f321c9aedac883c27399d25ec024d2428143ba00aab06",
       "firm": "Vertiv",
@@ -13098,26 +13118,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "oracle-d6b2d0a031a6",
-      "contentHash": "07c0fc7b5fec36ca6b465022fcfc4db350016436406fd7400d721288fc21dd11",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
-      "publishedAt": "2026-10-28T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-10-28. Accession: 0001193125-26-435853.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "micron-technology-d0f309d097fe",

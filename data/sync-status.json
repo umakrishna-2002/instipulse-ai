@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:32:25.494Z",
+  "generatedAt": "2026-12-19T21:30:58.184Z",
   "summary": {
     "totalItems": 697,
     "aiRelatedCount": 587,
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "empty",
+      "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "error": "HTTP 403 Forbidden",
       "retainedCount": 0
     },
     {
@@ -427,11 +427,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 28
+      "error": null,
+      "retainedCount": 18
     },
     {
       "id": "meta-sec-edgar",
@@ -505,11 +505,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001341439.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 5
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "equinix-blog-rss",
