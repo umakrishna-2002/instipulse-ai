@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18T22:13:26.839Z",
+  "generatedAt": "2026-12-19T12:32:25.494Z",
   "summary": {
-    "totalItems": 693,
-    "aiRelatedCount": 583,
+    "totalItems": 697,
+    "aiRelatedCount": 587,
     "byFirm": {
       "Morgan Stanley": 37,
       "Google Cloud": 84,
       "Meta": 51,
       "AWS": 67,
       "Salesforce": 27,
+      "Microsoft Azure": 16,
       "NVIDIA": 50,
       "GitHub": 20,
       "Databricks": 53,
-      "OpenAI": 46,
+      "OpenAI": 49,
       "Arm": 3,
       "Hugging Face": 41,
       "AMD": 40,
       "Micron Technology": 10,
-      "Microsoft Azure": 15,
       "Google DeepMind": 22,
       "Broadcom": 11,
       "Equinix": 15,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 173,
-      "Chip Development": 179,
-      "Compute": 290,
+      "Datacenters": 174,
+      "Chip Development": 180,
+      "Compute": 293,
       "Power": 31
     }
   },
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -427,11 +427,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 18
+      "error": "fetch failed",
+      "retainedCount": 28
     },
     {
       "id": "meta-sec-edgar",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "google-cloud-rss",
@@ -505,11 +505,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001341439.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "fetch failed",
+      "retainedCount": 5
     },
     {
       "id": "equinix-blog-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 37
     },
     {
       "id": "deepmind-blog-rss",

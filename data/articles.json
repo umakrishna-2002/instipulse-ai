@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18T22:13:26.839Z",
+  "generatedAt": "2026-12-19T12:32:25.494Z",
   "summary": {
-    "totalItems": 693,
-    "aiRelatedCount": 583,
+    "totalItems": 697,
+    "aiRelatedCount": 587,
     "byFirm": {
       "Morgan Stanley": 37,
       "Google Cloud": 84,
       "Meta": 51,
       "AWS": 67,
       "Salesforce": 27,
+      "Microsoft Azure": 16,
       "NVIDIA": 50,
       "GitHub": 20,
       "Databricks": 53,
-      "OpenAI": 46,
+      "OpenAI": 49,
       "Arm": 3,
       "Hugging Face": 41,
       "AMD": 40,
       "Micron Technology": 10,
-      "Microsoft Azure": 15,
       "Google DeepMind": 22,
       "Broadcom": 11,
       "Equinix": 15,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 173,
-      "Chip Development": 179,
-      "Compute": 290,
+      "Datacenters": 174,
+      "Chip Development": 180,
+      "Compute": 293,
       "Power": 31
     }
   },
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -427,11 +427,11 @@
       "type": "rss",
       "url": "https://about.fb.com/news/feed/",
       "officialPageUrl": "https://about.fb.com/news/",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 18
+      "error": "fetch failed",
+      "retainedCount": 28
     },
     {
       "id": "meta-sec-edgar",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "google-cloud-rss",
@@ -505,11 +505,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001341439.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001341439",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "fetch failed",
+      "retainedCount": 5
     },
     {
       "id": "equinix-blog-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 34
+      "retainedCount": 37
     },
     {
       "id": "deepmind-blog-rss",
@@ -694,7 +694,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "5f8a56444350ab2cfca9804ed3c249fd768f977c17b45ce9bc116ac8db9ab737",
+      "contentHash": "dbcd9947e8811a15b3ca6326848671cc5e8fde0fa7a7d0009839079a117a7e19",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -849,6 +849,26 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "microsoft-azure-351c5754b2c1",
+      "contentHash": "b9755b85b6d6efb6c2f03dff923a639316735988bc2c2f440a45fb36afd975af",
+      "firm": "Microsoft Azure",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Microsoft Azure Blog",
+      "sourceId": "azure-blog-rss",
+      "contentType": "article",
+      "title": "Strengthening security through modernization",
+      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "publishedAt": "2026-12-18T17:00:25.000Z",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:32:25.477Z"
+    },
+    {
       "id": "nvidia-d99ddb8cc53a",
       "contentHash": "44031a665954fad62411e60f2aa752d7feb7504b7b1533b4e6656079ee6f17b3",
       "firm": "NVIDIA",
@@ -863,28 +883,6 @@
       "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the sof…",
       "summarySource": "rss",
       "aiLayers": [
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
-      "id": "google-cloud-513eb914b1c5",
-      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "The year in Google Cloud - 2026",
-      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
         "Chip Development",
         "Compute"
       ],
@@ -977,8 +975,30 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "google-cloud-513eb914b1c5",
+      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "The year in Google Cloud - 2026",
+      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "google-cloud-d1736fa87dfd",
-      "contentHash": "2bc02ac8926d64010447e1c3c6a823b7e3355e07b14d12fa51f9bbe1ba7415d6",
+      "contentHash": "01fbe2b32793fe2c20f2dc2e5725bb27c7c04315e43cd589b3e61b57fbae08ad",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -988,7 +1008,7 @@
       "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
       "publishedAt": "2026-12-18T16:30:00.000Z",
-      "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source Max…",
+      "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText, custom Pallas kernels, Cloud Pathways, and Google Kubernetes Engine. Starting befo…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
@@ -1259,6 +1279,46 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "openai-2599a9ab0a9c",
+      "contentHash": "e81c1a9ddb1293082f3768071a7415a66519619186e582cbe2b06f3f303615fb",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:32:25.477Z"
+    },
+    {
+      "id": "openai-408859b3f040",
+      "contentHash": "e7b02bf361eaee3a07e8c4720fe9df7a938eefec0a0309cf4b3901cf02cbd1e6",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:32:25.477Z"
+    },
+    {
       "id": "openai-07697016a854",
       "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
       "firm": "OpenAI",
@@ -1277,6 +1337,27 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "openai-d7fded26de8a",
+      "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute",
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:32:25.477Z"
     },
     {
       "id": "hugging-face-b955a27d7764",
@@ -3577,26 +3658,6 @@
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
     },
     {
-      "id": "oracle-e0f6c4e6efe8",
-      "contentHash": "8e65f6fb01a71e9b9c544b84d0782ef19a0ed487e787f2ee0385c9c58f0181ed",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-12-15. Accession: 0001193125-26-497485.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T02:29:17.679Z"
-    },
-    {
       "id": "hugging-face-e79ba15c90d7",
       "contentHash": "f1edb06052293861391963c9d3436a6732a3aa2d2630ba098f1d2f00721580e5",
       "firm": "Hugging Face",
@@ -3632,6 +3693,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T02:29:17.679Z"
+    },
+    {
+      "id": "oracle-e0f6c4e6efe8",
+      "contentHash": "8e65f6fb01a71e9b9c544b84d0782ef19a0ed487e787f2ee0385c9c58f0181ed",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 10-Q — 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (10-Q) filed by Oracle Corporation on 2026-12-15. Accession: 0001193125-26-497485.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-16T02:29:17.679Z"
@@ -12977,26 +13058,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "oracle-d6b2d0a031a6",
-      "contentHash": "07c0fc7b5fec36ca6b465022fcfc4db350016436406fd7400d721288fc21dd11",
-      "firm": "Oracle",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (ORCL 8-K)",
-      "sourceId": "oracle-sec-edgar",
-      "contentType": "filing",
-      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
-      "publishedAt": "2026-10-28T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-10-28. Accession: 0001193125-26-435853.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T07:03:02.007Z"
-    },
-    {
       "id": "vertiv-e03a8516977e",
       "contentHash": "4e2d9a2b77fbfbccbd6f321c9aedac883c27399d25ec024d2428143ba00aab06",
       "firm": "Vertiv",
@@ -13037,6 +13098,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "oracle-d6b2d0a031a6",
+      "contentHash": "07c0fc7b5fec36ca6b465022fcfc4db350016436406fd7400d721288fc21dd11",
+      "firm": "Oracle",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (ORCL 8-K)",
+      "sourceId": "oracle-sec-edgar",
+      "contentType": "filing",
+      "title": "Oracle Corporation (ORCL) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Oracle Corporation on 2026-10-28. Accession: 0001193125-26-435853.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T07:03:02.007Z"
     },
     {
       "id": "micron-technology-d0f309d097fe",
