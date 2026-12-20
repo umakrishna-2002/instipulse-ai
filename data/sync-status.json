@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T21:30:58.184Z",
+  "generatedAt": "2026-12-20T12:38:44.980Z",
   "summary": {
-    "totalItems": 697,
+    "totalItems": 696,
     "aiRelatedCount": 587,
     "byFirm": {
       "Morgan Stanley": 37,
@@ -23,7 +23,7 @@
       "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "BlackRock": 1,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T21:30:58.184Z",
+  "generatedAt": "2026-12-20T12:38:44.980Z",
   "summary": {
-    "totalItems": 697,
+    "totalItems": 696,
     "aiRelatedCount": 587,
     "byFirm": {
       "Morgan Stanley": 37,
@@ -23,7 +23,7 @@
       "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 9,
+      "J.P. Morgan": 8,
       "BlackRock": 1,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {
@@ -694,7 +694,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "aee11252887f952491adcfae67ab1782dd2d995cb95ff4dc001462c5d3907df6",
+      "contentHash": "d0a28fad1a1f3e0343c11d6f9537759ed43bee9dc452e65b7c5a8f92dfe1a485",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -890,6 +890,29 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
       "id": "google-cloud-a3af6bbb8928",
       "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
       "firm": "Google Cloud",
@@ -912,27 +935,26 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
-      "id": "google-cloud-ed59c6981b2d",
-      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
+      "id": "google-cloud-513eb914b1c5",
+      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
       "series": "Google Cloud Blog",
       "sourceId": "google-cloud-rss",
       "contentType": "article",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "The year in Google Cloud - 2026",
+      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
       "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters",
         "Chip Development",
-        "Compute",
-        "Power"
+        "Compute"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "google-cloud-b653190b94ab",
@@ -970,28 +992,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
-      "id": "google-cloud-513eb914b1c5",
-      "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "The year in Google Cloud - 2026",
-      "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by pr…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
@@ -13889,24 +13889,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "j-p-morgan-f20e0b9851af",
-      "contentHash": "1e75f2c82aa47bad6acc57d3534f588944017e6b22d360f0a76e2e4742c47373",
-      "firm": "J.P. Morgan",
-      "firmType": "Asset Manager",
-      "category": "financial",
-      "series": "Notes on the Week Ahead",
-      "sourceId": "jpm-notes-rss",
-      "contentType": "podcast",
-      "title": "The PCE-CPI Gap and the Outlook for Further Fed Tightening",
-      "url": "https://notesontheweekahead.podbean.com/e/the-pce-cpi-gap-and-the-outlook-for-further-fed-tightening/",
-      "publishedAt": "2026-09-21T12:23:06.000Z",
-      "summary": "On balance, I don’t believe that the Federal Reserve should have raised interest rates last week. However, I must confess that there was one reference in Chairman Warsh’s press conference that left me distinctly uneasy. He noted that year-over-year inflation rates, as measured by the core personal consumption expenditure (PCE) deflator and the core consumer…",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-4b6bbb411fb4",
       "contentHash": "a1b81649278ac83e1f6b1b293b9d880354d3155ed2520dd35f32711a603c5047",
       "firm": "Google",
@@ -13961,26 +13943,6 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
-      "id": "google-cloud-1de2ffb09a80",
-      "contentHash": "e75c2b2234885cf61c99b32676957b0ba7f73371b187d3c3d2fc0a07baae4fc5",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-      "publishedAt": null,
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
       "id": "google-cloud-091e91baa821",
       "contentHash": "8efcabb467db0a23258043111d1b0c863e7f0be55cc5ba8892ce3da0093de984",
       "firm": "Google Cloud",
@@ -13991,6 +13953,26 @@
       "contentType": "article",
       "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
       "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "publishedAt": null,
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-1de2ffb09a80",
+      "contentHash": "e75c2b2234885cf61c99b32676957b0ba7f73371b187d3c3d2fc0a07baae4fc5",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
       "publishedAt": null,
       "summary": "",
       "summarySource": "rss",
