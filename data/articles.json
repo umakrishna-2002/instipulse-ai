@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-20T21:48:01.238Z",
+  "generatedAt": "2026-12-21T15:48:34.112Z",
   "summary": {
-    "totalItems": 696,
-    "aiRelatedCount": 587,
+    "totalItems": 699,
+    "aiRelatedCount": 590,
     "byFirm": {
+      "J.P. Morgan": 9,
+      "OpenAI": 52,
+      "Salesforce": 28,
       "Morgan Stanley": 37,
       "Google Cloud": 84,
       "Meta": 51,
       "AWS": 67,
-      "Salesforce": 27,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
       "GitHub": 20,
       "Databricks": 53,
-      "OpenAI": 49,
       "Arm": 3,
       "Hugging Face": 41,
       "AMD": 40,
@@ -23,7 +24,6 @@
       "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
-      "J.P. Morgan": 8,
       "BlackRock": 1,
       "Digital Realty": 8,
       "Constellation Energy": 3,
@@ -31,14 +31,14 @@
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Blackstone": 11,
+      "Blackstone": 9,
       "Google": 20,
       "Fidelity": 2
     },
     "byAiLayer": {
       "Datacenters": 174,
       "Chip Development": 180,
-      "Compute": 293,
+      "Compute": 295,
       "Power": 31
     }
   },
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 11
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 2
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 37
+      "retainedCount": 40
     },
     {
       "id": "deepmind-blog-rss",
@@ -639,7 +639,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "palantir-blog-rss",
@@ -670,6 +670,102 @@
   ],
   "items": [
     {
+      "id": "j-p-morgan-53488ae7fb18",
+      "contentHash": "2da659aab3b41215bcd4b461a83328af080cc36b555cd140491ce25994bdebf5",
+      "firm": "J.P. Morgan",
+      "firmType": "Asset Manager",
+      "category": "financial",
+      "series": "Notes on the Week Ahead",
+      "sourceId": "jpm-notes-rss",
+      "contentType": "podcast",
+      "title": "Four Banks and the Outlook for 2027",
+      "url": "https://notesontheweekahead.podbean.com/e/four-banks-and-the-outlook-for-2027/",
+      "publishedAt": "2026-12-21T14:46:58.000Z",
+      "summary": "My father’s father, Joseph Kelly, was a lovely man, but a little on the old-fashioned and serious side. A gifted sketch artist, he would sharpen his pencils by whittling away at them with his penknife rather than using a pencil sharpener.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-21T15:48:34.095Z"
+    },
+    {
+      "id": "openai-6ceae81533fa",
+      "contentHash": "b8e14aa075a63843d7b10e35bc26a7c6224dc543fd94d3b5cef8207b855b1866",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:48:34.095Z"
+    },
+    {
+      "id": "openai-21da46b603a4",
+      "contentHash": "eb17a96f0ad4f99cd3882d247f6dc08021de5fe271988d8b7016b8eb64c24f3b",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:48:34.095Z"
+    },
+    {
+      "id": "openai-7b9871af3fc2",
+      "contentHash": "d2523600496312b5ba350bbb1fd6e30843cc79f03afad46fb386ea74ec392740",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:48:34.095Z"
+    },
+    {
+      "id": "salesforce-198c0cdfed86",
+      "contentHash": "a4a6a5b22719eecf72c906083bdec16829a83cd3a9f2406b0c4f3736e563289b",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "The Three Shifts That Will Define Enterprise AI Next Year",
+      "url": "https://www.salesforce.com/news/linked-content/the-three-shifts-that-will-define-enterprise-ai-next-year/",
+      "publishedAt": "2026-12-19T00:00:12.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:48:34.095Z"
+    },
+    {
       "id": "morgan-stanley-bf44bbbd2c93",
       "contentHash": "5ab8278c5a9319376804bde5fe75c8fcc8362fb831d1a46727ab80b3562ab576",
       "firm": "Morgan Stanley",
@@ -694,7 +790,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "fce50a25cffe8319489e4cb391abc19049d1fb05d1065a607d2def2f926c1335",
+      "contentHash": "9c3b8207702ea466e47203250d9385b5947dc779fdbfe58c22fbbfeb951f6037",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -913,28 +1009,6 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
       "id": "google-cloud-513eb914b1c5",
       "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
@@ -992,6 +1066,28 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
@@ -1279,6 +1375,26 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "openai-07697016a854",
+      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "openai-2599a9ab0a9c",
       "contentHash": "e81c1a9ddb1293082f3768071a7415a66519619186e582cbe2b06f3f303615fb",
       "firm": "OpenAI",
@@ -1317,26 +1433,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
-    },
-    {
-      "id": "openai-07697016a854",
-      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "openai-d7fded26de8a",
@@ -2909,6 +3005,26 @@
       "firstSeenAt": "2026-12-16T17:26:01.635Z"
     },
     {
+      "id": "hugging-face-b2453b7bfce2",
+      "contentHash": "4fc0467afee2c6bcdbf3da7fc9616801f309a36da7ee2ed1345cfb6ecda91f7c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-16T17:26:01.635Z"
+    },
+    {
       "id": "openai-888f2f0fb599",
       "contentHash": "f7197bd551df53da2f2677753b579be9c9cc5860fc9ad162d863a64e5346f528",
       "firm": "OpenAI",
@@ -2941,26 +3057,6 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-16T17:26:01.635Z"
-    },
-    {
-      "id": "hugging-face-b2453b7bfce2",
-      "contentHash": "4fc0467afee2c6bcdbf3da7fc9616801f309a36da7ee2ed1345cfb6ecda91f7c",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -13851,44 +13947,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "blackstone-b8f953c58fdf",
-      "contentHash": "8b047775d11d86cdfac6b6bffa689ecb156b7c01a30cc93925844613d447c879",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Goldman Sachs President & COO John Waldron: Rooting for the English Majors",
-      "url": "https://insideblackstone.podbean.com/e/johnwaldron/",
-      "publishedAt": "2026-09-22T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with Goldman Sachs President and COO John Waldron on the year AI productivity shows up in the numbers, financing the compute build-out, and what an apprenticeship culture looks like when machines handle the “toil.” From Blackstone, the world’s largest alternative asset manager. More from Inside Blackst…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "blackstone-6004c57b7ff7",
-      "contentHash": "05f0eaa68f3e665de108b23eb5e4d1df3fd1029e74755afe93a14625f871e88a",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "SEC Filings (BX 8-K)",
-      "sourceId": "blackstone-sec-edgar",
-      "contentType": "filing",
-      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526398100/d92415d8k.htm",
-      "publishedAt": "2026-09-22T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-09-22. Accession: 0001193125-26-398100.",
-      "summarySource": "sec_json",
-      "aiLayers": [],
-      "isAiRelated": false,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-4b6bbb411fb4",
       "contentHash": "a1b81649278ac83e1f6b1b293b9d880354d3155ed2520dd35f32711a603c5047",
       "firm": "Google",
@@ -14330,7 +14388,7 @@
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
-      "contentHash": "ec9bff961767fe7cff72e4e8e8ff8def25e16b708bbd34161bbb6b57d9cba2f4",
+      "contentHash": "bcacb34ed60315a0fc411ade672f7de9d25ee32652607e452e93786e04fc6cb1",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "category": "financial",
@@ -14340,7 +14398,7 @@
       "title": "J.P. Morgan Insights - Weekly Market Recap",
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "publishedAt": null,
-      "summary": "This week's chart highlights productivity surging 4.9% as unit labor costs fell 2%, easing inflation concerns and supporting future growth. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
+      "summary": "This week's chart highlights the Christmas basket rising 1.7% in 2026 as goods inflation cooled, while labor costs kept services prices elevated. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
       "summarySource": "html",
       "aiLayers": [],
       "isAiRelated": false,
