@@ -1,21 +1,23 @@
 {
-  "generatedAt": "2026-12-22T14:22:28.024Z",
+  "generatedAt": "2026-12-22T23:21:37.209Z",
   "summary": {
-    "totalItems": 724,
-    "aiRelatedCount": 610,
+    "totalItems": 739,
+    "aiRelatedCount": 619,
     "byFirm": {
+      "AWS": 80,
+      "Morgan Stanley": 39,
+      "OpenAI": 57,
+      "GitHub": 23,
       "Google DeepMind": 23,
       "Equinix": 16,
-      "Morgan Stanley": 38,
-      "AWS": 74,
+      "Blackstone": 10,
+      "AMD": 42,
+      "Constellation Energy": 4,
       "Meta": 53,
       "Databricks": 57,
       "Hugging Face": 43,
-      "GitHub": 22,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
-      "OpenAI": 54,
-      "AMD": 41,
       "Salesforce": 28,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
@@ -26,20 +28,18 @@
       "Microsoft": 12,
       "BlackRock": 1,
       "Digital Realty": 8,
-      "Constellation Energy": 3,
       "Marvell Technology": 6,
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Blackstone": 9,
-      "Google": 20,
+      "Google": 21,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 177,
-      "Chip Development": 183,
-      "Compute": 308,
-      "Power": 32
+      "Datacenters": 178,
+      "Chip Development": 185,
+      "Compute": 312,
+      "Power": 33
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "ms-ideas-html",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 21
+      "retainedCount": 22
     },
     {
       "id": "broadcom-ir-rss",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 59
+      "retainedCount": 65
     },
     {
       "id": "meta-engineering-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 42
+      "retainedCount": 45
     },
     {
       "id": "deepmind-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "salesforce-news-rss",

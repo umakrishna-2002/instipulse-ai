@@ -1,21 +1,23 @@
 {
-  "generatedAt": "2026-12-22T14:22:28.024Z",
+  "generatedAt": "2026-12-22T23:21:37.209Z",
   "summary": {
-    "totalItems": 724,
-    "aiRelatedCount": 610,
+    "totalItems": 739,
+    "aiRelatedCount": 619,
     "byFirm": {
+      "AWS": 80,
+      "Morgan Stanley": 39,
+      "OpenAI": 57,
+      "GitHub": 23,
       "Google DeepMind": 23,
       "Equinix": 16,
-      "Morgan Stanley": 38,
-      "AWS": 74,
+      "Blackstone": 10,
+      "AMD": 42,
+      "Constellation Energy": 4,
       "Meta": 53,
       "Databricks": 57,
       "Hugging Face": 43,
-      "GitHub": 22,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
-      "OpenAI": 54,
-      "AMD": 41,
       "Salesforce": 28,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
@@ -26,20 +28,18 @@
       "Microsoft": 12,
       "BlackRock": 1,
       "Digital Realty": 8,
-      "Constellation Energy": 3,
       "Marvell Technology": 6,
       "Palantir": 4,
       "Vertiv": 6,
       "Intel": 2,
-      "Blackstone": 9,
-      "Google": 20,
+      "Google": 21,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 177,
-      "Chip Development": 183,
-      "Compute": 308,
-      "Power": 32
+      "Datacenters": 178,
+      "Chip Development": 185,
+      "Compute": 312,
+      "Power": 33
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "ms-ideas-html",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 21
+      "retainedCount": 22
     },
     {
       "id": "broadcom-ir-rss",
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 59
+      "retainedCount": 65
     },
     {
       "id": "meta-engineering-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 42
+      "retainedCount": 45
     },
     {
       "id": "deepmind-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 12
+      "retainedCount": 13
     },
     {
       "id": "salesforce-news-rss",
@@ -670,6 +670,174 @@
   ],
   "items": [
     {
+      "id": "aws-7a2da89301f8",
+      "contentHash": "3d5e5961b33051f1eb7d64c36b1dab41ea891c3b4cc3b1c82fbb56a05bbee634",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "publishedAt": "2026-12-22T23:03:22.000Z",
+      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "aws-6b8c02739153",
+      "contentHash": "3e3620d76af0774f3db388640644a84465012517e60d44c967851e87f7604298",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "aws-d70282c11480",
+      "contentHash": "0f17e472285a02f56d4f7381d321ab97adb8ac879e3398160b6b7c42d7f119a2",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "morgan-stanley-0e25d18c60f8",
+      "contentHash": "e1d03b2d877bf528949ca7c63f4ba13cd5d1481dc42916c17319a7f39ce10a0c",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "AI Debt Supply Set to Peak in 2027",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/c2876dc5-5d73-4ced-9a62-6438e4cc4f8d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-22T21:00:00.000Z",
+      "summary": "Our Chief Fixed Income Strategist Vishy Tirupattur looks back at how credit markets funded the AI buildout in 2026 and explains why 2027 could be the peak year for issuance of AI-related bonds.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "aws-a58f23507378",
+      "contentHash": "d33618b0cc6d38e61a3158275d2435c9149bb40bac80ee5455b880b6c6aee7d1",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "publishedAt": "2026-12-22T19:42:53.000Z",
+      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "aws-048a1f2234ca",
+      "contentHash": "8617ec01635ce3bcba241a53633ddb794f2a50e7179275f846b141dd1bd50f6a",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "publishedAt": "2026-12-22T19:38:45.000Z",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "openai-19066ec9c903",
+      "contentHash": "f74713084fdf5d204fcad02ccda3865512c69182e7c9c836bc89917335df71b1",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "aws-4f0325e5f565",
+      "contentHash": "48de97cb8300cd32156ca55f3c83e1624d43c2ce3f2662f77145b7a8423cd700",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-22T16:48:34.000Z",
+      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "github-eebef919a98c",
+      "contentHash": "5f5b65b046d58f0c61162f45d3ed799549ef239e50164242e67dd60e11bb3478",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
       "id": "google-deepmind-5572482476f0",
       "contentHash": "58f0e66b54b42f04a6c80c301239a01584f516ebca70e181b84ed70da6654f2b",
       "firm": "Google DeepMind",
@@ -708,6 +876,104 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T14:22:28.014Z"
+    },
+    {
+      "id": "openai-8a0b34c6a979",
+      "contentHash": "f464da951573afb7b37aa34479473899b807aabbc967b5310437290fa654c0a2",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "blackstone-5d397b18f2fa",
+      "contentHash": "088a56dd171dc9e8594dad53099dba4ef9ef7277fac6781d27d95320adc43b4d",
+      "firm": "Blackstone",
+      "firmType": "Private Equity",
+      "category": "financial",
+      "series": "SEC Filings (BX 8-K)",
+      "sourceId": "blackstone-sec-edgar",
+      "contentType": "filing",
+      "title": "Blackstone Inc. (BX) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Blackstone Inc. on 2026-12-22. Accession: 0001193125-26-506878.",
+      "summarySource": "sec_json",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "amd-54937d39fb1a",
+      "contentHash": "effc62986b3861b36c8fcf4eefc5fefc1ba95d8a2e3f2c9fe85829d038ecf4ae",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "TLX on AMD Instinct GPUs",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Explore how TLX extends Triton for AMD Instinct™ MI350 GPUs, enabling high-performance, production-ready kernels through hardware-aware compiler optim…",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "constellation-energy-53dbb0324af7",
+      "contentHash": "851fab6f4e28eeacc64e94a43ec0c3cfffac2732cfa3cbba175392d2d4add5c6",
+      "firm": "Constellation Energy",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (CEG 8-K)",
+      "sourceId": "constellation-sec-edgar",
+      "contentType": "filing",
+      "title": "Constellation Energy Corp. (CEG) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Constellation Energy Corp. on 2026-12-22. Accession: 0001868275-26-000134.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "openai-ec4f82e39a01",
+      "contentHash": "141ddedcd66853a05c5462477e6acb4e2f74261d495f97b10acea01f6f3da2fc",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
     },
     {
       "id": "morgan-stanley-8016aff53c04",
@@ -1036,7 +1302,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "f3d91c5ab6cda53328e15f5db68fcff10a91b970eb3c068c24aed2fa2dbdbda6",
+      "contentHash": "de873a43063c524e1432d4e7137ba3c9dee2df5994323c1de74c25be69a726b9",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1275,7 +1541,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "94d8d4fbd0b03c3ad7c66a702f2608509a346194e5579a46c5de2a47964091b2",
+      "contentHash": "528bff0e2e8f2ef32e8a07d73e6533ef1f6cf416a92fa2f511d9be26e54d4bf4",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1494,6 +1760,28 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "google-cloud-513eb914b1c5",
       "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
@@ -1551,28 +1839,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
@@ -1840,26 +2106,6 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
-      "id": "amd-11b693cdcc30",
-      "contentHash": "e90f6476098b73d5833fbe5ab8542e0452dbdaa48b6e6a0bd8c00da5dc34c517",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "FlashAttention Backward on AMD Instinct GPUs with TLX",
-      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/flashattention-backward-on-amd-instinct-gpus-with-tlx.html",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "TLX FlashAttention backward kernels on AMD Instinct™ MI350X GPUs outperform HipKittens and match or beat AITER assembly across benchmark shapes.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
       "id": "openai-d7fded26de8a",
       "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
       "firm": "OpenAI",
@@ -1879,6 +2125,46 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
+    },
+    {
+      "id": "hugging-face-b955a27d7764",
+      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "amd-11b693cdcc30",
+      "contentHash": "e90f6476098b73d5833fbe5ab8542e0452dbdaa48b6e6a0bd8c00da5dc34c517",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "FlashAttention Backward on AMD Instinct GPUs with TLX",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/flashattention-backward-on-amd-instinct-gpus-with-tlx.html",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "TLX FlashAttention backward kernels on AMD Instinct™ MI350X GPUs outperform HipKittens and match or beat AITER assembly across benchmark shapes.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "openai-408859b3f040",
@@ -1933,26 +2219,6 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
-      "id": "hugging-face-b955a27d7764",
-      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -14430,6 +14696,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-649ed6d0718f",
+      "contentHash": "a1d084aab31d5a0bb769301dbbc0226495ca1dc8efb2b00681025bccf775c51e",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "publishedAt": null,
+      "summary": "December 22, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
     },
     {
       "id": "google-4b6bbb411fb4",
