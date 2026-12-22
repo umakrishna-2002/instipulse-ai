@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T15:48:34.112Z",
+  "generatedAt": "2026-12-22T00:51:14.453Z",
   "summary": {
-    "totalItems": 699,
-    "aiRelatedCount": 590,
+    "totalItems": 721,
+    "aiRelatedCount": 607,
     "byFirm": {
+      "Morgan Stanley": 38,
+      "AWS": 74,
+      "Meta": 53,
+      "Databricks": 57,
+      "Hugging Face": 43,
+      "GitHub": 22,
+      "Google Cloud": 86,
       "J.P. Morgan": 9,
-      "OpenAI": 52,
+      "OpenAI": 53,
+      "AMD": 41,
       "Salesforce": 28,
-      "Morgan Stanley": 37,
-      "Google Cloud": 84,
-      "Meta": 51,
-      "AWS": 67,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
-      "GitHub": 20,
-      "Databricks": 53,
       "Arm": 3,
-      "Hugging Face": 41,
-      "AMD": 40,
       "Micron Technology": 10,
       "Google DeepMind": 22,
       "Broadcom": 11,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 174,
-      "Chip Development": 180,
-      "Compute": 295,
-      "Power": 31
+      "Datacenters": 176,
+      "Chip Development": 183,
+      "Compute": 306,
+      "Power": 32
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "ms-ideas-html",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 20
+      "retainedCount": 21
     },
     {
       "id": "broadcom-ir-rss",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 52
+      "retainedCount": 59
     },
     {
       "id": "meta-engineering-rss",
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "meta-newsroom-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 18
+      "retainedCount": 19
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 72
+      "retainedCount": 74
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 40
+      "retainedCount": 41
     },
     {
       "id": "deepmind-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 29
+      "retainedCount": 31
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 43
+      "retainedCount": 47
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 12
     },
     {
       "id": "salesforce-news-rss",
@@ -669,6 +669,391 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-8016aff53c04",
+      "contentHash": "1303cc21bab95bc2c5a730648d8f3e51fcd52f1f9e6203dec1b5198b8f5053ce",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "AI and Quantum Raise the Cyber Stakes",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/657d5541-8add-4a6d-a3f9-d0dc32b99bba.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-21T22:00:00.000Z",
+      "summary": "Our cybersecurity and digital assets experts Meta Marshall and Felix Stratmann discuss what the recent NSA warning means for Bitcoin and corporate data, and how AI is changing the way businesses and investors protect themselves.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-906743bc84fe",
+      "contentHash": "d0997e0fc8d1867cdeed8873d966dcab504d870c26d83dac4bafa4ddeecb41e5",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "publishedAt": "2026-12-21T21:20:55.000Z",
+      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "meta-c5facd7f126c",
+      "contentHash": "9b7ab815a50f80e697790a93bc7ea229c6de99ef9b00f4a48e13f636459ef568",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Meta Newsroom",
+      "sourceId": "meta-newsroom-rss",
+      "contentType": "press",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "publishedAt": "2026-12-21T20:20:58.000Z",
+      "summary": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-2ebffaf918cb",
+      "contentHash": "61052f622c8fe897385504897983f33ca96ea0ecc512f34dee9b45709f401fb2",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "publishedAt": "2026-12-21T19:58:28.000Z",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-92ede1a96241",
+      "contentHash": "1de7026aaa9e7b122cd816e774be26fad64f2ee8bf39560f1c1ec5859f181e2c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-21T19:48:44.000Z",
+      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-86403013d0e9",
+      "contentHash": "aefaf81b4d3341edc5b87d450b9745efeac85282bacc51515b271b5d4724d493",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-4c85509b8d42",
+      "contentHash": "c88e0fe8c1556bbe96238e4f5fc6b04c677d1ba465ab45775ac2981499a4e691",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "publishedAt": "2026-12-21T19:00:09.000Z",
+      "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "databricks-0571fb9295d7",
+      "contentHash": "67b9c11d1cd6b218a72816fa2341967f868fefd0f231124b03715dff4a8b6bbf",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Insights Powered by Diagnostics",
+      "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+      "publishedAt": "2026-12-21T18:59:19.000Z",
+      "summary": "Microhuman.ai is working to make better use of diagnostic information already generated...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-0a712dfecd8b",
+      "contentHash": "8fb8e5a36fef462075690144bda09394715144d932c9ed882b96d179906b6eb8",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "publishedAt": "2026-12-21T18:57:41.000Z",
+      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "aws-ff45a5be3671",
+      "contentHash": "50891010105cf204765e253207836ff179245d0ab3800e942190909987692096",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "publishedAt": "2026-12-21T18:55:13.000Z",
+      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "hugging-face-e83f9aaef324",
+      "contentHash": "cac1fc2e81a4b2dabb80716a56ea7f4888a1ec382b25b43788de48ee5f0a7f8c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "databricks-4567e31c89db",
+      "contentHash": "b69b4d739a41164f9c475afe4a159c92992e62d012a1774fac87211fa8ef03a0",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "AI for insurance underwriting, built on your own data",
+      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "publishedAt": "2026-12-21T18:00:00.000Z",
+      "summary": "It's renewal planning week. The head of underwriting needs a straight answer: which...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "github-492aad395ee3",
+      "contentHash": "c0a999475c02eaa3c66b64ae0206641c064530be5d2403b785b43a324a92f39a",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "publishedAt": "2026-12-21T17:30:16.000Z",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "databricks-ea77c2537636",
+      "contentHash": "07078a23c6d03dc8fe65d1ab0b1221195a0cfa0d6ea4490071cc11be4e59eac8",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+      "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "publishedAt": "2026-12-21T17:25:00.000Z",
+      "summary": "Multi-AI means using the best model for each job, regardless of which provider builds...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "hugging-face-a54ac8f3e793",
+      "contentHash": "19a71cbef34fe12b29e4738ccddfea71f025a362c8f8a94b25bcbfaf0f2ef5b8",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "meta-b77f8e85a404",
+      "contentHash": "6eac5889760f9568c3d71c77982cfb88bdfe25d638141aea053161fbd9e89a63",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "publishedAt": "2026-12-21T17:00:08.000Z",
+      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "google-cloud-72fe205ea027",
+      "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening agent governance, observability, and controls across the stack, we showed you concr…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "03e811200d83fdceef4319136858a227393e2cd34b46c72597a0f1eecfb19650",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "databricks-34f111304080",
+      "contentHash": "5b636be803931b303646ab8b1b875f562bcabd3bbd7a368e10fcf869bf4c6e83",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Production ML for the agentic era: 2026 in review",
+      "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+      "publishedAt": "2026-12-21T16:45:00.000Z",
+      "summary": "As frontier models become more capable and widely available, one of the most durable...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "github-46342b5848f6",
+      "contentHash": "e7d96b1dc031c733066d6bb1e43f01e25588426be8f4c91d18bf0acf7edab454",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
     {
       "id": "j-p-morgan-53488ae7fb18",
       "contentHash": "2da659aab3b41215bcd4b461a83328af080cc36b555cd140491ce25994bdebf5",
@@ -748,6 +1133,46 @@
       "firstSeenAt": "2026-12-21T15:48:34.095Z"
     },
     {
+      "id": "amd-590215f2e38d",
+      "contentHash": "1ccae4a44ee60f4ea25588a42dae470b0c08cb3794f514712d3e1ab90cfd4440",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "AMD EPYC™ 9006 SP8 Server CPUs Now in Production",
+      "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Discover how AMD EPYC™ 9006 SP8 Server CPUs deliver performance, efficiency, and flexibility for enterprise modernization and agentic AI workloads.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "openai-ff286419ab47",
+      "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
       "id": "salesforce-198c0cdfed86",
       "contentHash": "a4a6a5b22719eecf72c906083bdec16829a83cd3a9f2406b0c4f3736e563289b",
       "firm": "Salesforce",
@@ -790,7 +1215,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "9c3b8207702ea466e47203250d9385b5947dc779fdbfe58c22fbbfeb951f6037",
+      "contentHash": "7a28c68ba64940040a9d80d87fe304c4950072afd5b0b754ff851f0647dbb3e9",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1395,26 +1820,6 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
-      "id": "openai-2599a9ab0a9c",
-      "contentHash": "e81c1a9ddb1293082f3768071a7415a66519619186e582cbe2b06f3f303615fb",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-19T12:32:25.477Z"
-    },
-    {
       "id": "openai-408859b3f040",
       "contentHash": "e7b02bf361eaee3a07e8c4720fe9df7a938eefec0a0309cf4b3901cf02cbd1e6",
       "firm": "OpenAI",
@@ -1451,6 +1856,26 @@
       "aiLayers": [
         "Compute",
         "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-19T12:32:25.477Z"
+    },
+    {
+      "id": "openai-2599a9ab0a9c",
+      "contentHash": "e81c1a9ddb1293082f3768071a7415a66519619186e582cbe2b06f3f303615fb",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
@@ -2196,26 +2621,6 @@
       "firstSeenAt": "2026-12-17T13:28:52.850Z"
     },
     {
-      "id": "openai-ebb5bacea9ad",
-      "contentHash": "6b132cec7bbe343e9fbf2b38adb9c15781a99e0ac7819d5005888860de2f432e",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T13:28:52.850Z"
-    },
-    {
       "id": "hugging-face-6d3f3dd8216a",
       "contentHash": "67ec0fe4cf4e1fe90e6ddeacfbcd03e3c4e162905fb21d9a26b68560add718a6",
       "firm": "Hugging Face",
@@ -2254,6 +2659,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "openai-ebb5bacea9ad",
+      "contentHash": "6b132cec7bbe343e9fbf2b38adb9c15781a99e0ac7819d5005888860de2f432e",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T13:28:52.850Z"
     },
     {
       "id": "amd-dad991c6b08d",
@@ -6397,26 +6822,6 @@
       "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
-      "id": "amd-6c902d35635f",
-      "contentHash": "07868e8c0e447bba9c30d3c80917aaca5e475f57eb94fd4c746c955facdfeda6",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Blogs",
-      "sourceId": "amd-blogs-html",
-      "contentType": "article",
-      "title": "Serving DeepSeek-V4.1-Flash's full 1M-token context on AMD Instinct™ MI355X GPUs",
-      "url": "https://www.amd.com/en/blogs/2026/deepseek-v4-1-flash-1m-context-on-amd-instinct-mi355x-gpus.html",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "See how Sciforium used SGLang and AMD ROCm™ software to serve the full 1M-token context of DeepSeek-V4.1-Flash on AMD Instinct™ MI355X GPUs.",
-      "summarySource": "html",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-10T07:44:37.010Z"
-    },
-    {
       "id": "digital-realty-1441fea5e617",
       "contentHash": "a84d82f8391efadc05feecd57a1cfc297f13635acee96cd96f5cce3b23e26913",
       "firm": "Digital Realty",
@@ -6455,6 +6860,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-09T21:23:36.842Z"
+    },
+    {
+      "id": "amd-6c902d35635f",
+      "contentHash": "07868e8c0e447bba9c30d3c80917aaca5e475f57eb94fd4c746c955facdfeda6",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Serving DeepSeek-V4.1-Flash's full 1M-token context on AMD Instinct™ MI355X GPUs",
+      "url": "https://www.amd.com/en/blogs/2026/deepseek-v4-1-flash-1m-context-on-amd-instinct-mi355x-gpus.html",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "See how Sciforium used SGLang and AMD ROCm™ software to serve the full 1M-token context of DeepSeek-V4.1-Flash on AMD Instinct™ MI355X GPUs.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-10T07:44:37.010Z"
     },
     {
       "id": "amd-8e3958ab2043",

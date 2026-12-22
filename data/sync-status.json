@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T15:48:34.112Z",
+  "generatedAt": "2026-12-22T00:51:14.453Z",
   "summary": {
-    "totalItems": 699,
-    "aiRelatedCount": 590,
+    "totalItems": 721,
+    "aiRelatedCount": 607,
     "byFirm": {
+      "Morgan Stanley": 38,
+      "AWS": 74,
+      "Meta": 53,
+      "Databricks": 57,
+      "Hugging Face": 43,
+      "GitHub": 22,
+      "Google Cloud": 86,
       "J.P. Morgan": 9,
-      "OpenAI": 52,
+      "OpenAI": 53,
+      "AMD": 41,
       "Salesforce": 28,
-      "Morgan Stanley": 37,
-      "Google Cloud": 84,
-      "Meta": 51,
-      "AWS": 67,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
-      "GitHub": 20,
-      "Databricks": 53,
       "Arm": 3,
-      "Hugging Face": 41,
-      "AMD": 40,
       "Micron Technology": 10,
       "Google DeepMind": 22,
       "Broadcom": 11,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 174,
-      "Chip Development": 180,
-      "Compute": 295,
-      "Power": 31
+      "Datacenters": 176,
+      "Chip Development": 183,
+      "Compute": 306,
+      "Power": 32
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "ms-ideas-html",
@@ -275,7 +275,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 20
+      "retainedCount": 21
     },
     {
       "id": "broadcom-ir-rss",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 52
+      "retainedCount": 59
     },
     {
       "id": "meta-engineering-rss",
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 7
+      "retainedCount": 8
     },
     {
       "id": "meta-newsroom-rss",
@@ -431,7 +431,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 18
+      "retainedCount": 19
     },
     {
       "id": "meta-sec-edgar",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 72
+      "retainedCount": 74
     },
     {
       "id": "oracle-oci-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 40
+      "retainedCount": 41
     },
     {
       "id": "deepmind-blog-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 29
+      "retainedCount": 31
     },
     {
       "id": "databricks-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 43
+      "retainedCount": 47
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 12
     },
     {
       "id": "salesforce-news-rss",
