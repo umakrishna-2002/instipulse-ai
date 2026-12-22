@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-22T00:51:14.453Z",
+  "generatedAt": "2026-12-22T14:22:28.024Z",
   "summary": {
-    "totalItems": 721,
-    "aiRelatedCount": 607,
+    "totalItems": 724,
+    "aiRelatedCount": 610,
     "byFirm": {
+      "Google DeepMind": 23,
+      "Equinix": 16,
       "Morgan Stanley": 38,
       "AWS": 74,
       "Meta": 53,
@@ -12,16 +14,14 @@
       "GitHub": 22,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
-      "OpenAI": 53,
+      "OpenAI": 54,
       "AMD": 41,
       "Salesforce": 28,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Arm": 3,
       "Micron Technology": 10,
-      "Google DeepMind": 22,
       "Broadcom": 11,
-      "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
       "BlackRock": 1,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 176,
+      "Datacenters": 177,
       "Chip Development": 183,
-      "Compute": 306,
+      "Compute": 308,
       "Power": 32
     }
   },
@@ -350,10 +350,10 @@
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
       "status": "ok",
-      "itemCount": 4,
-      "filteredOut": 6,
+      "itemCount": 3,
+      "filteredOut": 7,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "intel-ir-rss",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 42
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "huggingface-blog-rss",

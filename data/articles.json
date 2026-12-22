@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-22T00:51:14.453Z",
+  "generatedAt": "2026-12-22T14:22:28.024Z",
   "summary": {
-    "totalItems": 721,
-    "aiRelatedCount": 607,
+    "totalItems": 724,
+    "aiRelatedCount": 610,
     "byFirm": {
+      "Google DeepMind": 23,
+      "Equinix": 16,
       "Morgan Stanley": 38,
       "AWS": 74,
       "Meta": 53,
@@ -12,16 +14,14 @@
       "GitHub": 22,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
-      "OpenAI": 53,
+      "OpenAI": 54,
       "AMD": 41,
       "Salesforce": 28,
       "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Arm": 3,
       "Micron Technology": 10,
-      "Google DeepMind": 22,
       "Broadcom": 11,
-      "Equinix": 15,
       "Oracle": 17,
       "Microsoft": 12,
       "BlackRock": 1,
@@ -36,9 +36,9 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 176,
+      "Datacenters": 177,
       "Chip Development": 183,
-      "Compute": 306,
+      "Compute": 308,
       "Power": 32
     }
   },
@@ -350,10 +350,10 @@
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
       "status": "ok",
-      "itemCount": 4,
-      "filteredOut": 6,
+      "itemCount": 3,
+      "filteredOut": 7,
       "error": null,
-      "retainedCount": 2
+      "retainedCount": 3
     },
     {
       "id": "intel-ir-rss",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 5
+      "retainedCount": 6
     },
     {
       "id": "digital-realty-sec-edgar",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 41
+      "retainedCount": 42
     },
     {
       "id": "deepmind-blog-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 10
+      "retainedCount": 11
     },
     {
       "id": "huggingface-blog-rss",
@@ -669,6 +669,46 @@
     }
   ],
   "items": [
+    {
+      "id": "google-deepmind-5572482476f0",
+      "contentHash": "58f0e66b54b42f04a6c80c301239a01584f516ebca70e181b84ed70da6654f2b",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:22:28.014Z"
+    },
+    {
+      "id": "equinix-c10c90395df2",
+      "contentHash": "edf3714a9ec353339b9e988f7e6f100a027f97465e63044121426aab76af619a",
+      "firm": "Equinix",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Equinix InterConnections",
+      "sourceId": "equinix-blog-rss",
+      "contentType": "article",
+      "title": "10 Blog Posts That Tell the Story of Digital Infrastructure in 2026",
+      "url": "https://blog.equinix.com/blog/2026/12/22/10-blog-posts-that-tell-the-story-of-digital-infrastructure-in-2026/",
+      "publishedAt": "2026-12-22T12:55:49.000Z",
+      "summary": "The end of the year is almost upon us. It’s the perfect time to pause and look back at everything that happened during the…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:22:28.014Z"
+    },
     {
       "id": "morgan-stanley-8016aff53c04",
       "contentHash": "1303cc21bab95bc2c5a730648d8f3e51fcd52f1f9e6203dec1b5198b8f5053ce",
@@ -996,7 +1036,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "03e811200d83fdceef4319136858a227393e2cd34b46c72597a0f1eecfb19650",
+      "contentHash": "f3d91c5ab6cda53328e15f5db68fcff10a91b970eb3c068c24aed2fa2dbdbda6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1153,6 +1193,26 @@
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
+      "id": "openai-edca9596d239",
+      "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:22:28.014Z"
+    },
+    {
       "id": "openai-ff286419ab47",
       "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
       "firm": "OpenAI",
@@ -1215,7 +1275,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "7a28c68ba64940040a9d80d87fe304c4950072afd5b0b754ff851f0647dbb3e9",
+      "contentHash": "94d8d4fbd0b03c3ad7c66a702f2608509a346194e5579a46c5de2a47964091b2",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1800,24 +1860,25 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
-      "id": "openai-07697016a854",
-      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "id": "openai-d7fded26de8a",
+      "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
       "firm": "OpenAI",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
       "series": "OpenAI News",
       "sourceId": "openai-news-rss",
       "contentType": "article",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "summarySource": "rss",
       "aiLayers": [
-        "Compute"
+        "Compute",
+        "Chip Development"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+      "firstSeenAt": "2026-12-19T12:32:25.477Z"
     },
     {
       "id": "openai-408859b3f040",
@@ -1835,27 +1896,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-19T12:32:25.477Z"
-    },
-    {
-      "id": "openai-d7fded26de8a",
-      "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute",
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
@@ -1879,6 +1919,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
+    },
+    {
+      "id": "openai-07697016a854",
+      "contentHash": "fb708d42979a6c7b9d7c65880479ab40bf2f53111fbd6f5d93e0fbd378068954",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "hugging-face-b955a27d7764",
