@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T23:21:37.209Z",
+  "generatedAt": "2026-12-23T14:03:27.045Z",
   "summary": {
-    "totalItems": 739,
-    "aiRelatedCount": 619,
+    "totalItems": 741,
+    "aiRelatedCount": 621,
     "byFirm": {
-      "AWS": 80,
+      "Equinix": 17,
+      "AWS": 81,
       "Morgan Stanley": 39,
       "OpenAI": 57,
       "GitHub": 23,
       "Google DeepMind": 23,
-      "Equinix": 16,
       "Blackstone": 10,
       "AMD": 42,
       "Constellation Energy": 4,
@@ -18,8 +18,8 @@
       "Hugging Face": 43,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
+      "Microsoft Azure": 17,
       "Salesforce": 28,
-      "Microsoft Azure": 16,
       "NVIDIA": 50,
       "Arm": 3,
       "Micron Technology": 10,
@@ -30,16 +30,16 @@
       "Digital Realty": 8,
       "Marvell Technology": 6,
       "Palantir": 4,
-      "Vertiv": 6,
+      "Vertiv": 5,
       "Intel": 2,
       "Google": 21,
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 178,
-      "Chip Development": 185,
+      "Datacenters": 179,
+      "Chip Development": 186,
       "Compute": 312,
-      "Power": 33
+      "Power": 32
     }
   },
   "sourceStatus": [
@@ -272,10 +272,10 @@
       "url": "https://www.amd.com/en/blogs.html",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
       "status": "ok",
-      "itemCount": 10,
+      "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 22
+      "retainedCount": 23
     },
     {
       "id": "broadcom-ir-rss",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 11
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 2
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "empty",
+      "status": "error",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "error": "HTTP 403 Forbidden",
       "retainedCount": 0
     },
     {
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 65
+      "retainedCount": 66
     },
     {
       "id": "meta-engineering-rss",
@@ -470,7 +470,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "google-cloud-rss",
@@ -522,7 +522,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 6
+      "retainedCount": 7
     },
     {
       "id": "digital-realty-sec-edgar",
