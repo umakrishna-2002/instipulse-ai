@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23T14:03:27.045Z",
+  "generatedAt": "2026-12-23T23:17:13.773Z",
   "summary": {
-    "totalItems": 741,
-    "aiRelatedCount": 621,
+    "totalItems": 747,
+    "aiRelatedCount": 625,
     "byFirm": {
+      "AWS": 83,
+      "Morgan Stanley": 40,
+      "Databricks": 58,
       "Equinix": 17,
-      "AWS": 81,
-      "Morgan Stanley": 39,
-      "OpenAI": 57,
+      "OpenAI": 58,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Blackstone": 10,
       "AMD": 42,
       "Constellation Energy": 4,
       "Meta": 53,
-      "Databricks": 57,
       "Hugging Face": 43,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
@@ -32,13 +32,13 @@
       "Palantir": 4,
       "Vertiv": 5,
       "Intel": 2,
-      "Google": 21,
+      "Google": 22,
       "Fidelity": 2
     },
     "byAiLayer": {
       "Datacenters": 179,
       "Chip Development": 186,
-      "Compute": 312,
+      "Compute": 314,
       "Power": 32
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "ms-ideas-html",
@@ -89,11 +89,11 @@
       "type": "html",
       "url": "https://www.morganstanley.com/ideas",
       "officialPageUrl": "https://www.morganstanley.com/ideas",
-      "status": "ok",
-      "itemCount": 1,
+      "status": "empty",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 1
     },
     {
       "id": "blackrock-weekly-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 66
+      "retainedCount": 68
     },
     {
       "id": "meta-engineering-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 45
+      "retainedCount": 46
     },
     {
       "id": "deepmind-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 47
+      "retainedCount": 48
     },
     {
       "id": "github-blog-rss",

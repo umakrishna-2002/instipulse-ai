@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23T14:03:27.045Z",
+  "generatedAt": "2026-12-23T23:17:13.773Z",
   "summary": {
-    "totalItems": 741,
-    "aiRelatedCount": 621,
+    "totalItems": 747,
+    "aiRelatedCount": 625,
     "byFirm": {
+      "AWS": 83,
+      "Morgan Stanley": 40,
+      "Databricks": 58,
       "Equinix": 17,
-      "AWS": 81,
-      "Morgan Stanley": 39,
-      "OpenAI": 57,
+      "OpenAI": 58,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Blackstone": 10,
       "AMD": 42,
       "Constellation Energy": 4,
       "Meta": 53,
-      "Databricks": 57,
       "Hugging Face": 43,
       "Google Cloud": 86,
       "J.P. Morgan": 9,
@@ -32,13 +32,13 @@
       "Palantir": 4,
       "Vertiv": 5,
       "Intel": 2,
-      "Google": 21,
+      "Google": 22,
       "Fidelity": 2
     },
     "byAiLayer": {
       "Datacenters": 179,
       "Chip Development": 186,
-      "Compute": 312,
+      "Compute": 314,
       "Power": 32
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "ms-ideas-html",
@@ -89,11 +89,11 @@
       "type": "html",
       "url": "https://www.morganstanley.com/ideas",
       "officialPageUrl": "https://www.morganstanley.com/ideas",
-      "status": "ok",
-      "itemCount": 1,
+      "status": "empty",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
+      "retainedCount": 1
     },
     {
       "id": "blackrock-weekly-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {
@@ -392,7 +392,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 9
+      "retainedCount": 10
     },
     {
       "id": "aws-ml-rss",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 66
+      "retainedCount": 68
     },
     {
       "id": "meta-engineering-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 45
+      "retainedCount": 46
     },
     {
       "id": "deepmind-blog-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 47
+      "retainedCount": 48
     },
     {
       "id": "github-blog-rss",
@@ -670,6 +670,80 @@
   ],
   "items": [
     {
+      "id": "aws-8c7c364c3a59",
+      "contentHash": "d91a424a10eebef3d8d9da9507c3efda03ec9b2764c78deb1b079b06cdb2ca5a",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "publishedAt": "2026-12-23T21:52:19.000Z",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:17:13.749Z"
+    },
+    {
+      "id": "morgan-stanley-1ab22e6c5c73",
+      "contentHash": "b9e560d8ca1832c6a0dc80da8c42468efdee0b24110f64fcfd468f73274276b1",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "No Holiday Miracle for the U.S. Housing Market",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/02cf76c5-e849-430e-b28c-abff56951b38.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "summary": "Our Co-Heads of Securitized Products Research, Jay Bacow and Jim Egan, explain why mortgage rates are likely to stay high in 2027, why home prices should hold up and how new bank capital rules could help homebuyers.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-23T23:17:13.749Z"
+    },
+    {
+      "id": "aws-a6cf1a8be3ac",
+      "contentHash": "bd816c6cc2fbcfd14a00c591c9868191379b4d6b131c63ec5e771fe88114ae2c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:17:13.749Z"
+    },
+    {
+      "id": "databricks-b7198386e919",
+      "contentHash": "c9a0d50636e0efcf4e4563b8fadb0ecdc3a3e2226a4d3da45d1e9d1421585d69",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Mind the gap between rocket ships and reality",
+      "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:17:13.749Z"
+    },
+    {
       "id": "equinix-de5df2fcea42",
       "contentHash": "36eb9bcdc523061d57f90f50fbfbbc8c45b3ec01eedf66aeead6069fc6fa329c",
       "firm": "Equinix",
@@ -688,6 +762,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-23T14:03:27.032Z"
+    },
+    {
+      "id": "openai-d9be977c358b",
+      "contentHash": "d04193332738b4c7f4cf6d02877d36968fd6c9043a5669490d3ec772ed849bf2",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-23T23:17:13.749Z"
     },
     {
       "id": "aws-f17e382ff588",
@@ -1340,7 +1434,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "5206b0447fba7488fa8ecdf698109189a60e41b5f4ad0702cf05c4cd6af8e583",
+      "contentHash": "ea8787f03004dd941b8fb43ba65d3fe1ff9cb495c7a5fc6f38a952991cd2c6a8",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1518,26 +1612,6 @@
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
-      "id": "openai-edca9596d239",
-      "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T14:22:28.014Z"
-    },
-    {
       "id": "openai-ff286419ab47",
       "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
       "firm": "OpenAI",
@@ -1556,6 +1630,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "openai-edca9596d239",
+      "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T14:22:28.014Z"
     },
     {
       "id": "salesforce-198c0cdfed86",
@@ -1600,7 +1694,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "5509bdb4da71158ae5f4806fae1e2b09d00b4b0c839bc895bdd6fddc8b629737",
+      "contentHash": "22c8da08025f810f81311ef47f702441d90a90f6bdf35972bcb54301c51d0218",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1819,28 +1913,6 @@
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
       "id": "google-cloud-513eb914b1c5",
       "contentHash": "c918db3a42b05625f017a19c50bbe4594cad35b7cc25c95e84bcc2c8ec76d460",
       "firm": "Google Cloud",
@@ -1903,6 +1975,28 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "google-cloud-d1736fa87dfd",
       "contentHash": "01fbe2b32793fe2c20f2dc2e5725bb27c7c04315e43cd589b3e61b57fbae08ad",
       "firm": "Google Cloud",
@@ -1944,7 +2038,7 @@
     },
     {
       "id": "databricks-e02ed3d0768b",
-      "contentHash": "e58618e3c4da44f34dc4dfb28ceff07b957accff4239349c4ab7ddaf78ab2e71",
+      "contentHash": "c7ce314fa9f2966420f4667b4e33f85bc3edb0c4d04a91cf821d1308310e5c9f",
       "firm": "Databricks",
       "firmType": "Cloud & AI Labs",
       "category": "cloud_labs",
@@ -1954,7 +2048,7 @@
       "title": "Using Lakebase to make Lakebase more reliable",
       "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
       "publishedAt": "2026-12-18T14:21:30.000Z",
-      "summary": "Increasingly, code is written by factories of agents that run autonomously. When...",
+      "summary": "Increasingly, code is written by factories of autonomous agents. When shipping speeds...",
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
@@ -2145,6 +2239,26 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "hugging-face-b955a27d7764",
+      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "openai-d7fded26de8a",
       "contentHash": "e36d6a57d2fdfe380bc2d6670d3f04fcc1491f496edce525657b4f735744f8b6",
       "firm": "OpenAI",
@@ -2164,26 +2278,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
-    },
-    {
-      "id": "hugging-face-b955a27d7764",
-      "contentHash": "043dd12197d3ad3a347d15a783ef0319402e44638db7ec2520266244d74bae3c",
-      "firm": "Hugging Face",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Hugging Face Blog",
-      "sourceId": "huggingface-blog-rss",
-      "contentType": "article",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "amd-429a7b7bab07",
@@ -14734,6 +14828,24 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
+    },
+    {
+      "id": "google-79708618d872",
+      "contentHash": "f9cb6295cd7ce9d70500452abf46df753d5164eba06f43845502718c4b7544e4",
+      "firm": "Google",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google Research Blog",
+      "sourceId": "google-research-html",
+      "contentType": "article",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "publishedAt": null,
+      "summary": "December 23, 2026",
+      "summarySource": "html",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-23T23:17:13.749Z"
     },
     {
       "id": "google-649ed6d0718f",
