@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T23:17:13.773Z",
+  "generatedAt": "2026-12-24T14:06:11.308Z",
   "summary": {
-    "totalItems": 747,
-    "aiRelatedCount": 625,
+    "totalItems": 751,
+    "aiRelatedCount": 629,
     "byFirm": {
-      "AWS": 83,
-      "Morgan Stanley": 40,
+      "Morgan Stanley": 41,
+      "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
-      "OpenAI": 58,
+      "OpenAI": 59,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Blackstone": 10,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 179,
+      "Datacenters": 180,
       "Chip Development": 186,
-      "Compute": 314,
-      "Power": 32
+      "Compute": 316,
+      "Power": 33
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "ms-ideas-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 68
+      "retainedCount": 70
     },
     {
       "id": "meta-engineering-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 46
+      "retainedCount": 47
     },
     {
       "id": "deepmind-blog-rss",

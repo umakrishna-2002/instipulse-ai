@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T23:17:13.773Z",
+  "generatedAt": "2026-12-24T14:06:11.308Z",
   "summary": {
-    "totalItems": 747,
-    "aiRelatedCount": 625,
+    "totalItems": 751,
+    "aiRelatedCount": 629,
     "byFirm": {
-      "AWS": 83,
-      "Morgan Stanley": 40,
+      "Morgan Stanley": 41,
+      "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
-      "OpenAI": 58,
+      "OpenAI": 59,
       "GitHub": 23,
       "Google DeepMind": 23,
       "Blackstone": 10,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 179,
+      "Datacenters": 180,
       "Chip Development": 186,
-      "Compute": 314,
-      "Power": 32
+      "Compute": 316,
+      "Power": 33
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "ms-ideas-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 68
+      "retainedCount": 70
     },
     {
       "id": "meta-engineering-rss",
@@ -574,7 +574,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 46
+      "retainedCount": 47
     },
     {
       "id": "deepmind-blog-rss",
@@ -669,6 +669,64 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-5f24fec3428e",
+      "contentHash": "ddc87f593dfb1f0de11d04bbe73962edcf080954e6467f2a65b069709364adf3",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: 2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/d23020ee-2771-4ee7-b7b3-7bf95948c62c.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "summary": "Original Release Date: November 17, 2026 In Part Two of their Outlook conversation, Global Chief Economist Seth Carpenter and Global Cross-Asset Strategist Serena Tang discuss the 2027 investment outlook, including where the call could be wrong and how the U.S. midterm elections factor in.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:06:11.288Z"
+    },
+    {
+      "id": "aws-0b21680a63e6",
+      "contentHash": "316f98817ad3a3ade73bb45d7efe70343ba5d3701e82361f0d601ef46cb715a0",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-24T01:38:04.000Z",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:06:11.288Z"
+    },
+    {
+      "id": "aws-4e6da742de65",
+      "contentHash": "22f5ff42efefd8c4238ab2c27f59e0990af685d8ef1f2bd0209687a0962b868c",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "publishedAt": "2026-12-23T23:54:25.000Z",
+      "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:06:11.288Z"
+    },
     {
       "id": "aws-8c7c364c3a59",
       "contentHash": "d91a424a10eebef3d8d9da9507c3efda03ec9b2764c78deb1b079b06cdb2ca5a",
@@ -782,6 +840,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-23T23:17:13.749Z"
+    },
+    {
+      "id": "openai-212bb1a5f5ef",
+      "contentHash": "09437f83f29b75fa7eab2fd004283d4e16d7d0f0497d060345aca52fed176764",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-24T14:06:11.288Z"
     },
     {
       "id": "aws-f17e382ff588",
@@ -1434,7 +1512,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "ea8787f03004dd941b8fb43ba65d3fe1ff9cb495c7a5fc6f38a952991cd2c6a8",
+      "contentHash": "8ca5c941338685fbc804b34232458b1e5feef4f109ea724fe1ff6cea0d1b8a98",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1612,26 +1690,6 @@
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
-      "id": "openai-ff286419ab47",
-      "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:51:14.436Z"
-    },
-    {
       "id": "openai-edca9596d239",
       "contentHash": "c8bb23618a5f5e9df65419e3c83d6fc27f4f9d858ae66c5a30c733bcb782b271",
       "firm": "OpenAI",
@@ -1650,6 +1708,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T14:22:28.014Z"
+    },
+    {
+      "id": "openai-ff286419ab47",
+      "contentHash": "71ce11c5a250b3be53cfdcb3224d56a60f6d3ef354c278da666cb3d4260ff3dc",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
       "id": "salesforce-198c0cdfed86",
@@ -1694,7 +1772,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "22c8da08025f810f81311ef47f702441d90a90f6bdf35972bcb54301c51d0218",
+      "contentHash": "b5ada61089ca642498acccf3e2617c1b183eb548e17f25822e741c8821e4876e",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
