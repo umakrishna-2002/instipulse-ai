@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:06:11.308Z",
+  "generatedAt": "2026-12-24T23:06:37.172Z",
   "summary": {
     "totalItems": 751,
     "aiRelatedCount": 629,
@@ -1512,7 +1512,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "8ca5c941338685fbc804b34232458b1e5feef4f109ea724fe1ff6cea0d1b8a98",
+      "contentHash": "278169c38a9f3d2a6800125c396dc9ab8b95d00b950db0ba3002b88d1905770f",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1589,6 +1589,26 @@
       "firstSeenAt": "2026-12-21T15:48:34.095Z"
     },
     {
+      "id": "openai-6ceae81533fa",
+      "contentHash": "b8e14aa075a63843d7b10e35bc26a7c6224dc543fd94d3b5cef8207b855b1866",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-21T15:48:34.095Z"
+    },
+    {
       "id": "microsoft-azure-c59ab827e83d",
       "contentHash": "9beaf9c7c6bdeef56500f4e5b4a1a12adb0b308860c665186add0c428356fe83",
       "firm": "Microsoft Azure",
@@ -1608,26 +1628,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-23T14:03:27.032Z"
-    },
-    {
-      "id": "openai-6ceae81533fa",
-      "contentHash": "b8e14aa075a63843d7b10e35bc26a7c6224dc543fd94d3b5cef8207b855b1866",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-21T15:48:34.095Z"
     },
     {
       "id": "openai-21da46b603a4",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "b5ada61089ca642498acccf3e2617c1b183eb548e17f25822e741c8821e4876e",
+      "contentHash": "64fd22174a48dfb9b7252458e019a48f684222aa219cde7e72ee485beb6481f9",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
