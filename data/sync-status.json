@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:03:37.599Z",
+  "generatedAt": "2026-12-25T23:04:48.188Z",
   "summary": {
     "totalItems": 751,
     "aiRelatedCount": 629,
@@ -245,11 +245,11 @@
       "type": "rss",
       "url": "https://ir.amd.com/news-events/press-releases/rss",
       "officialPageUrl": "https://www.amd.com/en/blogs.html",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 10
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "amd-tech-articles-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 2
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 11
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -349,11 +349,11 @@
       "type": "rss",
       "url": "https://investor.marvell.com/news-events/press-releases/rss",
       "officialPageUrl": "https://investor.marvell.com/news-events/press-releases",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 6
+      "status": "ok",
+      "itemCount": 3,
+      "filteredOut": 7,
+      "error": null,
+      "retainedCount": 3
     },
     {
       "id": "intel-ir-rss",
@@ -362,11 +362,11 @@
       "type": "rss",
       "url": "https://www.intc.com/news-events/press-releases/rss",
       "officialPageUrl": "https://www.intc.com/news-events/press-releases",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 2
+      "status": "ok",
+      "itemCount": 3,
+      "filteredOut": 9,
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "microsoft-research-rss",
