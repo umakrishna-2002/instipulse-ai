@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:07:30.748Z",
+  "generatedAt": "2026-12-27T13:39:27.681Z",
   "summary": {
     "totalItems": 751,
     "aiRelatedCount": 629,
@@ -557,11 +557,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001868275.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001868275",
-      "status": "ok",
-      "itemCount": 10,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 0
+      "error": "fetch failed",
+      "retainedCount": 4
     },
     {
       "id": "openai-news-rss",
@@ -1146,26 +1146,6 @@
       "firstSeenAt": "2026-12-22T23:21:37.190Z"
     },
     {
-      "id": "constellation-energy-53dbb0324af7",
-      "contentHash": "851fab6f4e28eeacc64e94a43ec0c3cfffac2732cfa3cbba175392d2d4add5c6",
-      "firm": "Constellation Energy",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "SEC Filings (CEG 8-K)",
-      "sourceId": "constellation-sec-edgar",
-      "contentType": "filing",
-      "title": "Constellation Energy Corp. (CEG) Form 8-K — 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "Official SEC EDGAR filing (8-K) filed by Constellation Energy Corp. on 2026-12-22. Accession: 0001868275-26-000134.",
-      "summarySource": "sec_json",
-      "aiLayers": [
-        "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T23:21:37.190Z"
-    },
-    {
       "id": "openai-ec4f82e39a01",
       "contentHash": "141ddedcd66853a05c5462477e6acb4e2f74261d495f97b10acea01f6f3da2fc",
       "firm": "OpenAI",
@@ -1181,6 +1161,26 @@
       "summarySource": "rss",
       "aiLayers": [
         "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "constellation-energy-53dbb0324af7",
+      "contentHash": "851fab6f4e28eeacc64e94a43ec0c3cfffac2732cfa3cbba175392d2d4add5c6",
+      "firm": "Constellation Energy",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "SEC Filings (CEG 8-K)",
+      "sourceId": "constellation-sec-edgar",
+      "contentType": "filing",
+      "title": "Constellation Energy Corp. (CEG) Form 8-K — 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Official SEC EDGAR filing (8-K) filed by Constellation Energy Corp. on 2026-12-22. Accession: 0001868275-26-000134.",
+      "summarySource": "sec_json",
+      "aiLayers": [
+        "Power"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T23:21:37.190Z"
@@ -1512,7 +1512,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "a216b56428be3b0a1a8b07b90782c662998267882e34faa23d71ee64ba64125f",
+      "contentHash": "768e84bd92ca823effd94b42db1b6097e65e9c6998923dc73ba861bc8dbdf34f",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "0d8bd58fe33d555761244b21f0a91ec60ed875b10ee398e39b8036e4933b062b",
+      "contentHash": "d4a6c020f99831ff984804d3b47265be9f16ed5f57e7b3dc2758f6e52e07e04c",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1968,6 +1968,28 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "google-cloud-ed59c6981b2d",
       "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
       "firm": "Google Cloud",
@@ -2048,28 +2070,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
