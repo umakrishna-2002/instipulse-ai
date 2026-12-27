@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-27T13:39:27.681Z",
+  "generatedAt": "2026-12-27T22:29:35.637Z",
   "summary": {
     "totalItems": 751,
     "aiRelatedCount": 629,
     "byFirm": {
+      "Google DeepMind": 24,
       "Morgan Stanley": 41,
       "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
       "GitHub": 23,
-      "Google DeepMind": 23,
       "Blackstone": 10,
-      "AMD": 42,
+      "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
@@ -37,7 +37,7 @@
     },
     "byAiLayer": {
       "Datacenters": 180,
-      "Chip Development": 186,
+      "Chip Development": 185,
       "Compute": 316,
       "Power": 33
     }
@@ -249,7 +249,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "amd-tech-articles-html",
@@ -557,11 +557,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001868275.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001868275",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 4
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "openai-news-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "huggingface-blog-rss",
@@ -669,6 +669,26 @@
     }
   ],
   "items": [
+    {
+      "id": "google-deepmind-032d6f11ccb5",
+      "contentHash": "e5040aa9fd9db57f4562db62f82626af5eb9a54abba241fe871ff678731c614e",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-27T22:29:35.620Z"
+    },
     {
       "id": "morgan-stanley-5f24fec3428e",
       "contentHash": "ddc87f593dfb1f0de11d04bbe73962edcf080954e6467f2a65b069709364adf3",
@@ -1146,26 +1166,6 @@
       "firstSeenAt": "2026-12-22T23:21:37.190Z"
     },
     {
-      "id": "openai-ec4f82e39a01",
-      "contentHash": "141ddedcd66853a05c5462477e6acb4e2f74261d495f97b10acea01f6f3da2fc",
-      "firm": "OpenAI",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "OpenAI News",
-      "sourceId": "openai-news-rss",
-      "contentType": "article",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T23:21:37.190Z"
-    },
-    {
       "id": "constellation-energy-53dbb0324af7",
       "contentHash": "851fab6f4e28eeacc64e94a43ec0c3cfffac2732cfa3cbba175392d2d4add5c6",
       "firm": "Constellation Energy",
@@ -1181,6 +1181,26 @@
       "summarySource": "sec_json",
       "aiLayers": [
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T23:21:37.190Z"
+    },
+    {
+      "id": "openai-ec4f82e39a01",
+      "contentHash": "141ddedcd66853a05c5462477e6acb4e2f74261d495f97b10acea01f6f3da2fc",
+      "firm": "OpenAI",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "OpenAI News",
+      "sourceId": "openai-news-rss",
+      "contentType": "article",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T23:21:37.190Z"
@@ -1512,7 +1532,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "768e84bd92ca823effd94b42db1b6097e65e9c6998923dc73ba861bc8dbdf34f",
+      "contentHash": "f6c2055bb4a690718a1fd06a6ee7c55e1c8b6336ca915cb88639709c6d2f2b5e",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1772,7 +1792,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "d4a6c020f99831ff984804d3b47265be9f16ed5f57e7b3dc2758f6e52e07e04c",
+      "contentHash": "cfeae3cdc6734b7e3b79a4e83a71df672cf7d34ada9a57d3e6d43cd559b1eaba",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -8034,26 +8054,6 @@
       "firstSeenAt": "2026-12-09T03:50:34.591Z"
     },
     {
-      "id": "google-deepmind-9505ae212266",
-      "contentHash": "58adc441b8992b00d72e0aa416f4cfe1de9a12cd9cd88b6736162b38f63935c0",
-      "firm": "Google DeepMind",
-      "firmType": "Cloud & AI Labs",
-      "category": "cloud_labs",
-      "series": "Google DeepMind Blog",
-      "sourceId": "deepmind-blog-rss",
-      "contentType": "article",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "publishedAt": "2026-12-08T14:20:38.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-08T18:48:17.667Z"
-    },
-    {
       "id": "google-deepmind-b5d357114136",
       "contentHash": "8ac9d76ee5ed6fa80578dab6405d54e43234ad33308f8e0ebe6869237eb77ec8",
       "firm": "Google DeepMind",
@@ -8072,6 +8072,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-deepmind-9505ae212266",
+      "contentHash": "58adc441b8992b00d72e0aa416f4cfe1de9a12cd9cd88b6736162b38f63935c0",
+      "firm": "Google DeepMind",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Google DeepMind Blog",
+      "sourceId": "deepmind-blog-rss",
+      "contentType": "article",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-08T18:48:17.667Z"
     },
     {
       "id": "marvell-technology-782a49a4da66",
@@ -14882,27 +14902,6 @@
       "aiLayers": [
         "Datacenters",
         "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "amd-fd2958afcc5f",
-      "contentHash": "61eb3b70820b5dbc8c041ce965a88753130b59a26c0d004b78feaac76ae054ef",
-      "firm": "AMD",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "AMD Newsroom & Releases",
-      "sourceId": "amd-ir-rss",
-      "contentType": "press",
-      "title": "AMD to Acquire World Labs to Advance the Future of AI Compute",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-to-acquire-world-labs-to-advance-the-future-of-ai-compute",
-      "publishedAt": "2026-09-28T20:05:00.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"

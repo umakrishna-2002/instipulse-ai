@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-27T13:39:27.681Z",
+  "generatedAt": "2026-12-27T22:29:35.637Z",
   "summary": {
     "totalItems": 751,
     "aiRelatedCount": 629,
     "byFirm": {
+      "Google DeepMind": 24,
       "Morgan Stanley": 41,
       "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
       "GitHub": 23,
-      "Google DeepMind": 23,
       "Blackstone": 10,
-      "AMD": 42,
+      "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
@@ -37,7 +37,7 @@
     },
     "byAiLayer": {
       "Datacenters": 180,
-      "Chip Development": 186,
+      "Chip Development": 185,
       "Compute": 316,
       "Power": 33
     }
@@ -249,7 +249,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "amd-tech-articles-html",
@@ -557,11 +557,11 @@
       "type": "sec_json",
       "url": "https://data.sec.gov/submissions/CIK0001868275.json",
       "officialPageUrl": "https://www.sec.gov/edgar/browse/?CIK=0001868275",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 10,
       "filteredOut": 0,
-      "error": "fetch failed",
-      "retainedCount": 4
+      "error": null,
+      "retainedCount": 0
     },
     {
       "id": "openai-news-rss",
@@ -587,7 +587,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 11
+      "retainedCount": 12
     },
     {
       "id": "huggingface-blog-rss",
