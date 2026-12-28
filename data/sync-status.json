@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-27T22:29:35.637Z",
+  "generatedAt": "2026-12-28T16:58:08.986Z",
   "summary": {
-    "totalItems": 751,
-    "aiRelatedCount": 629,
+    "totalItems": 753,
+    "aiRelatedCount": 630,
     "byFirm": {
+      "AWS": 86,
+      "GitHub": 24,
+      "Morgan Stanley": 42,
+      "Google Cloud": 87,
       "Google DeepMind": 24,
-      "Morgan Stanley": 41,
-      "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
-      "GitHub": 23,
-      "Blackstone": 10,
+      "Blackstone": 9,
       "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
-      "Google Cloud": 86,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
       "Micron Technology": 10,
-      "Broadcom": 11,
+      "Broadcom": 10,
       "Oracle": 17,
       "Microsoft": 12,
       "BlackRock": 1,
@@ -36,8 +36,8 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 180,
-      "Chip Development": 185,
+      "Datacenters": 181,
+      "Chip Development": 184,
       "Compute": 316,
       "Power": 33
     }
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "ms-ideas-html",
@@ -288,7 +288,7 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "HTTP 403 Forbidden",
-      "retainedCount": 11
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 70
+      "retainedCount": 71
     },
     {
       "id": "meta-engineering-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 74
+      "retainedCount": 75
     },
     {
       "id": "oracle-oci-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "salesforce-news-rss",

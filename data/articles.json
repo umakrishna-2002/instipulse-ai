@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-27T22:29:35.637Z",
+  "generatedAt": "2026-12-28T16:58:08.986Z",
   "summary": {
-    "totalItems": 751,
-    "aiRelatedCount": 629,
+    "totalItems": 753,
+    "aiRelatedCount": 630,
     "byFirm": {
+      "AWS": 86,
+      "GitHub": 24,
+      "Morgan Stanley": 42,
+      "Google Cloud": 87,
       "Google DeepMind": 24,
-      "Morgan Stanley": 41,
-      "AWS": 85,
       "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
-      "GitHub": 23,
-      "Blackstone": 10,
+      "Blackstone": 9,
       "AMD": 41,
       "Constellation Energy": 4,
       "Meta": 53,
       "Hugging Face": 43,
-      "Google Cloud": 86,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
       "Micron Technology": 10,
-      "Broadcom": 11,
+      "Broadcom": 10,
       "Oracle": 17,
       "Microsoft": 12,
       "BlackRock": 1,
@@ -36,8 +36,8 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 180,
-      "Chip Development": 185,
+      "Datacenters": 181,
+      "Chip Development": 184,
       "Compute": 316,
       "Power": 33
     }
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "ms-ideas-html",
@@ -288,7 +288,7 @@
       "itemCount": 0,
       "filteredOut": 0,
       "error": "HTTP 403 Forbidden",
-      "retainedCount": 11
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 70
+      "retainedCount": 71
     },
     {
       "id": "meta-engineering-rss",
@@ -483,7 +483,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 74
+      "retainedCount": 75
     },
     {
       "id": "oracle-oci-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 13
+      "retainedCount": 14
     },
     {
       "id": "salesforce-news-rss",
@@ -669,6 +669,82 @@
     }
   ],
   "items": [
+    {
+      "id": "aws-948f3ef45844",
+      "contentHash": "b843dfdb697d0be195ea0a07bc3b1cf11cbf308dd9c167b120a777a44d3c1d58",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "publishedAt": "2026-12-28T16:30:45.000Z",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fal…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-28T16:58:08.968Z"
+    },
+    {
+      "id": "github-5cc9483ea98b",
+      "contentHash": "5462460435cfcef8d27588a1b4f7ff3e19161865e61e52669887f0909850c59d",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-28T16:58:08.968Z"
+    },
+    {
+      "id": "morgan-stanley-2934afa46b2b",
+      "contentHash": "7e9bac513079a7581ca6eb0382c8f6b667960ff239de73deff1267cfead50096",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: From Market Caution to Conviction",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/1b6c078b-b6f4-4119-848b-74c7687a0fe6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "Original Release Date: November 30, 2026 After months of uncertainty for investors, our CIO and Chief U.S. Equity Strategist Mike Wilson thinks it's time to shift gears and play offense. Listen to the episode here.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-28T16:58:08.968Z"
+    },
+    {
+      "id": "google-cloud-b6bc9855e016",
+      "contentHash": "737648e614f2344b338fa64a22aed077bbfdde05c9250c230554dea7b73086b2",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints. From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are constantly pushing boundaries. Together, we are building solutions and devices that ar…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-28T16:58:08.968Z"
+    },
     {
       "id": "google-deepmind-032d6f11ccb5",
       "contentHash": "e5040aa9fd9db57f4562db62f82626af5eb9a54abba241fe871ff678731c614e",
@@ -1532,7 +1608,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "f6c2055bb4a690718a1fd06a6ee7c55e1c8b6336ca915cb88639709c6d2f2b5e",
+      "contentHash": "a01bb4eaaba869c0704c8d47064f8471c69b04700a8705d00f0a91a3ffe5e024",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1792,7 +1868,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "cfeae3cdc6734b7e3b79a4e83a71df672cf7d34ada9a57d3e6d43cd559b1eaba",
+      "contentHash": "14f9054ea4be34b87ec882a50d66e3ea388deea9c0124c4dfbfb5b34934dd37a",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -14866,47 +14942,6 @@
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
-      "id": "broadcom-88cc9d164e27",
-      "contentHash": "bd2991e7d958c31742bb2f58eeaa73a1b6eb9f6b894dc6e875bbce4418e9d315",
-      "firm": "Broadcom",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Broadcom AI Infrastructure News",
-      "sourceId": "broadcom-ir-rss",
-      "contentType": "press",
-      "title": "AST Completes Singapore's First High-End FC-BGA Substrate Facility to Meet Growing AI Chip Demand",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/ast-completes-singapores-first-high-end-fc-bga-substrate",
-      "publishedAt": "2026-09-29T13:00:00.000Z",
-      "summary": "First Flip Chip Ball Grid Array (FC-BGA) substrate production facility in Singapore Addresses one of the most critical supply chain capacity constraints of the semiconductor industry Diversifies Singapore’s semiconductor ecosystem beyond current wafer fab, IC design and assembly operations. 29",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "blackstone-b89a4e002aac",
-      "contentHash": "c317b52d5d5882e1b8eba21dada61d401ed71596f5c271c073d2a2f436102cbd",
-      "firm": "Blackstone",
-      "firmType": "Private Equity",
-      "category": "financial",
-      "series": "Inside Blackstone",
-      "sourceId": "blackstone-podcast-rss",
-      "contentType": "podcast",
-      "title": "Former Google CEO Eric Schmidt: The Road to Superintelligence",
-      "url": "https://insideblackstone.podbean.com/e/ericschmidt/",
-      "publishedAt": "2026-09-29T06:00:00.000Z",
-      "summary": "On Inside Blackstone, host Christine Anderson sits down with Relativity Space CEO & former Google CEO Eric Schmidt on the AI data center build-out, what he thinks about Silicon Valley’s timeline for superintelligence, what it takes to be an AI-native CEO, and explains why deep reasoning should be the #1 thing that young people study today. From Blackstone,…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
       "id": "google-79708618d872",
       "contentHash": "f9cb6295cd7ce9d70500452abf46df753d5164eba06f43845502718c4b7544e4",
       "firm": "Google",
@@ -15384,7 +15419,7 @@
     },
     {
       "id": "j-p-morgan-f5a4fdcb9f1e",
-      "contentHash": "bcacb34ed60315a0fc411ade672f7de9d25ee32652607e452e93786e04fc6cb1",
+      "contentHash": "bc49802dc80a88c72cb0b806c217ee6470cb094479c24bc1ec18265985762fb4",
       "firm": "J.P. Morgan",
       "firmType": "Asset Manager",
       "category": "financial",
@@ -15394,10 +15429,12 @@
       "title": "J.P. Morgan Insights - Weekly Market Recap",
       "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/weekly-market-recap/",
       "publishedAt": null,
-      "summary": "This week's chart highlights the Christmas basket rising 1.7% in 2026 as goods inflation cooled, while labor costs kept services prices elevated. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
+      "summary": "This week's chart highlights digital infrastructure’s share of private infrastructure rising from 3.5% in 2016 to 30%, driven by the AI boom. The J.P. Morgan Guide to the Markets illustrates a comprehensive array of market and economic histories, trends and statistics through clear charts and graphs.",
       "summarySource": "html",
-      "aiLayers": [],
-      "isAiRelated": false,
+      "aiLayers": [
+        "Datacenters"
+      ],
+      "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
     },
     {
