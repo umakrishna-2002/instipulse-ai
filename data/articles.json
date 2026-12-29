@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-28T16:58:08.986Z",
+  "generatedAt": "2026-12-29T02:00:41.555Z",
   "summary": {
-    "totalItems": 753,
-    "aiRelatedCount": 630,
+    "totalItems": 756,
+    "aiRelatedCount": 633,
     "byFirm": {
-      "AWS": 86,
+      "AWS": 88,
+      "Meta": 54,
       "GitHub": 24,
       "Morgan Stanley": 42,
       "Google Cloud": 87,
@@ -15,7 +16,6 @@
       "Blackstone": 9,
       "AMD": 41,
       "Constellation Energy": 4,
-      "Meta": 53,
       "Hugging Face": 43,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 181,
       "Chip Development": 184,
-      "Compute": 316,
+      "Compute": 317,
       "Power": 33
     }
   },
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 71
+      "retainedCount": 73
     },
     {
       "id": "meta-engineering-rss",
@@ -418,7 +418,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 8
+      "retainedCount": 9
     },
     {
       "id": "meta-newsroom-rss",
@@ -669,6 +669,62 @@
     }
   ],
   "items": [
+    {
+      "id": "aws-fb8d2aa2a200",
+      "contentHash": "a517442916abc7cf00a5aa7e713e4d06b4e20c82f7b3f23b687d0a80cb030c69",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T02:00:41.533Z"
+    },
+    {
+      "id": "aws-6f668df675ed",
+      "contentHash": "b10fb4c6326a226e347017f5d4491624245fabcaca8b309f224c31376c685178",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T02:00:41.533Z"
+    },
+    {
+      "id": "meta-b45416deaa93",
+      "contentHash": "e912154946b4c83bbb763c9c5f1d11fbfaea891a4ded73cd16b82dab84fcc55f",
+      "firm": "Meta",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Engineering at Meta",
+      "sourceId": "meta-engineering-rss",
+      "contentType": "article",
+      "title": "Astryx: Building a Design System With the Community",
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "publishedAt": "2026-12-28T17:00:17.000Z",
+      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read M…",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T02:00:41.533Z"
+    },
     {
       "id": "aws-948f3ef45844",
       "contentHash": "b843dfdb697d0be195ea0a07bc3b1cf11cbf308dd9c167b120a777a44d3c1d58",
@@ -1608,7 +1664,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "a01bb4eaaba869c0704c8d47064f8471c69b04700a8705d00f0a91a3ffe5e024",
+      "contentHash": "b876ff6f58f52635282dc347faf8aed26c8939488d4646621b323aff67f3c8d1",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1868,7 +1924,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "14f9054ea4be34b87ec882a50d66e3ea388deea9c0124c4dfbfb5b34934dd37a",
+      "contentHash": "dfcfa20b848bf81136b28f06e8e7fa20e45fa8ac12a2e8cb4f326d6cbfe29fa2",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
