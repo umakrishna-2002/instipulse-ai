@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-29T02:00:41.555Z",
+  "generatedAt": "2026-12-29T15:14:39.579Z",
   "summary": {
-    "totalItems": 756,
-    "aiRelatedCount": 633,
+    "totalItems": 759,
+    "aiRelatedCount": 636,
     "byFirm": {
+      "Databricks": 60,
+      "Morgan Stanley": 43,
       "AWS": 88,
       "Meta": 54,
       "GitHub": 24,
-      "Morgan Stanley": 42,
       "Google Cloud": 87,
       "Google DeepMind": 24,
-      "Databricks": 58,
       "Equinix": 17,
       "OpenAI": 59,
       "Blackstone": 9,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 181,
       "Chip Development": 184,
-      "Compute": 317,
+      "Compute": 319,
       "Power": 33
     }
   },
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 16
+      "retainedCount": 17
     },
     {
       "id": "ms-ideas-html",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 48
+      "retainedCount": 50
     },
     {
       "id": "github-blog-rss",
@@ -669,6 +669,64 @@
     }
   ],
   "items": [
+    {
+      "id": "databricks-378c3c84a2bf",
+      "contentHash": "72956046d409be6c7d7dc5440f9a30831748518ef50cb96cccebce0142a7c6ea",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "How a global trading firm runs real-time dashboards on 100x more data",
+      "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+      "publishedAt": "2026-12-29T14:33:44.000Z",
+      "summary": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T15:14:39.562Z"
+    },
+    {
+      "id": "morgan-stanley-0bbbc9dec1e2",
+      "contentHash": "cb861f49c1b2c7ae3b4075ac8ef097553738bcd24351392535928bc78a963b37",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: The Tension Between Equities and Bonds",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/9d6d9152-a1bd-4062-94f4-3161067cd2b7.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "Original Release Date: October 2, 2026 Our Global Head of Fixed Income Research Andrew Sheets examines what rising rates could mean for equity valuations, earnings and investor appetite.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T15:14:39.562Z"
+    },
+    {
+      "id": "databricks-bbe345b0b4fb",
+      "contentHash": "6d88ba5699280f86f86dc3e4e377836e4059434ceb7e0202f7f1cff545798ea3",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Deconstructing Lakebase",
+      "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+      "publishedAt": "2026-12-28T23:23:59.000Z",
+      "summary": "This post is adapted from this talk at PGConf.EU 2026. Databricks Lakebase is a fully...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T15:14:39.562Z"
+    },
     {
       "id": "aws-fb8d2aa2a200",
       "contentHash": "a517442916abc7cf00a5aa7e713e4d06b4e20c82f7b3f23b687d0a80cb030c69",
@@ -1664,7 +1722,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "b876ff6f58f52635282dc347faf8aed26c8939488d4646621b323aff67f3c8d1",
+      "contentHash": "d5fd539f30173db1c216b745a2753f6fe7c57760aba164836e550718bf5fcd00",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1924,7 +1982,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "dfcfa20b848bf81136b28f06e8e7fa20e45fa8ac12a2e8cb4f326d6cbfe29fa2",
+      "contentHash": "0bb8f6a4b0e0906fb7d1994e497b9c983e5cc53889d36975770855671b6d2ec7",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
