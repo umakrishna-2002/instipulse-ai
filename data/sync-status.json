@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T15:14:39.579Z",
+  "generatedAt": "2026-12-29T23:48:31.248Z",
   "summary": {
-    "totalItems": 759,
-    "aiRelatedCount": 636,
+    "totalItems": 763,
+    "aiRelatedCount": 640,
     "byFirm": {
-      "Databricks": 60,
+      "Databricks": 61,
+      "AWS": 90,
+      "GitHub": 25,
       "Morgan Stanley": 43,
-      "AWS": 88,
+      "AMD": 42,
       "Meta": 54,
-      "GitHub": 24,
       "Google Cloud": 87,
       "Google DeepMind": 24,
       "Equinix": 17,
       "OpenAI": 59,
       "Blackstone": 9,
-      "AMD": 41,
       "Constellation Energy": 4,
       "Hugging Face": 43,
       "J.P. Morgan": 9,
@@ -22,7 +22,7 @@
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
-      "Micron Technology": 10,
+      "Micron Technology": 9,
       "Broadcom": 10,
       "Oracle": 17,
       "Microsoft": 12,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 181,
       "Chip Development": 184,
-      "Compute": 319,
+      "Compute": 321,
       "Power": 33
     }
   },
@@ -275,7 +275,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 24
     },
     {
       "id": "broadcom-ir-rss",
@@ -314,7 +314,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "micron-blog-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 73
+      "retainedCount": 75
     },
     {
       "id": "meta-engineering-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 50
+      "retainedCount": 51
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "salesforce-news-rss",

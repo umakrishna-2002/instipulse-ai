@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T15:14:39.579Z",
+  "generatedAt": "2026-12-29T23:48:31.248Z",
   "summary": {
-    "totalItems": 759,
-    "aiRelatedCount": 636,
+    "totalItems": 763,
+    "aiRelatedCount": 640,
     "byFirm": {
-      "Databricks": 60,
+      "Databricks": 61,
+      "AWS": 90,
+      "GitHub": 25,
       "Morgan Stanley": 43,
-      "AWS": 88,
+      "AMD": 42,
       "Meta": 54,
-      "GitHub": 24,
       "Google Cloud": 87,
       "Google DeepMind": 24,
       "Equinix": 17,
       "OpenAI": 59,
       "Blackstone": 9,
-      "AMD": 41,
       "Constellation Energy": 4,
       "Hugging Face": 43,
       "J.P. Morgan": 9,
@@ -22,7 +22,7 @@
       "Salesforce": 28,
       "NVIDIA": 50,
       "Arm": 3,
-      "Micron Technology": 10,
+      "Micron Technology": 9,
       "Broadcom": 10,
       "Oracle": 17,
       "Microsoft": 12,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 181,
       "Chip Development": 184,
-      "Compute": 319,
+      "Compute": 321,
       "Power": 33
     }
   },
@@ -275,7 +275,7 @@
       "itemCount": 9,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 23
+      "retainedCount": 24
     },
     {
       "id": "broadcom-ir-rss",
@@ -314,7 +314,7 @@
       "itemCount": 9,
       "filteredOut": 1,
       "error": null,
-      "retainedCount": 1
+      "retainedCount": 0
     },
     {
       "id": "micron-blog-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 73
+      "retainedCount": 75
     },
     {
       "id": "meta-engineering-rss",
@@ -613,7 +613,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 50
+      "retainedCount": 51
     },
     {
       "id": "github-blog-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 14
+      "retainedCount": 15
     },
     {
       "id": "salesforce-news-rss",
@@ -670,6 +670,82 @@
   ],
   "items": [
     {
+      "id": "databricks-9a4cce3a121b",
+      "contentHash": "5998d14ca6159b38594672f4c301a5e8d8ed1e7eb35ed5b704cf2859799c5312",
+      "firm": "Databricks",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Databricks Blog",
+      "sourceId": "databricks-blog-rss",
+      "contentType": "article",
+      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+      "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "publishedAt": "2026-12-29T20:22:38.000Z",
+      "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T23:48:31.225Z"
+    },
+    {
+      "id": "aws-a8cc64be0919",
+      "contentHash": "b979e18d433e37b902c6392915b8fc1f47d49f197540a152589735adccbcb034",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "publishedAt": "2026-12-29T16:52:04.000Z",
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T23:48:31.225Z"
+    },
+    {
+      "id": "aws-505a7798cce5",
+      "contentHash": "903a9d614a880b05c866e5c9b9e9fc8a7edb4d8b35f12d6b70d61b82a9c04353",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "publishedAt": "2026-12-29T16:50:05.000Z",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T23:48:31.225Z"
+    },
+    {
+      "id": "github-9b3f1d9c2853",
+      "contentHash": "44b48df9a7381dd56664d250caa625b8baa62cca257247b5aa032ee769583f7c",
+      "firm": "GitHub",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "The GitHub Blog",
+      "sourceId": "github-blog-rss",
+      "contentType": "article",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T23:48:31.225Z"
+    },
+    {
       "id": "databricks-378c3c84a2bf",
       "contentHash": "72956046d409be6c7d7dc5440f9a30831748518ef50cb96cccebce0142a7c6ea",
       "firm": "Databricks",
@@ -706,6 +782,26 @@
       "aiLayers": [],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-29T15:14:39.562Z"
+    },
+    {
+      "id": "amd-6bde399e47ce",
+      "contentHash": "23c8e76319bb8561b076dcf8bd7cecda53c9828a14bc05c8de41c01a0c7d6331",
+      "firm": "AMD",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "AMD Blogs",
+      "sourceId": "amd-blogs-html",
+      "contentType": "article",
+      "title": "Run Muse Glimmer 1.5 on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+      "url": "https://www.amd.com/en/blogs/2026/run-muse-glimmer-15-on-amd-ryzen-ai-max-agentic-pcs.html",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Muse Glimmer 1.5 has launched with support from AMD, giving users a way to run Meta's newest open model locally on AMD powered PCs and workstations.",
+      "summarySource": "html",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-29T23:48:31.225Z"
     },
     {
       "id": "databricks-bbe345b0b4fb",
@@ -1722,7 +1818,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "d5fd539f30173db1c216b745a2753f6fe7c57760aba164836e550718bf5fcd00",
+      "contentHash": "f14f87b8fd5b08511038792a0ead77d36e7dc9e960415c2f89c55c3ba18eaec1",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -1982,7 +2078,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "0bb8f6a4b0e0906fb7d1994e497b9c983e5cc53889d36975770855671b6d2ec7",
+      "contentHash": "29c2fbcc30874ca60d5be3bdf43d60acedec1922473fb6cf37665e96dc17f7f9",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -15028,26 +15124,6 @@
       "url": "https://blog.palantir.com/early-talent-hiring-at-palantir-c7388f1fdab7?source=rss----3c87dc14372f---4",
       "publishedAt": "2026-10-02T20:28:41.000Z",
       "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "micron-technology-78d1c102e7d0",
-      "contentHash": "536b169e8f447717daa2fd4a9553c45ae5916fa4601bf69993d660567f0defa7",
-      "firm": "Micron Technology",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Micron News & Memory Releases",
-      "sourceId": "micron-ir-rss",
-      "contentType": "press",
-      "title": "Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results",
-      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-fiscal-fourth-quarter-and",
-      "publishedAt": "2026-09-30T20:01:27.000Z",
-      "summary": "AI-driven demand and strong operational execution position Micron for a record fiscal 2027 BOISE, Idaho, Sept. 30, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced results for its fourth quarter and full year of fiscal 2026, which ended September 3, 2026.",
       "summarySource": "rss",
       "aiLayers": [
         "Chip Development"
