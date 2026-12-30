@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T14:32:57.893Z",
+  "generatedAt": "2026-12-30T23:49:45.174Z",
   "summary": {
-    "totalItems": 764,
-    "aiRelatedCount": 641,
+    "totalItems": 769,
+    "aiRelatedCount": 644,
     "byFirm": {
+      "AWS": 94,
+      "GitHub": 26,
       "Morgan Stanley": 44,
       "Databricks": 61,
-      "AWS": 90,
-      "GitHub": 25,
       "AMD": 42,
       "Meta": 54,
       "Google Cloud": 87,
@@ -38,7 +38,7 @@
     "byAiLayer": {
       "Datacenters": 182,
       "Chip Development": 184,
-      "Compute": 322,
+      "Compute": 323,
       "Power": 34
     }
   },
@@ -76,11 +76,11 @@
       "type": "rss",
       "url": "https://rss.art19.com/thoughts-on-the-market",
       "officialPageUrl": "https://www.morganstanley.com/ideas/thoughts-on-the-market",
-      "status": "ok",
-      "itemCount": 25,
+      "status": "error",
+      "itemCount": 0,
       "filteredOut": 0,
-      "error": null,
-      "retainedCount": 18
+      "error": "This operation was aborted",
+      "retainedCount": 43
     },
     {
       "id": "ms-ideas-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 1
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 10
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 75
+      "retainedCount": 79
     },
     {
       "id": "meta-engineering-rss",
@@ -626,7 +626,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 15
+      "retainedCount": 16
     },
     {
       "id": "salesforce-news-rss",
