@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T23:48:31.248Z",
+  "generatedAt": "2026-12-30T14:32:57.893Z",
   "summary": {
-    "totalItems": 763,
-    "aiRelatedCount": 640,
+    "totalItems": 764,
+    "aiRelatedCount": 641,
     "byFirm": {
+      "Morgan Stanley": 44,
       "Databricks": 61,
       "AWS": 90,
       "GitHub": 25,
-      "Morgan Stanley": 43,
       "AMD": 42,
       "Meta": 54,
       "Google Cloud": 87,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 181,
+      "Datacenters": 182,
       "Chip Development": 184,
-      "Compute": 321,
-      "Power": 33
+      "Compute": 322,
+      "Power": 34
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "ms-ideas-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 10
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ai-infra-html",
@@ -669,6 +669,28 @@
     }
   ],
   "items": [
+    {
+      "id": "morgan-stanley-236e07adaf40",
+      "contentHash": "caa5d368422bcc259ebc4969219e192e654e6ede0a7d3f5b6d6e3316526b4103",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: Midterms Could Delay the AI Buildout, Not Derail It",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/002830ac-fd65-4c93-bae9-e3fe136a1bf1.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "Original Release Date: November 11, 2026 Concerns over electricity bills and water use are turning into political action. Our Head of Public Policy Research Ariana Salvatore breaks down what the midterms mean for the data center pipeline, hyperscaler CapEx and investors.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-30T14:32:57.876Z"
+    },
     {
       "id": "databricks-9a4cce3a121b",
       "contentHash": "5998d14ca6159b38594672f4c301a5e8d8ed1e7eb35ed5b704cf2859799c5312",
@@ -1818,7 +1840,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "f14f87b8fd5b08511038792a0ead77d36e7dc9e960415c2f89c55c3ba18eaec1",
+      "contentHash": "8e7964254a342a2013970fad2f88021d6e153599da1ed854aa0bf017f8dc0eed",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2078,7 +2100,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "29c2fbcc30874ca60d5be3bdf43d60acedec1922473fb6cf37665e96dc17f7f9",
+      "contentHash": "2cd98abaa0726548e573f0876abb22508448bfbf3ff3072f308bc4be53376de3",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",

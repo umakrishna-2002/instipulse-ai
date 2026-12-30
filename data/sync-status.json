@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T23:48:31.248Z",
+  "generatedAt": "2026-12-30T14:32:57.893Z",
   "summary": {
-    "totalItems": 763,
-    "aiRelatedCount": 640,
+    "totalItems": 764,
+    "aiRelatedCount": 641,
     "byFirm": {
+      "Morgan Stanley": 44,
       "Databricks": 61,
       "AWS": 90,
       "GitHub": 25,
-      "Morgan Stanley": 43,
       "AMD": 42,
       "Meta": 54,
       "Google Cloud": 87,
@@ -36,10 +36,10 @@
       "Fidelity": 2
     },
     "byAiLayer": {
-      "Datacenters": 181,
+      "Datacenters": 182,
       "Chip Development": 184,
-      "Compute": 321,
-      "Power": 33
+      "Compute": 322,
+      "Power": 34
     }
   },
   "sourceStatus": [
@@ -80,7 +80,7 @@
       "itemCount": 25,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 17
+      "retainedCount": 18
     },
     {
       "id": "ms-ideas-html",
@@ -284,11 +284,11 @@
       "type": "rss",
       "url": "https://investors.broadcom.com/rss/news-releases.xml",
       "officialPageUrl": "https://www.broadcom.com/company/news/articles/ai-infrastructure",
-      "status": "error",
-      "itemCount": 0,
-      "filteredOut": 0,
-      "error": "HTTP 403 Forbidden",
-      "retainedCount": 10
+      "status": "ok",
+      "itemCount": 9,
+      "filteredOut": 1,
+      "error": null,
+      "retainedCount": 1
     },
     {
       "id": "broadcom-ai-infra-html",
