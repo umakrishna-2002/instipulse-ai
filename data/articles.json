@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:49:45.174Z",
+  "generatedAt": "2026-12-31T14:44:38.034Z",
   "summary": {
     "totalItems": 769,
     "aiRelatedCount": 644,
@@ -1932,7 +1932,7 @@
     },
     {
       "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "afcb36b0f591114de782eb952ee34251ca83f7db45752120c30f6cb7618059c2",
+      "contentHash": "def13c681d1d1c8ccbbdbc9486bc92da9fb0022f12d316515e7180fa317deb87",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2169,7 +2169,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "52f8e72bb75e1c6640c7f926c75365f6e878a96b95dfc170aa8c44518f3fd4b5",
+      "contentHash": "c3655c08c00964e1abf244b771a296a9ee1bd729320ba51c74e6fb9e423ff6e6",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
