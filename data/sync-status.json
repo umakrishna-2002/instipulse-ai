@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-31T14:44:38.034Z",
+  "generatedAt": "2026-12-31T23:45:15.870Z",
   "summary": {
-    "totalItems": 769,
-    "aiRelatedCount": 644,
+    "totalItems": 771,
+    "aiRelatedCount": 645,
     "byFirm": {
-      "AWS": 94,
+      "AWS": 95,
+      "Morgan Stanley": 45,
       "GitHub": 26,
-      "Morgan Stanley": 44,
+      "Hugging Face": 44,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -16,7 +17,6 @@
       "OpenAI": 59,
       "Blackstone": 9,
       "Constellation Energy": 4,
-      "Hugging Face": 43,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
@@ -29,7 +29,7 @@
       "BlackRock": 1,
       "Digital Realty": 8,
       "Marvell Technology": 6,
-      "Palantir": 4,
+      "Palantir": 3,
       "Vertiv": 5,
       "Intel": 2,
       "Google": 22,
@@ -37,8 +37,8 @@
     },
     "byAiLayer": {
       "Datacenters": 182,
-      "Chip Development": 184,
-      "Compute": 323,
+      "Chip Development": 183,
+      "Compute": 324,
       "Power": 34
     }
   },
@@ -76,11 +76,11 @@
       "type": "rss",
       "url": "https://rss.art19.com/thoughts-on-the-market",
       "officialPageUrl": "https://www.morganstanley.com/ideas/thoughts-on-the-market",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 25,
       "filteredOut": 0,
-      "error": "This operation was aborted",
-      "retainedCount": 43
+      "error": null,
+      "retainedCount": 19
     },
     {
       "id": "ms-ideas-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 79
+      "retainedCount": 80
     },
     {
       "id": "meta-engineering-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 31
+      "retainedCount": 32
     },
     {
       "id": "databricks-blog-rss",

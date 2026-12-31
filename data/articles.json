@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-31T14:44:38.034Z",
+  "generatedAt": "2026-12-31T23:45:15.870Z",
   "summary": {
-    "totalItems": 769,
-    "aiRelatedCount": 644,
+    "totalItems": 771,
+    "aiRelatedCount": 645,
     "byFirm": {
-      "AWS": 94,
+      "AWS": 95,
+      "Morgan Stanley": 45,
       "GitHub": 26,
-      "Morgan Stanley": 44,
+      "Hugging Face": 44,
       "Databricks": 61,
       "AMD": 42,
       "Meta": 54,
@@ -16,7 +17,6 @@
       "OpenAI": 59,
       "Blackstone": 9,
       "Constellation Energy": 4,
-      "Hugging Face": 43,
       "J.P. Morgan": 9,
       "Microsoft Azure": 17,
       "Salesforce": 28,
@@ -29,7 +29,7 @@
       "BlackRock": 1,
       "Digital Realty": 8,
       "Marvell Technology": 6,
-      "Palantir": 4,
+      "Palantir": 3,
       "Vertiv": 5,
       "Intel": 2,
       "Google": 22,
@@ -37,8 +37,8 @@
     },
     "byAiLayer": {
       "Datacenters": 182,
-      "Chip Development": 184,
-      "Compute": 323,
+      "Chip Development": 183,
+      "Compute": 324,
       "Power": 34
     }
   },
@@ -76,11 +76,11 @@
       "type": "rss",
       "url": "https://rss.art19.com/thoughts-on-the-market",
       "officialPageUrl": "https://www.morganstanley.com/ideas/thoughts-on-the-market",
-      "status": "error",
-      "itemCount": 0,
+      "status": "ok",
+      "itemCount": 25,
       "filteredOut": 0,
-      "error": "This operation was aborted",
-      "retainedCount": 43
+      "error": null,
+      "retainedCount": 19
     },
     {
       "id": "ms-ideas-html",
@@ -405,7 +405,7 @@
       "itemCount": 15,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 79
+      "retainedCount": 80
     },
     {
       "id": "meta-engineering-rss",
@@ -600,7 +600,7 @@
       "itemCount": 12,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 31
+      "retainedCount": 32
     },
     {
       "id": "databricks-blog-rss",
@@ -669,6 +669,42 @@
     }
   ],
   "items": [
+    {
+      "id": "aws-a46ed3d212ee",
+      "contentHash": "70d488cacdcd00840033d7b04198df119d15baa8ca76a95c7739a94263e2245b",
+      "firm": "AWS",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "AWS Machine Learning Blog",
+      "sourceId": "aws-ml-rss",
+      "contentType": "article",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "publishedAt": "2026-12-31T17:56:15.000Z",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": false,
+      "firstSeenAt": "2026-12-31T23:45:15.846Z"
+    },
+    {
+      "id": "morgan-stanley-d130e5882743",
+      "contentHash": "376fcbae8c0eb58992810e5e6ca0bf4a85c9a539dff6536dd720df6463354933",
+      "firm": "Morgan Stanley",
+      "firmType": "Investment Bank",
+      "category": "financial",
+      "series": "Thoughts on the Market",
+      "sourceId": "ms-thoughts-rss",
+      "contentType": "podcast",
+      "title": "Special Encore: The Fed's Path to More Hikes",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/a4002d8d-a338-4a68-81f2-756c0e924598.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "summary": "Original Release Date: December 10, 2026 November inflation data came in as expected a day after the Fed raised interest rates and signaled more hikes in 2027. Our Global Head of Macro Strategy Matthew Hornbach and Chief U.S. Economist Michael Gapen discuss what the Fed’s decision and the inflation figures could mean for markets.",
+      "summarySource": "rss",
+      "aiLayers": [],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:45:15.846Z"
+    },
     {
       "id": "aws-d232e150b7fb",
       "contentHash": "564d267332f4b744348aa6f52093ecd5fb6b0ce2130ee8377aecf8979b747e40",
@@ -782,6 +818,26 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-30T14:32:57.876Z"
+    },
+    {
+      "id": "hugging-face-294a15c84f76",
+      "contentHash": "08be3a0a0a83e412c8b4cf93b6ba8799d62721eb9e729ed4407502be27eca972",
+      "firm": "Hugging Face",
+      "firmType": "Cloud & AI Labs",
+      "category": "cloud_labs",
+      "series": "Hugging Face Blog",
+      "sourceId": "huggingface-blog-rss",
+      "contentType": "article",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "summary": "",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-31T23:45:15.846Z"
     },
     {
       "id": "databricks-9a4cce3a121b",
@@ -1908,6 +1964,28 @@
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "09f1b6b25285ebb3d23cc34bd98cf196c970131b5c4b73c8a19c7f97d014eb76",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
       "id": "google-cloud-72fe205ea027",
       "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
       "firm": "Google Cloud",
@@ -1926,28 +2004,6 @@
         "Chip Development",
         "Compute",
         "Power"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:51:14.436Z"
-    },
-    {
-      "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "def13c681d1d1c8ccbbdbc9486bc92da9fb0022f12d316515e7180fa317deb87",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
@@ -2168,26 +2224,6 @@
       "firstSeenAt": "2026-12-21T15:48:34.095Z"
     },
     {
-      "id": "google-cloud-58f40d37108d",
-      "contentHash": "c3655c08c00964e1abf244b771a296a9ee1bd729320ba51c74e6fb9e423ff6e6",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-      "publishedAt": "2026-12-18T21:30:00.000Z",
-      "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
       "id": "morgan-stanley-bf44bbbd2c93",
       "contentHash": "5ab8278c5a9319376804bde5fe75c8fcc8362fb831d1a46727ab80b3562ab576",
       "firm": "Morgan Stanley",
@@ -2206,6 +2242,26 @@
         "Chip Development",
         "Compute",
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-58f40d37108d",
+      "contentHash": "870bad19cfc8f495f45a15df960aa54573f14846d46860db94a0f5b089851496",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+      "publishedAt": "2026-12-18T21:30:00.000Z",
+      "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning just to find the right code. To address this, we are introducing Spanner code graph…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
@@ -2388,28 +2444,6 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
       "id": "google-cloud-ed59c6981b2d",
       "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
       "firm": "Google Cloud",
@@ -2431,6 +2465,28 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
+    },
+    {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "google-cloud-513eb914b1c5",
@@ -15221,26 +15277,6 @@
       "summarySource": "sec_json",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-04T11:21:11.254Z"
-    },
-    {
-      "id": "palantir-70b9c034a53a",
-      "contentHash": "4a03d0e7a1f35bcf335d0363f18a1514fe4689678a7424d11de620fc04912be9",
-      "firm": "Palantir",
-      "firmType": "Applications",
-      "category": "applications",
-      "series": "Palantir Blog",
-      "sourceId": "palantir-blog-rss",
-      "contentType": "article",
-      "title": "Early Talent Hiring at Palantir",
-      "url": "https://blog.palantir.com/early-talent-hiring-at-palantir-c7388f1fdab7?source=rss----3c87dc14372f---4",
-      "publishedAt": "2026-10-02T20:28:41.000Z",
-      "summary": "",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-04T11:21:11.254Z"
