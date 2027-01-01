@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:45:15.870Z",
+  "generatedAt": "2027-01-01T15:10:29.545Z",
   "summary": {
     "totalItems": 771,
     "aiRelatedCount": 645,
@@ -1964,28 +1964,6 @@
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
-      "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "09f1b6b25285ebb3d23cc34bd98cf196c970131b5c4b73c8a19c7f97d014eb76",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:51:14.436Z"
-    },
-    {
       "id": "google-cloud-72fe205ea027",
       "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
       "firm": "Google Cloud",
@@ -2004,6 +1982,28 @@
         "Chip Development",
         "Compute",
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "2005e4ff3e279d2e0ec3ab7d6a3111e9bd75157bf86b03c8b8b7ccc1c3625712",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
@@ -2248,7 +2248,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "870bad19cfc8f495f45a15df960aa54573f14846d46860db94a0f5b089851496",
+      "contentHash": "104bd6a406988c531c9785a624cc11fbb13f7975352a34a16e40b553782f2b9c",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2444,6 +2444,28 @@
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
+      "id": "google-cloud-a3af6bbb8928",
+      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
       "id": "google-cloud-ed59c6981b2d",
       "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
       "firm": "Google Cloud",
@@ -2465,28 +2487,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-05T05:54:09.131Z"
-    },
-    {
-      "id": "google-cloud-a3af6bbb8928",
-      "contentHash": "bea71b1fe956b0f852a2591fa133da0b9d3c4aa2aa2ffcc3c1e054d1a94e0b7a",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Gene…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "google-cloud-513eb914b1c5",
