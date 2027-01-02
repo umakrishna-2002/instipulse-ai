@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:53:36.566Z",
+  "generatedAt": "2027-01-02T13:55:23.643Z",
   "summary": {
     "totalItems": 771,
     "aiRelatedCount": 645,
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 33
+      "retainedCount": 23
     },
     {
       "id": "amd-ir-rss",
@@ -310,11 +310,11 @@
       "type": "rss",
       "url": "https://micron.gcs-web.com/rss/news-releases.xml",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 0
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 9
     },
     {
       "id": "micron-blog-html",
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "This operation was aborted",
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:53:36.566Z",
+  "generatedAt": "2027-01-02T13:55:23.643Z",
   "summary": {
     "totalItems": 771,
     "aiRelatedCount": 645,
@@ -236,7 +236,7 @@
       "itemCount": 10,
       "filteredOut": 0,
       "error": null,
-      "retainedCount": 33
+      "retainedCount": 23
     },
     {
       "id": "amd-ir-rss",
@@ -310,11 +310,11 @@
       "type": "rss",
       "url": "https://micron.gcs-web.com/rss/news-releases.xml",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "ok",
-      "itemCount": 9,
-      "filteredOut": 1,
-      "error": null,
-      "retainedCount": 0
+      "status": "error",
+      "itemCount": 0,
+      "filteredOut": 0,
+      "error": "HTTP 403 Forbidden",
+      "retainedCount": 9
     },
     {
       "id": "micron-blog-html",
@@ -323,10 +323,10 @@
       "type": "html",
       "url": "https://in.micron.com/about/blog",
       "officialPageUrl": "https://in.micron.com/about/blog",
-      "status": "error",
+      "status": "empty",
       "itemCount": 0,
       "filteredOut": 0,
-      "error": "This operation was aborted",
+      "error": "Fetched successfully but no matching article links were extracted (page may be JS-rendered).",
       "retainedCount": 0
     },
     {
@@ -1964,28 +1964,6 @@
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
     },
     {
-      "id": "google-cloud-68c5b1fe7f9d",
-      "contentHash": "fc525c48de0b902f0869a2bbd1bfddbf843447d049b2bfe8da4ecfab42a8ca5f",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
-      "contentType": "article",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Datacenters",
-        "Chip Development",
-        "Compute"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-22T00:51:14.436Z"
-    },
-    {
       "id": "google-cloud-72fe205ea027",
       "contentHash": "fce446f93aeeb00c63336cd4f2875bfb67c674ce709a8457803721576f53ccc9",
       "firm": "Google Cloud",
@@ -2004,6 +1982,28 @@
         "Chip Development",
         "Compute",
         "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-22T00:51:14.436Z"
+    },
+    {
+      "id": "google-cloud-68c5b1fe7f9d",
+      "contentHash": "b1efb0ba6be41e9e5544be1ab838030a840ba8d3bf778f842b6d0dfda3ebf096",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, y…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-22T00:51:14.436Z"
@@ -2248,7 +2248,7 @@
     },
     {
       "id": "google-cloud-58f40d37108d",
-      "contentHash": "5ce37214e224003a4bdd450a80677d1d3203f5dd3f113f23ca2e889dcf2398bd",
+      "contentHash": "bd36df6660578da4b6e4afb303e05f3dc0d00bdd1a3960e3ca1a71b97af5f927",
       "firm": "Google Cloud",
       "firmType": "Infrastructure & Datacenters",
       "category": "infrastructure",
@@ -2423,27 +2423,25 @@
       "firstSeenAt": "2026-12-19T12:32:25.477Z"
     },
     {
-      "id": "google-cloud-ed59c6981b2d",
-      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
-      "firm": "Google Cloud",
-      "firmType": "Infrastructure & Datacenters",
-      "category": "infrastructure",
-      "series": "Google Cloud Blog",
-      "sourceId": "google-cloud-rss",
+      "id": "nvidia-d99ddb8cc53a",
+      "contentHash": "44031a665954fad62411e60f2aa752d7feb7504b7b1533b4e6656079ee6f17b3",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
       "contentType": "article",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
       "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the sof…",
       "summarySource": "rss",
       "aiLayers": [
-        "Datacenters",
         "Chip Development",
-        "Compute",
-        "Power"
+        "Compute"
       ],
       "isAiRelated": true,
-      "firstSeenAt": "2026-12-05T05:54:09.131Z"
+      "firstSeenAt": "2026-12-18T22:13:26.828Z"
     },
     {
       "id": "google-cloud-a3af6bbb8928",
@@ -2466,6 +2464,29 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
+    },
+    {
+      "id": "google-cloud-ed59c6981b2d",
+      "contentHash": "954061297f7bcfe763893f6736b9bcbf329496f877422a2a9e7e62d1efe444fe",
+      "firm": "Google Cloud",
+      "firmType": "Infrastructure & Datacenters",
+      "category": "infrastructure",
+      "series": "Google Cloud Blog",
+      "sourceId": "google-cloud-rss",
+      "contentType": "article",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources. aside_block…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Datacenters",
+        "Chip Development",
+        "Compute",
+        "Power"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-05T05:54:09.131Z"
     },
     {
       "id": "google-cloud-513eb914b1c5",
@@ -2505,27 +2526,6 @@
       "summarySource": "rss",
       "aiLayers": [
         "Datacenters"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-18T22:13:26.828Z"
-    },
-    {
-      "id": "nvidia-d99ddb8cc53a",
-      "contentHash": "44031a665954fad62411e60f2aa752d7feb7504b7b1533b4e6656079ee6f17b3",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the sof…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development",
-        "Compute"
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T22:13:26.828Z"
@@ -3269,6 +3269,26 @@
       "firstSeenAt": "2026-12-10T23:09:03.588Z"
     },
     {
+      "id": "nvidia-589cc09870fc",
+      "contentHash": "bb9721e7b6d865732c2256381a6b2cc6fd81f0f553c3dde8ba0ad8b4e811eda8",
+      "firm": "NVIDIA",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "NVIDIA Technical & Research Blog",
+      "sourceId": "nvidia-dev-rss",
+      "contentType": "article",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the... An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the same definitions your teams use to measure…",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
       "id": "microsoft-azure-316c53a6b12e",
       "contentHash": "a70fdfafa475dcfcb49579c5fb9f274ef9767910b3b7aab99840ce4d3a0ea7b5",
       "firm": "Microsoft Azure",
@@ -3289,26 +3309,6 @@
       ],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-18T13:02:03.861Z"
-    },
-    {
-      "id": "nvidia-589cc09870fc",
-      "contentHash": "bb9721e7b6d865732c2256381a6b2cc6fd81f0f553c3dde8ba0ad8b4e811eda8",
-      "firm": "NVIDIA",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "NVIDIA Technical & Research Blog",
-      "sourceId": "nvidia-dev-rss",
-      "contentType": "article",
-      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the... An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the same definitions your teams use to measure…",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:17:02.164Z"
     },
     {
       "id": "openai-440619d60f8c",
@@ -3494,44 +3494,6 @@
       "firstSeenAt": "2026-12-17T22:17:02.164Z"
     },
     {
-      "id": "arm-0119409c7646",
-      "contentHash": "b25b855bedad6baf3150ce80c4e7dd665743eb5f6428be0468fd1c2419d75ac1",
-      "firm": "Arm",
-      "firmType": "Chip & Infra Builders",
-      "category": "chip_builders",
-      "series": "Arm Newsroom",
-      "sourceId": "arm-newsroom-rss",
-      "contentType": "article",
-      "title": "Chip design is the foundation of sovereign AI",
-      "url": "https://newsroom.arm.com/blog/sovereign-ai-chip-design",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "summary": "Building domestic chip design capability gives local AI companies more say over the silicon they rely on and greater options for working with trusted partners. The post Chip design is the foundation of sovereign AI appeared first on Arm Newsroom.",
-      "summarySource": "rss",
-      "aiLayers": [
-        "Chip Development"
-      ],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:17:02.164Z"
-    },
-    {
-      "id": "salesforce-7112545c629c",
-      "contentHash": "29d152c920aeda583a74dff6efa9f462bb4c67a36fd4902d6699db0632fb65a7",
-      "firm": "Salesforce",
-      "firmType": "Applications",
-      "category": "applications",
-      "series": "Salesforce Newsroom",
-      "sourceId": "salesforce-news-rss",
-      "contentType": "press",
-      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
-      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
-      "summarySource": "rss",
-      "aiLayers": [],
-      "isAiRelated": true,
-      "firstSeenAt": "2026-12-17T22:17:02.164Z"
-    },
-    {
       "id": "nvidia-a0c889a4f036",
       "contentHash": "2ed821c91a251ef6f43b214e5601e072c7293e909a95e78bf33a9573c893796c",
       "firm": "NVIDIA",
@@ -3569,6 +3531,44 @@
         "Chip Development",
         "Compute"
       ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "arm-0119409c7646",
+      "contentHash": "b25b855bedad6baf3150ce80c4e7dd665743eb5f6428be0468fd1c2419d75ac1",
+      "firm": "Arm",
+      "firmType": "Chip & Infra Builders",
+      "category": "chip_builders",
+      "series": "Arm Newsroom",
+      "sourceId": "arm-newsroom-rss",
+      "contentType": "article",
+      "title": "Chip design is the foundation of sovereign AI",
+      "url": "https://newsroom.arm.com/blog/sovereign-ai-chip-design",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "summary": "Building domestic chip design capability gives local AI companies more say over the silicon they rely on and greater options for working with trusted partners. The post Chip design is the foundation of sovereign AI appeared first on Arm Newsroom.",
+      "summarySource": "rss",
+      "aiLayers": [
+        "Chip Development"
+      ],
+      "isAiRelated": true,
+      "firstSeenAt": "2026-12-17T22:17:02.164Z"
+    },
+    {
+      "id": "salesforce-7112545c629c",
+      "contentHash": "29d152c920aeda583a74dff6efa9f462bb4c67a36fd4902d6699db0632fb65a7",
+      "firm": "Salesforce",
+      "firmType": "Applications",
+      "category": "applications",
+      "series": "Salesforce Newsroom",
+      "sourceId": "salesforce-news-rss",
+      "contentType": "press",
+      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
+      "summarySource": "rss",
+      "aiLayers": [],
       "isAiRelated": true,
       "firstSeenAt": "2026-12-17T22:17:02.164Z"
     },
